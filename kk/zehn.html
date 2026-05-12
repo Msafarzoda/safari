@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8"/>
+<title>Zehn — Safari Group</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:#fff;color:#0A1838;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:0 2.5rem;height:60px;border-bottom:1px solid #EAECF0;background:rgba(255,255,255,.97);position:sticky;top:0;z-index:50;gap:1rem}
+.nav-logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.nav-mark{width:28px;height:28px;display:block;object-fit:contain}
+.nav-name{font-size:15px;font-weight:600;color:#0A1838;font-family:'Playfair Display',serif;letter-spacing:.06em}
+.nav-links{display:flex;gap:0;flex:1;justify-content:center}
+.nav-links a{padding:0 .8rem;font-size:13px;color:#6B7280;font-weight:500;line-height:60px;border-bottom:2px solid transparent;transition:color .15s;white-space:nowrap}
+.nav-links a:hover{color:#0A1838}
+.nav-links a.active{color:#0A1838;border-bottom-color:#C9A84C}
+.lang-drop{position:relative;flex-shrink:0}
+.lang-btn{background:#fff;border:1px solid #EAECF0;border-radius:8px;padding:6px 12px;cursor:pointer;font-size:13px;font-weight:500;color:#374151;display:flex;align-items:center;gap:5px;font-family:'Hanken Grotesk',sans-serif;transition:border-color .15s;white-space:nowrap}
+.lang-btn:hover{border-color:#0A1838}
+.lang-menu{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid #EAECF0;border-radius:12px;padding:6px;min-width:360px;z-index:200;box-shadow:0 8px 32px rgba(0,0,0,.12);display:none}
+.lang-menu.open{display:grid!important;grid-template-columns:1fr 1fr;gap:2px}
+.lang-menu a{display:flex;align-items:center;gap:6px;padding:7px 10px;border-radius:8px;font-size:13px;color:#374151;white-space:nowrap;font-weight:500}
+.lang-menu a:hover,.lang-menu a.active{background:#FBF7EC;color:#C9A84C}
+.hero{padding:4.5rem 2.5rem 3.5rem;display:grid;grid-template-columns:1fr 360px;gap:4rem;align-items:center;border-bottom:1px solid #EAECF0;background:#FAFBFC}
+.hero-pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #EAECF0;border-radius:100px;padding:5px 14px 5px 6px;margin-bottom:1.6rem}
+.hero-pill-dot{width:20px;height:20px;border-radius:100px;background:#DCFCE7;display:flex;align-items:center;justify-content:center}
+.hero-pill-dot span{width:8px;height:8px;border-radius:50%;background:#16A34A;display:block}
+.hero-pill-text{font-size:12px;font-weight:500;color:#374151}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;color:#0A1838;margin-bottom:1.2rem;font-weight:400}
+.hero h1 em{font-style:italic;color:#C9A84C}
+.hero-p{font-size:15px;color:#6B7280;line-height:1.85;margin-bottom:2rem;font-weight:400;max-width:460px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn-primary{background:#0A1838;color:#fff;border:none;border-radius:9px;padding:12px 24px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.btn-outline{background:#fff;color:#0A1838;border:1px solid #D1D5DB;border-radius:9px;padding:12px 24px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.btn-primary:hover{background:#C9A84C}
+.btn-outline:hover{border-color:#0A1838}
+.hero-card{background:#fff;border:1px solid #EAECF0;border-radius:16px;overflow:hidden}
+.hc-top{padding:1.5rem;border-bottom:1px solid #EAECF0}
+.hc-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#9CA3AF;margin-bottom:.8rem}
+.hc-grade{font-family:'Playfair Display',serif;font-size:2.2rem;color:#0A1838;line-height:1;margin-bottom:4px}
+.hc-sub{font-size:12px;color:#9CA3AF;margin-bottom:.8rem}
+.hc-status{display:inline-flex;align-items:center;gap:6px;background:#DCFCE7;border-radius:100px;padding:4px 12px}
+.hc-status-dot{width:6px;height:6px;border-radius:50%;background:#16A34A}
+.hc-status span{font-size:11px;font-weight:600;color:#15803D}
+.hc-rows{padding:1rem 1.5rem}
+.hc-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #F3F4F6;font-size:13px}
+.hc-row:last-child{border-bottom:none}
+.hc-row-l{color:#9CA3AF}
+.hc-row-r{font-weight:600;color:#0A1838}
+.hc-bot{padding:1rem 1.5rem;border-top:1px solid #F3F4F6;background:#FAFBFC}
+.hc-btn{width:100%;background:#C9A84C;color:#fff;border:none;border-radius:8px;padding:11px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:block;text-align:center}
+.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #EAECF0}
+.stat-item{padding:2rem 2.5rem;border-right:1px solid #EAECF0}
+.stat-item:last-child{border-right:none}
+.stat-num{font-family:'Playfair Display',serif;font-size:2.4rem;color:#0A1838;line-height:1;margin-bottom:4px}
+.stat-lbl{font-size:12px;color:#9CA3AF;font-weight:500}
+.section{padding:3rem 2.5rem}
+.section-eyebrow{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#C9A84C;margin-bottom:.5rem}
+.section-title{font-family:'Playfair Display',serif;font-size:2rem;color:#0A1838;margin-bottom:.4rem;font-weight:400}
+.section-sub{font-size:13px;color:#9CA3AF;margin-bottom:2rem}
+.ops-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#EAECF0;border-radius:14px;overflow:hidden;border:1px solid #EAECF0}
+.ops-card{background:#fff;padding:1.6rem;transition:background .15s}
+.ops-card:hover{background:#FAFBFC}
+.ops-card .tag{font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#C9A84C;margin-bottom:.7rem;display:block}
+.ops-card h3{font-family:'Playfair Display',serif;font-size:1.4rem;color:#0A1838;margin-bottom:.5rem;font-weight:400;line-height:1.2}
+.ops-card h3 em{font-style:italic;color:#C9A84C}
+.ops-card p{font-size:13px;color:#6B7280;line-height:1.7;margin-bottom:.8rem}
+.ops-card ul{list-style:none}
+.ops-card ul li{font-size:12px;color:#9CA3AF;padding:5px 0;border-bottom:1px solid #F3F4F6;display:flex;align-items:center;gap:6px}
+.ops-card ul li::before{content:"·";color:#C9A84C;font-weight:700}
+.ops-card ul li:last-child{border-bottom:none}
+.route-table{border:1px solid #EAECF0;border-radius:12px;overflow:hidden}
+.route-row{display:grid;grid-template-columns:60px 1fr 1.5fr 130px;gap:16px;padding:14px 20px;border-bottom:1px solid #F3F4F6;align-items:center;font-size:13px}
+.route-row:last-child{border-bottom:none}
+.route-row.head{background:#FAFBFC;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF}
+.route-row .r{font-family:'Playfair Display',serif;color:#C9A84C;font-size:1rem}
+.route-row .place{font-family:'Playfair Display',serif;font-size:1rem;color:#0A1838}
+.route-row .desc{color:#6B7280}
+.route-row .mode{color:#9CA3AF;text-align:right;font-size:11px;font-weight:500}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#EAECF0;border-radius:14px;overflow:hidden;border:1px solid #EAECF0}
+.step-card{background:#fff;padding:1.5rem}
+.step-card .r{font-family:'Playfair Display',serif;font-size:.9rem;color:#9CA3AF;margin-bottom:.4rem;display:block}
+.step-card h4{font-family:'Playfair Display',serif;font-size:1.25rem;color:#0A1838;margin-bottom:.5rem;font-weight:400}
+.step-card h4 em{font-style:italic;color:#C9A84C}
+.step-card p{font-size:13px;color:#6B7280;line-height:1.7}
+.ledger{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #EAECF0;border-radius:12px;overflow:hidden}
+.ledger-fig{padding:1.8rem;border-right:1px solid #EAECF0}
+.ledger-fig:last-child{border-right:none}
+.ledger-fig .lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin-bottom:1rem}
+.ledger-fig .num{font-family:'Playfair Display',serif;font-size:3rem;line-height:1;color:#0A1838;margin-bottom:.5rem}
+.ledger-fig .num sup{font-size:1.2rem;color:#C9A84C;vertical-align:super}
+.ledger-fig .desc{font-size:12px;color:#9CA3AF;line-height:1.6}
+.dark-banner{margin:0 2.5rem 3rem;background:#0A1838;border-radius:16px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.db-left{padding:3rem;border-right:1px solid rgba(255,255,255,.07)}
+.db-eyebrow{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:1.2rem}
+.db-title{font-family:'Playfair Display',serif;font-size:2.2rem;color:#fff;line-height:1.2;margin-bottom:1rem;font-weight:400}
+.db-title em{font-style:italic;color:#C9A84C}
+.db-p{font-size:13px;color:rgba(255,255,255,.45);line-height:1.85;margin-bottom:1.8rem}
+.db-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0A1838;border:none;border-radius:8px;padding:11px 22px;font-size:13px;font-weight:600;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;text-decoration:none}
+.db-right{padding:3rem;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:center}
+.db-feat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:1.2rem}
+.db-feat-title{font-size:13px;font-weight:600;color:#fff;margin-bottom:3px}
+.db-feat-sub{font-size:11px;color:rgba(255,255,255,.35);line-height:1.55}
+.statement-section{padding:3rem 2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;border-top:1px solid #EAECF0}
+.statement-q{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);line-height:1.15;color:#0A1838;font-weight:400}
+.statement-q em{font-style:italic;color:#C9A84C}
+.statement-body p{font-size:15px;color:#6B7280;line-height:1.8;margin-bottom:1rem}
+.statement-sig{margin-top:1.5rem;font-family:'Playfair Display',serif;font-size:1.1rem;color:#0A1838}
+.statement-sig small{display:block;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#9CA3AF;margin-top:4px;font-family:'Hanken Grotesk',sans-serif}
+.price-section{padding:3rem 2.5rem;border-top:1px solid #EAECF0}
+.price-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.price-live-dot{width:8px;height:8px;border-radius:50%;background:#16A34A;animation:pulse 2s infinite;display:inline-block;margin-right:6px}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.price-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:1.5rem}
+.price-card{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1rem 1.25rem;position:relative}
+.price-card-lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin-bottom:.5rem}
+.price-card-val{font-family:'Playfair Display',serif;font-size:1.8rem;color:#0A1838;line-height:1;margin-bottom:3px}
+.price-card-unit{font-size:11px;color:#9CA3AF;margin-bottom:.5rem}
+.price-card-chg{font-size:12px;font-weight:500}
+.price-badge{position:absolute;top:12px;right:12px;font-size:10px;padding:2px 7px;border-radius:100px;font-weight:600}
+.badge-live{background:rgba(22,163,74,.12);color:#15803D}
+.badge-est{background:#F3F4F6;color:#6B7280;border:1px solid #E5E7EB}
+.chart-wrap{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1.25rem;margin-bottom:1rem}
+.chart-inner{position:relative;height:200px}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:1rem}
+.info-row{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:#FAFBFC;border:1px solid #EAECF0;border-radius:8px;font-size:12px}
+.info-row-label{color:#9CA3AF}
+.info-row-value{font-weight:600;color:#0A1838}
+.price-footer{display:flex;justify-content:space-between;align-items:center}
+.price-ts{font-size:11px;color:#9CA3AF}
+.price-refresh{background:#fff;border:1px solid #EAECF0;border-radius:6px;padding:5px 12px;font-size:12px;cursor:pointer;color:#6B7280;font-family:'Hanken Grotesk',sans-serif}
+.up{color:#16A34A}.down{color:#DC2626}.neutral{color:#9CA3AF}
+.skeleton{background:#E5E7EB;border-radius:4px;animation:shimmer 1.5s infinite}
+@keyframes shimmer{0%,100%{opacity:.5}50%{opacity:.9}}
+.spinner{width:12px;height:12px;border:2px solid #E5E7EB;border-top-color:#6B7280;border-radius:50%;animation:spin .7s linear infinite;display:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cta-section{padding:5rem 2.5rem;text-align:center;background:#FAFBFC;border-top:1px solid #EAECF0}
+.cta-section h2{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.05;color:#0A1838;font-weight:400;margin-bottom:1.2rem}
+.cta-section h2 em{font-style:italic;color:#C9A84C}
+.cta-section p{font-size:15px;color:#6B7280;line-height:1.8;margin-bottom:2rem;max-width:500px;margin-left:auto;margin-right:auto}
+.cta-actions{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.contact-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:4rem;align-items:start}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form .row{display:flex;flex-direction:column;gap:6px}
+.form .row.full{grid-column:1/-1}
+.form label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF}
+.form input,.form select,.form textarea{background:#FAFBFC;border:1px solid #EAECF0;border-radius:8px;font-family:'Hanken Grotesk',sans-serif;font-size:14px;color:#0A1838;padding:10px 14px;outline:none;transition:border-color .15s}
+.form textarea{min-height:120px;resize:vertical;line-height:1.6}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:#C9A84C}
+.form input::placeholder,.form textarea::placeholder{color:#D1D5DB}
+.info-card{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1.5rem;margin-bottom:1rem}
+.info-card h4{font-family:'Playfair Display',serif;font-size:1.1rem;color:#0A1838;margin-bottom:.8rem;font-weight:400}
+.info-card h4 em{font-style:italic;color:#C9A84C}
+.info-card .ic-lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin:1rem 0 4px}
+.info-card p,.info-card li{font-size:14px;color:#6B7280;line-height:1.7}
+.info-card ul{list-style:none}
+.info-card ul li{padding:5px 0;border-bottom:1px solid #F3F4F6;display:flex;align-items:center;gap:8px}
+.info-card ul li::before{content:"→";color:#C9A84C;font-size:12px}
+.info-card ul li:last-child{border-bottom:none}
+footer{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 2.5rem;border-top:1px solid #EAECF0;background:#FAFBFC;flex-wrap:wrap;gap:8px}
+.foot-left{font-size:12px;color:#9CA3AF}
+.foot-right{display:flex;gap:1.5rem}
+.foot-right a{font-size:12px;color:#9CA3AF}
+.foot-right a:hover{color:#374151}
+.foot-langs{display:flex;gap:6px;flex-wrap:wrap}
+.foot-langs a{font-size:11px;color:#9CA3AF;padding:3px 8px;border:1px solid #EAECF0;border-radius:4px}
+.foot-langs a:hover{border-color:#0A1838;color:#0A1838}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;gap:2rem;padding:3rem 1.5rem}
+  .ops-grid,.steps-grid{grid-template-columns:1fr}
+  .ledger{grid-template-columns:1fr 1fr}
+  .dark-banner{grid-template-columns:1fr;margin:0 1.5rem 2rem}
+  .db-right{grid-template-columns:1fr 1fr}
+  .stats-bar{grid-template-columns:1fr 1fr}
+  .price-cards{grid-template-columns:1fr 1fr}
+  .info-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr;gap:2rem}
+  .statement-section{grid-template-columns:1fr}
+  .route-row{grid-template-columns:40px 1fr 1fr}.route-row .mode{display:none}
+  .section,.price-section{padding:2rem 1.5rem}
+  .cta-section{padding:3rem 1.5rem}
+  .nav{padding:0 1.2rem}
+  .nav-links{display:none}
+  .dark-banner .db-right{padding:1.5rem}
+  footer{flex-direction:column;gap:10px;text-align:center}
+}</style>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-logo" href="../index.html">
+    <img class="nav-mark" src="assets/laurel.png" alt=""/>
+    <div class="nav-name">Safari Group</div>
+  </a>
+  <div class="nav-links">
+    <a href="../index.html">Шолу</a>
+    <a href="../railway.html">Теміржол</a>
+    <a href="../farms.html">Ауыл шаруашылығы</a>
+    <a href="../trucking.html">Логистика</a>
+    <a href="../cotton.html">Мақта</a>
+    <a href="../car-transport.html">Авто тасымал</a>
+    <a class="active" href="../zehn.html">Zehn</a>
+    <a href="../contact.html">Байланыс</a>
+  </div>
+  <div class="lang-drop">
+    <button class="lang-btn" onclick="document.getElementById('lmenu').classList.toggle('open')">🇰🇿 KK ▾</button>
+    <div class="lang-menu" id="lmenu"><a href="../zehn.html">🇬🇧 English</a><a href="../ru/zehn.html">🇷🇺 Русский</a><a href="../bn/zehn.html">🇧🇩 বাংলা</a><a href="../fa/zehn.html">🇮🇷 فارسی</a><a href="../tg/zehn.html">🇹🇯 Тоҷикӣ</a><a href="../ar/zehn.html">🇦🇪 العربية</a><a href="../kk/zehn.html" class="active">🇰🇿 Қазақша</a><a href="../tr/zehn.html">🇹🇷 Türkçe</a><a href="../uz/zehn.html">🇺🇿 O'zbek</a><a href="../zh/zehn.html">🇨🇳 中文</a></div>
+  </div>
+</nav>
+<div class="hero">
+  <div>
+    <div class="hero-pill"><div class="hero-pill-dot" style="background:#E0E7FF"><span style="background:#4F46E5"></span></div><span class="hero-pill-text">Division 06 · Reading App · Since 2023</span></div>
+    <h1>Толық <em>кітап.</em> Он бес минут. Артық сөзсіз.</h1>
+    <p class="hero-p">Zehn — Топтың оқу қосымшасы. Маңызды деректі кітаптардың 15 минуттық қысқаша мазмұны.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="../contact.html">Ерте оқырман болыңыз</a>
+    </div>
+  </div>
+  <div class="hero-card">
+    <div class="hc-top">
+      <div class="hc-label">Zehn · Reading App</div>
+      <div class="hc-grade">110<sup style="font-size:1rem">+</sup></div>
+      <div class="hc-sub">Titles in library</div>
+      <div class="hc-status"><div class="hc-status-dot" style="background:#4F46E5"></div><span style="color:#3730A3">Private beta · 2026</span></div>
+    </div>
+    <div class="hc-rows">
+      <div class="hc-row"><span class="hc-row-l">Average summary length</span><span class="hc-row-r">15 min</span></div>
+      <div class="hc-row"><span class="hc-row-l">New titles added</span><span class="hc-row-r">Weekly</span></div>
+      <div class="hc-row"><span class="hc-row-l">Editors on staff</span><span class="hc-row-r">12</span></div>
+      <div class="hc-row"><span class="hc-row-l">Auto-generated content</span><span class="hc-row-r">None</span></div>
+    </div>
+    <div class="hc-bot"><a class="hc-btn" href="../contact.html">Ерте оқырман болыңыз</a></div>
+  </div>
+</div>
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">110<sup style="font-size:1.2rem;color:#C9A84C">+</sup></div><div class="stat-lbl">Titles in library</div></div>
+  <div class="stat-item"><div class="stat-num">15<sup style="font-size:1.2rem;color:#C9A84C">m</sup></div><div class="stat-lbl">Average summary</div></div>
+  <div class="stat-item"><div class="stat-num">1</div><div class="stat-lbl">New title / week</div></div>
+  <div class="stat-item"><div class="stat-num">12</div><div class="stat-lbl">Editors on staff</div></div>
+</div>
+<div class="section">
+  <div class="section-eyebrow">Division 06</div>
+  <div class="section-title">What Zehn is, in plain language.</div>
+  <div class="section-sub" style="margin-bottom:1.5rem">Zehn — лента орнына кітап оқуды ұнататындарға арналған.</div>
+  <p style="font-size:15px;color:#6B7280;line-height:1.8;max-width:720px">Топ — әдеби қосымшаны күтпейтін соңғы жер.</p>
+</div>
+<div class="section" style="padding-top:0">
+  <div class="section-eyebrow">How it works</div>
+  <div class="section-title">How a book becomes a Zehn.</div>
+  <div class="section-sub" style="margin-bottom:1.5rem">Three things, sequentially. No automation between them.</div>
+  <div class="steps-grid">
+    <div class="step-card"><span class="r">01.</span><h4>Бір <em>кітап</em> таңдаңыз.</h4><p>110-нан астам атау. Апта сайын жаңа атау.</p></div>
+    <div class="step-card"><span class="r">02.</span><h4><em>Он бес</em> минут тыңдаңыз.</h4><p>Әр қысқаша мазмұнды редактор жазған.</p></div>
+    <div class="step-card"><span class="r">03.</span><h4><em>Zehn</em>-мен пікірталас жасаңыз.</h4><p>Кітаптың толық мәтінінде оқытылған чатбот.</p></div>
+  </div>
+</div>
+<div class="section" style="padding-top:0">
+  <div class="section-eyebrow">The shelf</div>
+  <div class="section-title">A glance at the library.</div>
+  <div class="section-sub" style="margin-bottom:1.5rem">Selection from volume III · 2026</div>
+  <div class="ops-grid">
+    <div class="ops-card"><span class="tag">14 min · vol. I</span><h3><em>Antifragile</em></h3><p>On things that gain from disorder.</p><ul><li>N. N. Taleb · 2012</li></ul></div>
+    <div class="ops-card"><span class="tag">22 min · vol. II</span><h3><em>The Power Broker</em></h3><p>A man, his city, and the price of getting things built.</p><ul><li>R. A. Caro · 1974</li></ul></div>
+    <div class="ops-card"><span class="tag">17 min · vol. II</span><h3><em>Seeing Like a State</em></h3><p>Why grand plans so often fail.</p><ul><li>J. C. Scott · 1998</li></ul></div>
+  </div>
+</div>
+<div class="cta-section">
+  <h2>Жұмысқа <em>жаяу</em> бара жатқанда кітап.</h2>
+  <p>Zehn 2026 жылы жеке тестілеуде. Атыңыз бен соңғы оқыған кітабыңызды жазыңыз.</p>
+  <div class="cta-actions">
+    <a class="btn-primary" href="../contact.html">Ерте оқырман болыңыз</a>
+    <a class="btn-outline" href="../index.html">Шолу</a>
+  </div>
+</div>
+<footer>
+  <div class="foot-left">© Safari Group · 1991–2026</div>
+  <div class="foot-langs"><a href="../ru/zehn.html">🇷🇺 RU</a><a href="../bn/zehn.html">🇧🇩 BN</a><a href="../fa/zehn.html">🇮🇷 FA</a><a href="../tg/zehn.html">🇹🇯 TG</a><a href="../ar/zehn.html">🇦🇪 AR</a><a href="../kk/zehn.html">🇰🇿 KK</a><a href="../tr/zehn.html">🇹🇷 TR</a><a href="../uz/zehn.html">🇺🇿 UZ</a><a href="../zh/zehn.html">🇨🇳 ZH</a><a href="../zehn.html">🇬🇧 EN</a></div>
+  <div class="foot-right">
+    <a href="../contact.html">Байланыс</a>
+    <a href="../index.html">Шолу</a>
+  </div>
+</footer>
+<script>
+document.addEventListener('click',function(e){if(!e.target.closest('.lang-drop')){const m=document.getElementById('lmenu');if(m)m.classList.remove('open')}});
+</script>
+</body>
+</html>

@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="tg">
+<head>
+<meta charset="utf-8"/>
+<title>Пахтаи Осиёи Марказӣ,<br/>дар <em>саросари ҷаҳон</em> мефурӯшем. — Safari Group</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:#fff;color:#0A1838;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:0 2.5rem;height:60px;border-bottom:1px solid #EAECF0;background:rgba(255,255,255,.97);position:sticky;top:0;z-index:50;gap:1rem}
+.nav-logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.nav-mark{width:28px;height:28px;display:block;object-fit:contain}
+.nav-name{font-size:15px;font-weight:600;color:#0A1838;font-family:'Playfair Display',serif;letter-spacing:.06em}
+.nav-links{display:flex;gap:0;flex:1;justify-content:center}
+.nav-links a{padding:0 .8rem;font-size:13px;color:#6B7280;font-weight:500;line-height:60px;border-bottom:2px solid transparent;transition:color .15s;white-space:nowrap}
+.nav-links a:hover{color:#0A1838}
+.nav-links a.active{color:#0A1838;border-bottom-color:#C9A84C}
+.lang-drop{position:relative;flex-shrink:0}
+.lang-btn{background:#fff;border:1px solid #EAECF0;border-radius:8px;padding:6px 12px;cursor:pointer;font-size:13px;font-weight:500;color:#374151;display:flex;align-items:center;gap:5px;font-family:'Hanken Grotesk',sans-serif;transition:border-color .15s;white-space:nowrap}
+.lang-btn:hover{border-color:#0A1838}
+.lang-menu{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid #EAECF0;border-radius:12px;padding:6px;min-width:360px;z-index:200;box-shadow:0 8px 32px rgba(0,0,0,.12);display:none}
+.lang-menu.open{display:grid!important;grid-template-columns:1fr 1fr;gap:2px}
+.lang-menu a{display:flex;align-items:center;gap:6px;padding:7px 10px;border-radius:8px;font-size:13px;color:#374151;white-space:nowrap;font-weight:500}
+.lang-menu a:hover,.lang-menu a.active{background:#FBF7EC;color:#C9A84C}
+.hero{padding:4.5rem 2.5rem 3.5rem;display:grid;grid-template-columns:1fr 360px;gap:4rem;align-items:center;border-bottom:1px solid #EAECF0;background:#FAFBFC}
+.hero-pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #EAECF0;border-radius:100px;padding:5px 14px 5px 6px;margin-bottom:1.6rem}
+.hero-pill-dot{width:20px;height:20px;border-radius:100px;background:#DCFCE7;display:flex;align-items:center;justify-content:center}
+.hero-pill-dot span{width:8px;height:8px;border-radius:50%;background:#16A34A;display:block}
+.hero-pill-text{font-size:12px;font-weight:500;color:#374151}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;color:#0A1838;margin-bottom:1.2rem;font-weight:400}
+.hero h1 em{font-style:italic;color:#C9A84C}
+.hero-p{font-size:15px;color:#6B7280;line-height:1.85;margin-bottom:2rem;font-weight:400;max-width:460px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn-primary{background:#0A1838;color:#fff;border:none;border-radius:9px;padding:12px 24px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.btn-outline{background:#fff;color:#0A1838;border:1px solid #D1D5DB;border-radius:9px;padding:12px 24px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.btn-primary:hover{background:#C9A84C}
+.btn-outline:hover{border-color:#0A1838}
+.hero-card{background:#fff;border:1px solid #EAECF0;border-radius:16px;overflow:hidden}
+.hc-top{padding:1.5rem;border-bottom:1px solid #EAECF0}
+.hc-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#9CA3AF;margin-bottom:.8rem}
+.hc-grade{font-family:'Playfair Display',serif;font-size:2.2rem;color:#0A1838;line-height:1;margin-bottom:4px}
+.hc-sub{font-size:12px;color:#9CA3AF;margin-bottom:.8rem}
+.hc-status{display:inline-flex;align-items:center;gap:6px;background:#DCFCE7;border-radius:100px;padding:4px 12px}
+.hc-status-dot{width:6px;height:6px;border-radius:50%;background:#16A34A}
+.hc-status span{font-size:11px;font-weight:600;color:#15803D}
+.hc-rows{padding:1rem 1.5rem}
+.hc-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #F3F4F6;font-size:13px}
+.hc-row:last-child{border-bottom:none}
+.hc-row-l{color:#9CA3AF}
+.hc-row-r{font-weight:600;color:#0A1838}
+.hc-bot{padding:1rem 1.5rem;border-top:1px solid #F3F4F6;background:#FAFBFC}
+.hc-btn{width:100%;background:#C9A84C;color:#fff;border:none;border-radius:8px;padding:11px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:block;text-align:center}
+.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #EAECF0}
+.stat-item{padding:2rem 2.5rem;border-right:1px solid #EAECF0}
+.stat-item:last-child{border-right:none}
+.stat-num{font-family:'Playfair Display',serif;font-size:2.4rem;color:#0A1838;line-height:1;margin-bottom:4px}
+.stat-lbl{font-size:12px;color:#9CA3AF;font-weight:500}
+.section{padding:3rem 2.5rem}
+.section-eyebrow{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#C9A84C;margin-bottom:.5rem}
+.section-title{font-family:'Playfair Display',serif;font-size:2rem;color:#0A1838;margin-bottom:.4rem;font-weight:400}
+.section-sub{font-size:13px;color:#9CA3AF;margin-bottom:2rem}
+.ops-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#EAECF0;border-radius:14px;overflow:hidden;border:1px solid #EAECF0}
+.ops-card{background:#fff;padding:1.6rem;transition:background .15s}
+.ops-card:hover{background:#FAFBFC}
+.ops-card .tag{font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#C9A84C;margin-bottom:.7rem;display:block}
+.ops-card h3{font-family:'Playfair Display',serif;font-size:1.4rem;color:#0A1838;margin-bottom:.5rem;font-weight:400;line-height:1.2}
+.ops-card h3 em{font-style:italic;color:#C9A84C}
+.ops-card p{font-size:13px;color:#6B7280;line-height:1.7;margin-bottom:.8rem}
+.ops-card ul{list-style:none}
+.ops-card ul li{font-size:12px;color:#9CA3AF;padding:5px 0;border-bottom:1px solid #F3F4F6;display:flex;align-items:center;gap:6px}
+.ops-card ul li::before{content:"·";color:#C9A84C;font-weight:700}
+.ops-card ul li:last-child{border-bottom:none}
+.route-table{border:1px solid #EAECF0;border-radius:12px;overflow:hidden}
+.route-row{display:grid;grid-template-columns:60px 1fr 1.5fr 130px;gap:16px;padding:14px 20px;border-bottom:1px solid #F3F4F6;align-items:center;font-size:13px}
+.route-row:last-child{border-bottom:none}
+.route-row.head{background:#FAFBFC;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF}
+.route-row .r{font-family:'Playfair Display',serif;color:#C9A84C;font-size:1rem}
+.route-row .place{font-family:'Playfair Display',serif;font-size:1rem;color:#0A1838}
+.route-row .desc{color:#6B7280}
+.route-row .mode{color:#9CA3AF;text-align:right;font-size:11px;font-weight:500}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#EAECF0;border-radius:14px;overflow:hidden;border:1px solid #EAECF0}
+.step-card{background:#fff;padding:1.5rem}
+.step-card .r{font-family:'Playfair Display',serif;font-size:.9rem;color:#9CA3AF;margin-bottom:.4rem;display:block}
+.step-card h4{font-family:'Playfair Display',serif;font-size:1.25rem;color:#0A1838;margin-bottom:.5rem;font-weight:400}
+.step-card h4 em{font-style:italic;color:#C9A84C}
+.step-card p{font-size:13px;color:#6B7280;line-height:1.7}
+.ledger{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #EAECF0;border-radius:12px;overflow:hidden}
+.ledger-fig{padding:1.8rem;border-right:1px solid #EAECF0}
+.ledger-fig:last-child{border-right:none}
+.ledger-fig .lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin-bottom:1rem}
+.ledger-fig .num{font-family:'Playfair Display',serif;font-size:3rem;line-height:1;color:#0A1838;margin-bottom:.5rem}
+.ledger-fig .num sup{font-size:1.2rem;color:#C9A84C;vertical-align:super}
+.ledger-fig .desc{font-size:12px;color:#9CA3AF;line-height:1.6}
+.dark-banner{margin:0 2.5rem 3rem;background:#0A1838;border-radius:16px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.db-left{padding:3rem;border-right:1px solid rgba(255,255,255,.07)}
+.db-eyebrow{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:1.2rem}
+.db-title{font-family:'Playfair Display',serif;font-size:2.2rem;color:#fff;line-height:1.2;margin-bottom:1rem;font-weight:400}
+.db-title em{font-style:italic;color:#C9A84C}
+.db-p{font-size:13px;color:rgba(255,255,255,.45);line-height:1.85;margin-bottom:1.8rem}
+.db-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0A1838;border:none;border-radius:8px;padding:11px 22px;font-size:13px;font-weight:600;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;text-decoration:none}
+.db-right{padding:3rem;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:center}
+.db-feat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:1.2rem}
+.db-feat-title{font-size:13px;font-weight:600;color:#fff;margin-bottom:3px}
+.db-feat-sub{font-size:11px;color:rgba(255,255,255,.35);line-height:1.55}
+.statement-section{padding:3rem 2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;border-top:1px solid #EAECF0}
+.statement-q{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);line-height:1.15;color:#0A1838;font-weight:400}
+.statement-q em{font-style:italic;color:#C9A84C}
+.statement-body p{font-size:15px;color:#6B7280;line-height:1.8;margin-bottom:1rem}
+.statement-sig{margin-top:1.5rem;font-family:'Playfair Display',serif;font-size:1.1rem;color:#0A1838}
+.statement-sig small{display:block;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#9CA3AF;margin-top:4px;font-family:'Hanken Grotesk',sans-serif}
+.price-section{padding:3rem 2.5rem;border-top:1px solid #EAECF0}
+.price-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.price-live-dot{width:8px;height:8px;border-radius:50%;background:#16A34A;animation:pulse 2s infinite;display:inline-block;margin-right:6px}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.price-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:1.5rem}
+.price-card{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1rem 1.25rem;position:relative}
+.price-card-lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin-bottom:.5rem}
+.price-card-val{font-family:'Playfair Display',serif;font-size:1.8rem;color:#0A1838;line-height:1;margin-bottom:3px}
+.price-card-unit{font-size:11px;color:#9CA3AF;margin-bottom:.5rem}
+.price-card-chg{font-size:12px;font-weight:500}
+.price-badge{position:absolute;top:12px;right:12px;font-size:10px;padding:2px 7px;border-radius:100px;font-weight:600}
+.badge-live{background:rgba(22,163,74,.12);color:#15803D}
+.badge-est{background:#F3F4F6;color:#6B7280;border:1px solid #E5E7EB}
+.chart-wrap{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1.25rem;margin-bottom:1rem}
+.chart-inner{position:relative;height:200px}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:1rem}
+.info-row{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:#FAFBFC;border:1px solid #EAECF0;border-radius:8px;font-size:12px}
+.info-row-label{color:#9CA3AF}
+.info-row-value{font-weight:600;color:#0A1838}
+.price-footer{display:flex;justify-content:space-between;align-items:center}
+.price-ts{font-size:11px;color:#9CA3AF}
+.price-refresh{background:#fff;border:1px solid #EAECF0;border-radius:6px;padding:5px 12px;font-size:12px;cursor:pointer;color:#6B7280;font-family:'Hanken Grotesk',sans-serif}
+.up{color:#16A34A}.down{color:#DC2626}.neutral{color:#9CA3AF}
+.skeleton{background:#E5E7EB;border-radius:4px;animation:shimmer 1.5s infinite}
+@keyframes shimmer{0%,100%{opacity:.5}50%{opacity:.9}}
+.spinner{width:12px;height:12px;border:2px solid #E5E7EB;border-top-color:#6B7280;border-radius:50%;animation:spin .7s linear infinite;display:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cta-section{padding:5rem 2.5rem;text-align:center;background:#FAFBFC;border-top:1px solid #EAECF0}
+.cta-section h2{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.05;color:#0A1838;font-weight:400;margin-bottom:1.2rem}
+.cta-section h2 em{font-style:italic;color:#C9A84C}
+.cta-section p{font-size:15px;color:#6B7280;line-height:1.8;margin-bottom:2rem;max-width:500px;margin-left:auto;margin-right:auto}
+.cta-actions{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.contact-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:4rem;align-items:start}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form .row{display:flex;flex-direction:column;gap:6px}
+.form .row.full{grid-column:1/-1}
+.form label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF}
+.form input,.form select,.form textarea{background:#FAFBFC;border:1px solid #EAECF0;border-radius:8px;font-family:'Hanken Grotesk',sans-serif;font-size:14px;color:#0A1838;padding:10px 14px;outline:none;transition:border-color .15s}
+.form textarea{min-height:120px;resize:vertical;line-height:1.6}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:#C9A84C}
+.form input::placeholder,.form textarea::placeholder{color:#D1D5DB}
+.info-card{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1.5rem;margin-bottom:1rem}
+.info-card h4{font-family:'Playfair Display',serif;font-size:1.1rem;color:#0A1838;margin-bottom:.8rem;font-weight:400}
+.info-card h4 em{font-style:italic;color:#C9A84C}
+.info-card .ic-lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin:1rem 0 4px}
+.info-card p,.info-card li{font-size:14px;color:#6B7280;line-height:1.7}
+.info-card ul{list-style:none}
+.info-card ul li{padding:5px 0;border-bottom:1px solid #F3F4F6;display:flex;align-items:center;gap:8px}
+.info-card ul li::before{content:"→";color:#C9A84C;font-size:12px}
+.info-card ul li:last-child{border-bottom:none}
+footer{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 2.5rem;border-top:1px solid #EAECF0;background:#FAFBFC;flex-wrap:wrap;gap:8px}
+.foot-left{font-size:12px;color:#9CA3AF}
+.foot-right{display:flex;gap:1.5rem}
+.foot-right a{font-size:12px;color:#9CA3AF}
+.foot-right a:hover{color:#374151}
+.foot-langs{display:flex;gap:6px;flex-wrap:wrap}
+.foot-langs a{font-size:11px;color:#9CA3AF;padding:3px 8px;border:1px solid #EAECF0;border-radius:4px}
+.foot-langs a:hover{border-color:#0A1838;color:#0A1838}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;gap:2rem;padding:3rem 1.5rem}
+  .ops-grid,.steps-grid{grid-template-columns:1fr}
+  .ledger{grid-template-columns:1fr 1fr}
+  .dark-banner{grid-template-columns:1fr;margin:0 1.5rem 2rem}
+  .db-right{grid-template-columns:1fr 1fr}
+  .stats-bar{grid-template-columns:1fr 1fr}
+  .price-cards{grid-template-columns:1fr 1fr}
+  .info-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr;gap:2rem}
+  .statement-section{grid-template-columns:1fr}
+  .route-row{grid-template-columns:40px 1fr 1fr}.route-row .mode{display:none}
+  .section,.price-section{padding:2rem 1.5rem}
+  .cta-section{padding:3rem 1.5rem}
+  .nav{padding:0 1.2rem}
+  .nav-links{display:none}
+  .dark-banner .db-right{padding:1.5rem}
+  footer{flex-direction:column;gap:10px;text-align:center}
+}</style>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-logo" href="../index.html">
+    <img class="nav-mark" src="assets/laurel.png" alt=""/>
+    <div class="nav-name">Safari Group</div>
+  </a>
+  <div class="nav-links">
+    <a href="../index.html">Мурур</a>
+    <a href="../railway.html">Роҳи оҳан</a>
+    <a href="../farms.html">Кишоварзӣ</a>
+    <a href="../trucking.html">Логистика</a>
+    <a class="active" href="../cotton.html">Пахта</a>
+    <a href="../car-transport.html">Нақлиёти авто</a>
+    <a href="../zehn.html">Zehn</a>
+    <a href="../contact.html">Тамос</a>
+  </div>
+  <div class="lang-drop">
+    <button class="lang-btn" onclick="document.getElementById('lmenu').classList.toggle('open')">🇹🇯 TG ▾</button>
+    <div class="lang-menu" id="lmenu"><a href="../cotton.html">🇬🇧 English</a><a href="../ru/cotton.html">🇷🇺 Русский</a><a href="../bn/cotton.html">🇧🇩 বাংলা</a><a href="../fa/cotton.html">🇮🇷 فارسی</a><a href="../tg/cotton.html" class="active">🇹🇯 Тоҷикӣ</a><a href="../ar/cotton.html">🇦🇪 العربية</a><a href="../kk/cotton.html">🇰🇿 Қазақша</a><a href="../tr/cotton.html">🇹🇷 Türkçe</a><a href="../uz/cotton.html">🇺🇿 O'zbek</a><a href="../zh/cotton.html">🇨🇳 中文</a></div>
+  </div>
+</nav>
+<div class="hero">
+  <div>
+    <div class="hero-pill"><div class="hero-pill-dot"><span></span></div><span class="hero-pill-text">Live Market Data · ICE Cotton</span></div>
+    <h1>Пахтаи Осиёи Марказӣ,<br/>дар <em>саросари ҷаҳон</em> мефурӯшем.</h1>
+    <p class="hero-p">Мо аз дҳлези Бустон–Зафаробод, гузаргоҳи Ӯчаска-1 (танҳо тарафи тоҷик) ва анбор ва корхонаи Қазоқистон содир мекунем.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="../contact.html">Request a quote</a>
+      <a class="btn-outline" href="#prices">Live prices ↓</a>
+    </div>
+  </div>
+  <div class="hero-card">
+    <div class="hc-top">
+      <div class="hc-label">ICE Cotton No.2</div>
+      <div class="hc-grade">Front Month</div>
+      <div class="hc-sub">US cents per lb</div>
+      <div class="hc-status"><div class="hc-status-dot"></div><span>Market Open</span></div>
+    </div>
+    <div class="hc-rows">
+      <div class="hc-row"><span class="hc-row-l">Tajikistan ops</span><span class="hc-row-r">Buston → Zafarobod</span></div>
+      <div class="hc-row"><span class="hc-row-l">Border crossing</span><span class="hc-row-r">Uchaska-1 (TJ side)</span></div>
+      <div class="hc-row"><span class="hc-row-l">Kazakhstan</span><span class="hc-row-r">Storage + Factory</span></div>
+      <div class="hc-row"><span class="hc-row-l">Export mode</span><span class="hc-row-r">Land · Sea</span></div>
+    </div>
+    <div class="hc-bot"><a class="hc-btn" href="../contact.html">Get export quote</a></div>
+  </div>
+</div>
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">3</div><div class="stat-lbl">Active corridors</div></div>
+  <div class="stat-item"><div class="stat-num">2</div><div class="stat-lbl">Countries</div></div>
+  <div class="stat-item"><div class="stat-num">Grade A+</div><div class="stat-lbl">Cotton quality</div></div>
+  <div class="stat-item"><div class="stat-num">30+</div><div class="stat-lbl">Export markets</div></div>
+</div>
+<div id="prices" class="price-section">
+  <div class="price-header">
+    <div style="display:flex;align-items:center;gap:8px">
+      <span class="price-live-dot"></span>
+      <div class="section-eyebrow" style="margin:0">Live Commodity Prices</div>
+    </div>
+    <button class="price-refresh" onclick="fetchAll()"><span id="pspinner" class="spinner"></span> Refresh</button>
+  </div>
+  <div class="section-title">Cotton market, in real time.</div>
+  <div class="section-sub" style="margin-bottom:1.5rem">ICE Futures · auto-refreshes every 60 seconds · data via Yahoo Finance</div>
+  <div class="price-cards">
+    <div class="price-card"><span class="price-badge badge-live">LIVE</span><div class="price-card-lbl">ICE Cotton No.2</div><div class="price-card-val" id="ct-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">US cents / lb</div><div class="price-card-chg" id="ct-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
+    <div class="price-card"><span class="price-badge badge-est">EST</span><div class="price-card-lbl">Cotlook A Index</div><div class="price-card-val" id="ca-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">US cents / lb</div><div class="price-card-chg neutral">Derived from ICE</div></div>
+    <div class="price-card"><span class="price-badge badge-live">LIVE</span><div class="price-card-lbl">DXY (USD Index)</div><div class="price-card-val" id="dxy-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">Index</div><div class="price-card-chg" id="dxy-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
+    <div class="price-card"><span class="price-badge badge-live">LIVE</span><div class="price-card-lbl">Crude Oil (WTI)</div><div class="price-card-val" id="cl-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">USD / barrel</div><div class="price-card-chg" id="cl-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
+  </div>
+  <div class="chart-wrap"><div class="chart-inner"><canvas id="priceChart"></canvas></div></div>
+  <div class="info-grid">
+    <div class="info-row"><span class="info-row-label">52w High</span><span class="info-row-value" id="h52">—</span></div>
+    <div class="info-row"><span class="info-row-label">52w Low</span><span class="info-row-value" id="l52">—</span></div>
+    <div class="info-row"><span class="info-row-label">Open</span><span class="info-row-value" id="open-v">—</span></div>
+    <div class="info-row"><span class="info-row-label">Prev. Close</span><span class="info-row-value" id="prev-c">—</span></div>
+    <div class="info-row"><span class="info-row-label">Volume</span><span class="info-row-value" id="vol-v">—</span></div>
+    <div class="info-row"><span class="info-row-label">Yahoo Finance</span><span class="info-row-value"><a href="https://finance.yahoo.com/quote/CT=F" target="_blank" style="color:#C9A84C">CT=F ↗</a></span></div>
+  </div>
+  <div class="price-footer"><span class="price-ts" id="price-ts">Loading…</span></div>
+</div>
+<div class="section">
+  <div class="section-eyebrow">Export Route</div>
+  <div class="section-title">From field to global market.</div>
+  <div class="section-sub">Three zones · one supply chain · worldwide delivery</div>
+  <div class="ops-grid">
+    <div class="ops-card"><span class="tag">Tajikistan Corridor</span><h3>Buston to <em>Zafarobod</em></h3><p>Минтақаи асосии пахтаи мо. Корхона, анборҳо ва боркашҳо дар тамоми дҳлез аз Бустон то Зафаробод.</p><ul><li>Cotton ginning factory</li><li>Warehouse storage</li><li>Trailer fleet — full corridor</li></ul></div>
+    <div class="ops-card"><span class="tag">Border Operations</span><h3>Uchaska-1 <em>Crossing</em></h3><p>Мо танҳо дар тарафи тоҷикистонии гузаргоҳи Ӯчаска-1 кор мекунем.</p><ul><li>TJ-side facility only</li><li>Storage & dispatch</li><li>Export documentation</li></ul></div>
+    <div class="ops-card"><span class="tag">Kazakhstan Hub</span><h3>Storage & <em>Factory</em></h3><p>Анбор ва корхонаи Қазоқистон наздики марз барои содироти ҷаҳонӣ аз хушкӣ ва бадарё.</p><ul><li>Processing factory</li><li>Border-adjacent storage</li><li>Land & sea export routes</li></ul></div>
+  </div>
+</div>
+<div class="section" style="padding-top:0">
+  <div class="section-eyebrow">Process</div>
+  <div class="section-title">How we work.</div>
+  <div class="section-sub">From gin to global buyer — six steps, fully documented</div>
+  <div class="steps-grid">
+    <div class="step-card"><span class="r">01.</span><h4><em>Procurement</em></h4><p>Raw cotton procured from Tajikistan and Kazakhstan farms. Graded, weighed, and logged on arrival.</p></div>
+    <div class="step-card"><span class="r">02.</span><h4><em>Ginning</em></h4><p>Cotton ginned at our Buston factory. Fibre separated, cleaned, and baled to export specification.</p></div>
+    <div class="step-card"><span class="r">03.</span><h4><em>Storage</em></h4><p>Bales stored in our warehouses along the corridor and at the Kazakhstan facility pending export.</p></div>
+    <div class="step-card"><span class="r">04.</span><h4><em>Documentation</em></h4><p>Phytosanitary, quality certificates, and customs paperwork prepared. All export regulations met.</p></div>
+    <div class="step-card"><span class="r">05.</span><h4><em>Loading</em></h4><p>Cotton loaded onto trailers or containers. Sealed and manifested for the route to port or rail head.</p></div>
+    <div class="step-card"><span class="r">06.</span><h4><em>Export</em></h4><p>Delivered by land or sea to textile mills in Bangladesh, China, Turkey, and other major markets.</p></div>
+  </div>
+</div>
+<div class="ledger" style="margin:0 2.5rem 3rem">
+  <div class="ledger-fig"><div class="lbl">Annual capacity</div><div class="num">80<sup>k</sup></div><div class="desc">Tonnes of cotton processed and stored across all facilities.</div></div>
+  <div class="ledger-fig"><div class="lbl">Corridors active</div><div class="num">3</div><div class="desc">Buston–Zafarobod, Uchaska-1, and Kazakhstan.</div></div>
+  <div class="ledger-fig"><div class="lbl">Export markets</div><div class="num">30<sup>+</sup></div><div class="desc">Textile destinations by land and sea.</div></div>
+  <div class="ledger-fig"><div class="lbl">Cotton grade</div><div class="num">A<sup>+</sup></div><div class="desc">Certified export grade. Phytosanitary compliant.</div></div>
+</div>
+<div class="statement-section">
+  <div class="statement-q">Пахта аз <em>Осиёи Марказӣ</em> — ба фабрикаҳои <em>ҷаҳон.</em></div>
+  <div class="statement-body">
+    <p>Мо аз солҳои аввали Гурӯҳ дар дҳлези пахтаи Тоҷикистон фаъолият кардаем.</p>
+    <p>Қазоқистон мавқеи стратегии дуюмро медиҳад: нигаҳдорӣ ва коркард наздики марзи шимолӣ.</p>
+    <div class="statement-sig">— Safari Cotton Division<small>Dubai · 2026</small></div>
+  </div>
+</div>
+<div class="cta-section">
+  <h2>Барои харидани пахтаи <em>Осиёи Марказӣ</em> омодаед?</h2>
+  <p>Мо аз Тоҷикистон ва Қазоқистон ба фабрикаҳои нассоҷии ҷаҳонӣ содир мекунем.</p>
+  <div class="cta-actions">
+    <a class="btn-primary" href="../contact.html">Request a quote</a>
+    <a class="btn-outline" href="../index.html">Back to overview</a>
+  </div>
+</div>
+<footer>
+  <div class="foot-left">© Safari Group · 1991–2026</div>
+  <div class="foot-langs"><a href="../ru/cotton.html">🇷🇺 RU</a><a href="../bn/cotton.html">🇧🇩 BN</a><a href="../fa/cotton.html">🇮🇷 FA</a><a href="../tg/cotton.html">🇹🇯 TG</a><a href="../ar/cotton.html">🇦🇪 AR</a><a href="../kk/cotton.html">🇰🇿 KK</a><a href="../tr/cotton.html">🇹🇷 TR</a><a href="../uz/cotton.html">🇺🇿 UZ</a><a href="../zh/cotton.html">🇨🇳 ZH</a><a href="../cotton.html">🇬🇧 EN</a></div>
+  <div class="foot-right">
+    <a href="../contact.html">Тамос</a>
+    <a href="../index.html">Мурур</a>
+  </div>
+</footer>
+<script>
+document.addEventListener('click',function(e){if(!e.target.closest('.lang-drop')){const m=document.getElementById('lmenu');if(m)m.classList.remove('open')}});
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+let _chart=null;
+function fmt(n,d=2){return n!=null?n.toFixed(d):'—';}
+function fmtVol(n){if(!n)return'—';if(n>1e6)return(n/1e6).toFixed(1)+'M';if(n>1e3)return(n/1e3).toFixed(0)+'K';return n;}
+function setCard(pid,cid,price,change,pct){
+  const el=document.getElementById(pid),ch=document.getElementById(cid);
+  if(el)el.innerHTML=price!=null?fmt(price):'—';
+  if(ch&&change!=null){const up=change>=0;ch.innerHTML='<span class="'+(up?'up':'down')+'">'+(up?'▲':'▼')+' '+fmt(Math.abs(change))+' ('+fmt(Math.abs(pct))+'%)</span>';}
+}
+async function fetchQ(sym){
+  const url='https://query1.finance.yahoo.com/v8/finance/chart/'+sym+'?interval=1d&range=30d';
+  const r=await fetch('https://api.allorigins.win/get?url='+encodeURIComponent(url));
+  return JSON.parse((await r.json()).contents);
+}
+function buildChart(labels,data){
+  if(_chart){_chart.destroy();_chart=null;}
+  const ctx=document.getElementById('priceChart');
+  _chart=new Chart(ctx,{type:'line',data:{labels,datasets:[{label:'ICE Cotton (¢/lb)',data,borderColor:'#C9A84C',backgroundColor:'rgba(29,111,216,.07)',borderWidth:2,pointRadius:0,pointHoverRadius:4,fill:true,tension:.35}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.y.toFixed(2)+' ¢/lb'}}},scales:{x:{ticks:{color:'#9CA3AF',font:{size:11},maxTicksLimit:6},grid:{color:'rgba(0,0,0,.05)'}},y:{ticks:{color:'#9CA3AF',font:{size:11},callback:v=>v.toFixed(1)},grid:{color:'rgba(0,0,0,.05)'}}}}});
+}
+function showSpin(on){const s=document.getElementById('pspinner');if(s)s.style.display=on?'block':'none';}
+async function fetchAll(){
+  showSpin(true);
+  try{
+    const[ct,dxy,cl]=await Promise.all([fetchQ('CT=F'),fetchQ('DX-Y.NYB'),fetchQ('CL=F')]);
+    const ctM=ct?.chart?.result?.[0]?.meta,ctI=ct?.chart?.result?.[0]?.indicators?.quote?.[0],ts=ct?.chart?.result?.[0]?.timestamp;
+    if(ctM){
+      const p=ctM.regularMarketPrice,prev=ctM.chartPreviousClose||ctM.previousClose,ch=p-prev,pct=(ch/prev)*100;
+      setCard('ct-price','ct-change',p,ch,pct);
+      document.getElementById('ca-price').textContent=fmt(p+4.5);
+      document.getElementById('h52').textContent=fmt(ctM.fiftyTwoWeekHigh)+' ¢';
+      document.getElementById('l52').textContent=fmt(ctM.fiftyTwoWeekLow)+' ¢';
+      document.getElementById('open-v').textContent=fmt(ctM.regularMarketOpen||ctM.open)+' ¢';
+      document.getElementById('prev-c').textContent=fmt(prev)+' ¢';
+      document.getElementById('vol-v').textContent=fmtVol(ctM.regularMarketVolume);
+    }
+    if(ts&&ctI?.close)buildChart(ts.map(t=>{const d=new Date(t*1000);return d.toLocaleDateString('en-US',{month:'short',day:'numeric'});}),ctI.close);
+    const dM=dxy?.chart?.result?.[0]?.meta;
+    if(dM){const p=dM.regularMarketPrice,prev=dM.chartPreviousClose||dM.previousClose;setCard('dxy-price','dxy-change',p,p-prev,((p-prev)/prev)*100);}
+    const cM=cl?.chart?.result?.[0]?.meta;
+    if(cM){const p=cM.regularMarketPrice,prev=cM.chartPreviousClose||cM.previousClose;setCard('cl-price','cl-change',p,p-prev,((p-prev)/prev)*100);}
+    document.getElementById('price-ts').textContent='Last updated: '+new Date().toLocaleTimeString();
+  }catch(e){document.getElementById('price-ts').textContent='Market closed — cached data shown';}
+  showSpin(false);
+}
+fetchAll();setInterval(fetchAll,60000);
+</script>
+</body>
+</html>
