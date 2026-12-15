@@ -30,57 +30,74 @@
 <link rel="manifest" href="/site.webmanifest"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Vazirmatn:wght@400;600;700&display=swap"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap"/>
 <link rel="stylesheet" href="../site.css"/>
 </head>
 <body>
-<a class="skip" href="#main">الرئيسية ↓</a>
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="brand" href="index.html"><img src="../assets/logo.png" width="36" height="36" alt=""/><span>Safari Group</span></a>
-    <nav class="main-nav" aria-label="القائمة"><a href="index.html">الرئيسية</a><a href="cotton.html">القطن</a><a href="railway.html">النقل</a><a href="farms.html">الزراعة</a><a href="zehn.html" aria-current="page">Zehn</a><a href="contact.html">اتصل بنا</a></nav>
-    <details class="lang">
-      <summary aria-label="اللغة"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>العربية</span></summary>
-      <div class="lang-list"><a href="../zehn.html" hreflang="en" lang="en">English</a><a href="../ru/zehn.html" hreflang="ru" lang="ru">Русский</a><a href="../bn/zehn.html" hreflang="bn" lang="bn">বাংলা</a><a href="../fa/zehn.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/zehn.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/zehn.html" hreflang="ar" lang="ar" aria-current="true">العربية</a><a href="../kk/zehn.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/zehn.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/zehn.html" hreflang="zh" lang="zh">中文</a></div>
+<a class="skip" href="#main">الرئيسية</a>
+<nav class="nav" aria-label="القائمة">
+  <a class="nav-logo" href="index.html">
+    <img class="nav-mark" src="../assets/logo.png" width="30" height="30" alt=""/>
+    <span class="nav-name">Safari Group</span>
+  </a>
+  <div class="nav-links"><a href="index.html">الرئيسية</a><a href="cotton.html">القطن</a><a href="railway.html">النقل</a><a href="farms.html">الزراعة</a><a href="zehn.html" class="active" aria-current="page">Zehn</a><a href="contact.html">اتصل بنا</a></div>
+  <div class="nav-right">
+    <details class="lang-drop">
+      <summary class="lang-btn" aria-label="اللغة"><span>العربية</span><span aria-hidden="true">▾</span></summary>
+      <div class="lang-menu"><a href="../zehn.html" hreflang="en" lang="en">English</a><a href="../ru/zehn.html" hreflang="ru" lang="ru">Русский</a><a href="../bn/zehn.html" hreflang="bn" lang="bn">বাংলা</a><a href="../fa/zehn.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/zehn.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/zehn.html" hreflang="ar" lang="ar" class="active" aria-current="true">العربية</a><a href="../kk/zehn.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/zehn.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/zehn.html" hreflang="zh" lang="zh">中文</a></div>
     </details>
-    <details class="mobile-menu">
-      <summary>القائمة</summary>
-      <nav class="mobile-list" aria-label="القائمة"><a href="index.html">الرئيسية</a><a href="cotton.html">القطن</a><a href="railway.html">النقل</a><a href="farms.html">الزراعة</a><a href="zehn.html" aria-current="page">Zehn</a><a href="contact.html">اتصل بنا</a></nav>
-    </details>
+    <button class="nav-burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
   </div>
-</header>
+</nav>
+<div class="nav-drawer" id="drawer">
+  <a href="index.html">الرئيسية</a><a href="cotton.html">القطن</a><a href="railway.html">النقل</a><a href="farms.html">الزراعة</a><a href="zehn.html" class="active" aria-current="page">Zehn</a><a href="contact.html">اتصل بنا</a>
+  <a class="btn-p drawer-cta" href="contact.html">اطلب عرض سعر</a>
+  <div class="drawer-langs"><a href="../zehn.html" hreflang="en" lang="en">English</a><a href="../ru/zehn.html" hreflang="ru" lang="ru">Русский</a><a href="../bn/zehn.html" hreflang="bn" lang="bn">বাংলা</a><a href="../fa/zehn.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/zehn.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/zehn.html" hreflang="ar" lang="ar" class="active">العربية</a><a href="../kk/zehn.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/zehn.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/zehn.html" hreflang="zh" lang="zh">中文</a></div>
+</div>
 <main id="main">
-<section class="hero"><div class="wrap narrow"><p class="eyebrow">Zehn</p><h1>Zehn: كتاب كامل في نحو 15 دقيقة</h1><p class="lead">Zehn هو تطبيق ملخصات الكتب من Safari Group. يحوّل أكثر من 10,000 كتاب غير روائي إلى ملخصات صوتية ونصية مدتها 15 إلى 20 دقيقة.</p>
-<div class="actions"><a class="btn btn-gold" href="https://thezehnapp.com" rel="noopener">احصل على Zehn</a></div></div></section>
-<section class="section"><div class="wrap narrow">
-  <h2>ما الذي تحصل عليه</h2>
-  <ul class="checks"><li>مكتبات كاملة بالإنجليزية والعربية والروسية والطاجيكية والهندية والأردية</li><li>صوت مسرود مع سرعة التشغيل ومؤقت النوم والإشارات المرجعية</li><li>نص يتم تمييزه أثناء الاستماع</li><li>Ask AI في كل كتاب، يجيب من أفكار الكتاب نفسه</li><li>مكتبة مرتبة حسب الموضوع، ونادي كتاب، وأهداف وسلاسل يومية</li><li>تنزيل مجاني على iPhone و iPad و Android، مع كتاب مجاني كل يوم</li></ul>
-  <p><a href="https://thezehnapp.com" rel="noopener">thezehnapp.com</a></p>
+<section class="hero hero-solo">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge"><span class="badge-dot"><span></span></span><span class="badge-text">Zehn</span></div>
+      <h1>Zehn: كتاب كامل في نحو 15 دقيقة</h1>
+      <p class="hero-p">Zehn هو تطبيق ملخصات الكتب من Safari Group. يحوّل أكثر من 10,000 كتاب غير روائي إلى ملخصات صوتية ونصية مدتها 15 إلى 20 دقيقة.</p>
+      <div class="hero-btns"><a class="btn-p" href="https://thezehnapp.com" rel="noopener">احصل على Zehn <span class="arr">→</span></a></div>
+    </div>
+    
+  </div>
+</section>
+<section class="sect"><div class="wrap">
+  <div class="sect-head"><p class="sect-eye">Zehn</p><h2 class="sect-title">ما الذي تحصل عليه</h2></div>
+  <div class="divs-grid"><article class="div-card"><span class="div-tag">Zehn</span><p>مكتبات كاملة بالإنجليزية والعربية والروسية والطاجيكية والهندية والأردية</p></article><article class="div-card"><span class="div-tag">Zehn</span><p>صوت مسرود مع سرعة التشغيل ومؤقت النوم والإشارات المرجعية</p></article><article class="div-card"><span class="div-tag">Zehn</span><p>نص يتم تمييزه أثناء الاستماع</p></article><article class="div-card"><span class="div-tag">Zehn</span><p>Ask AI في كل كتاب، يجيب من أفكار الكتاب نفسه</p></article><article class="div-card"><span class="div-tag">Zehn</span><p>مكتبة مرتبة حسب الموضوع، ونادي كتاب، وأهداف وسلاسل يومية</p></article><article class="div-card"><span class="div-tag">Zehn</span><p>تنزيل مجاني على iPhone و iPad و Android، مع كتاب مجاني كل يوم</p></article></div>
 </div></section>
 </main>
-<footer class="site-footer">
-  <div class="wrap foot-grid">
-    <div>
-      <div class="brand brand-foot"><img src="../assets/logo.png" width="32" height="32" alt=""/><span>Safari Group</span></div>
-      <p>Safari Group شركة تجارية مقرها دبي. نورّد القطن من طاجيكستان وكازاخستان وننقله بعربات السكك الحديدية والشاحنات المملوكة لنا.</p>
+<footer>
+  <div class="foot">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="foot-logo"><img class="foot-logo-mark" src="../assets/logo.png" width="26" height="26" alt=""/><span class="foot-logo-name">Safari Group</span></div>
+        <p class="foot-tagline">Safari Group شركة تجارية مقرها دبي. نورّد القطن من طاجيكستان وكازاخستان وننقله بعربات السكك الحديدية والشاحنات المملوكة لنا.</p>
+        <div class="foot-contact-links"><a href="tel:+992907009008"><span dir="ltr">+992 90 700 9008</span></a><a href="https://wa.me/992907009008" rel="noopener">WhatsApp</a><a href="mailto:info@safarigrp.com">info@safarigrp.com</a></div>
+      </div>
+      <div class="foot-col"><h2>الصفحات</h2><ul><li><a href="index.html">الرئيسية</a></li><li><a href="cotton.html">القطن</a></li><li><a href="railway.html">النقل</a></li><li><a href="farms.html">الزراعة</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">اتصل بنا</a></li></ul></div>
+      <div class="foot-col"><h2>المقر الرئيسي</h2><ul class="foot-addr"><li>دبي، الإمارات العربية المتحدة</li><li class="foot-addr-h">مكتب طاجيكستان</li><li>طريق دوشنبه–تشاناك، ولاية صغد، طاجيكستان</li></ul></div>
     </div>
-    <div>
-      <h2>الصفحات</h2>
-      <ul><li><a href="index.html">الرئيسية</a></li><li><a href="cotton.html">القطن</a></li><li><a href="railway.html">النقل</a></li><li><a href="farms.html">الزراعة</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">اتصل بنا</a></li></ul>
-    </div>
-    <div>
-      <h2>التواصل</h2>
-      <ul>
-        <li><a href="tel:+992907009008"><span dir="ltr">+992 90 700 9008</span></a></li>
-        <li><a href="https://wa.me/992907009008" rel="noopener">WhatsApp</a></li>
-        <li><a href="mailto:info@safarigrp.com">info@safarigrp.com</a></li>
-        <li>دبي، الإمارات العربية المتحدة</li>
-        <li>طريق دوشنبه–تشاناك، ولاية صغد، طاجيكستان</li>
-      </ul>
+    <div class="foot-bottom">
+      <div class="foot-copy">© 2026 Safari Group</div>
+      <div class="foot-langs"><a href="../index.html" hreflang="en" lang="en">English</a><a href="../ru/index.html" hreflang="ru" lang="ru">Русский</a><a href="../bn/index.html" hreflang="bn" lang="bn">বাংলা</a><a href="../fa/index.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/index.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/index.html" hreflang="ar" lang="ar">العربية</a><a href="../kk/index.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/index.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/index.html" hreflang="zh" lang="zh">中文</a></div>
     </div>
   </div>
-  <div class="wrap foot-base">© 2026 Safari Group</div>
 </footer>
-
+<script>
+(function(){
+  var b=document.getElementById('burger'),d=document.getElementById('drawer');
+  if(!b||!d)return;
+  function set(o){d.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));document.body.classList.toggle('menu-open',o);}
+  b.addEventListener('click',function(){set(!d.classList.contains('open'));});
+  d.querySelectorAll('a').forEach(function(x){x.addEventListener('click',function(){set(false);});});
+  document.addEventListener('keydown',function(ev){if(ev.key==='Escape')set(false);});
+  document.addEventListener('click',function(ev){var l=document.querySelector('.lang-drop[open]');if(l&&!l.contains(ev.target))l.removeAttribute('open');});
+})();
+</script>
 </body>
 </html>
