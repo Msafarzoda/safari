@@ -114,7 +114,7 @@ img{display:block;max-width:100%}
 .price-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
 .price-live-dot{width:8px;height:8px;border-radius:50%;background:#16A34A;animation:pulse 2s infinite;display:inline-block;margin-right:6px}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
-.price-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:1.5rem}
+.price-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:1.5rem}
 .price-card{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1rem 1.25rem;position:relative}
 .price-card-lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin-bottom:.5rem}
 .price-card-val{font-family:'Playfair Display',serif;font-size:1.8rem;color:#0A1838;line-height:1;margin-bottom:3px}
@@ -206,17 +206,17 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:1.2
   </div>
   <div class="lang-drop">
     <button class="lang-btn" onclick="document.getElementById('lmenu').classList.toggle('open')">🇺🇿 UZ ▾</button>
-    <div class="lang-menu" id="lmenu"><a href="../cotton.html">🇬🇧 English</a><a href="../ru/cotton.html">🇷🇺 Русский</a><a href="../bn/cotton.html">🇧🇩 বাংলা</a><a href="../fa/cotton.html">🇮🇷 فارسی</a><a href="../tg/cotton.html">🇹🇯 Тоҷикӣ</a><a href="../ar/cotton.html">🇦🇪 العربية</a><a href="../kk/cotton.html">🇰🇿 Қазақша</a><a href="../tr/cotton.html">🇹🇷 Türkçe</a><a href="../uz/cotton.html" class="active">🇺🇿 O'zbek</a><a href="../zh/cotton.html">🇨🇳 中文</a></div>
+    <div class="lang-menu" id="lmenu"><a href="../cotton.html">🇬🇧 English</a><a href="../ru/cotton.html">🇷🇺 Русский</a><a href="../bn/cotton.html">🇧🇩 বাংলা</a><a href="../fa/cotton.html">🇮🇷 فارسی</a><a href="../tg/cotton.html">🇹🇯 Тоҷикӣ</a><a href="../ar/cotton.html">🇦🇪 العربية</a><a href="../kk/cotton.html">🇰🇿 Қазақша</a><a href="../uz/cotton.html" class="active">🇺🇿 O'zbek</a><a href="../zh/cotton.html">🇨🇳 中文</a></div>
   </div>
 </nav>
 <div class="hero">
   <div>
-    <div class="hero-pill"><div class="hero-pill-dot"><span></span></div><span class="hero-pill-text">Live Market Data · ICE Cotton</span></div>
+    <div class="hero-pill"><div class="hero-pill-dot"><span></span></div><span class="hero-pill-text">Tajikistan · Kazakhstan · Export cotton</span></div>
     <h1>Markaziy Osiyo paxtasi,<br/><em>butun dunyoda</em> sotiladi.</h1>
     <p class="hero-p">Buston–Zafarobod yo'lagi, Uchaska-1 chegara o'tkazgichi (faqat Tojikiston tomoni) va Qozog'iston ombori orqali eksport qilamiz.</p>
     <div class="hero-actions">
       <a class="btn-primary" href="../contact.html">Request a quote</a>
-      <a class="btn-outline" href="#prices">Live prices ↓</a>
+      <a class="btn-outline" href="#prices">World benchmark price ↓</a>
     </div>
   </div>
   <div class="hero-card">
@@ -224,7 +224,7 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:1.2
       <div class="hc-label">ICE Cotton No.2</div>
       <div class="hc-grade">Front Month</div>
       <div class="hc-sub">US cents per lb</div>
-      <div class="hc-status"><div class="hc-status-dot"></div><span>Market Open</span></div>
+      <div class="hc-status"><div class="hc-status-dot"></div><span>Delayed benchmark</span></div>
     </div>
     <div class="hc-rows">
       <div class="hc-row"><span class="hc-row-l">Tajikistan ops</span><span class="hc-row-r">Buston → Zafarobod</span></div>
@@ -238,24 +238,23 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:1.2
 <div class="stats-bar">
   <div class="stat-item"><div class="stat-num">3</div><div class="stat-lbl">Active corridors</div></div>
   <div class="stat-item"><div class="stat-num">2</div><div class="stat-lbl">Countries</div></div>
-  <div class="stat-item"><div class="stat-num">Grade A+</div><div class="stat-lbl">Cotton quality</div></div>
+  <div class="stat-item"><div class="stat-num">Land · Sea</div><div class="stat-lbl">Export routes</div></div>
   <div class="stat-item"><div class="stat-num">30+</div><div class="stat-lbl">Export markets</div></div>
 </div>
 <div id="prices" class="price-section">
   <div class="price-header">
     <div style="display:flex;align-items:center;gap:8px">
       <span class="price-live-dot"></span>
-      <div class="section-eyebrow" style="margin:0">Live Commodity Prices</div>
+      <div class="section-eyebrow" style="margin:0">Market reference</div>
     </div>
     <button class="price-refresh" onclick="fetchAll()"><span id="pspinner" class="spinner"></span> Refresh</button>
   </div>
-  <div class="section-title">Cotton market, in real time.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">ICE Futures · auto-refreshes every 60 seconds · data via Yahoo Finance</div>
+  <div class="section-title">World cotton benchmark.</div>
+  <div class="section-sub" style="margin-bottom:1.5rem">ICE Cotton No.2 futures, delayed quote via Yahoo Finance. This is the world reference price, not our selling price. Prices for our cotton depend on origin, grade, volume and delivery terms, so please ask us for a quote.</div>
   <div class="price-cards">
-    <div class="price-card"><span class="price-badge badge-live">LIVE</span><div class="price-card-lbl">ICE Cotton No.2</div><div class="price-card-val" id="ct-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">US cents / lb</div><div class="price-card-chg" id="ct-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
-    <div class="price-card"><span class="price-badge badge-est">EST</span><div class="price-card-lbl">Cotlook A Index</div><div class="price-card-val" id="ca-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">US cents / lb</div><div class="price-card-chg neutral">Derived from ICE</div></div>
-    <div class="price-card"><span class="price-badge badge-live">LIVE</span><div class="price-card-lbl">DXY (USD Index)</div><div class="price-card-val" id="dxy-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">Index</div><div class="price-card-chg" id="dxy-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
-    <div class="price-card"><span class="price-badge badge-live">LIVE</span><div class="price-card-lbl">Crude Oil (WTI)</div><div class="price-card-val" id="cl-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">USD / barrel</div><div class="price-card-chg" id="cl-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
+    <div class="price-card"><span class="price-badge badge-live">DELAYED</span><div class="price-card-lbl">ICE Cotton No.2</div><div class="price-card-val" id="ct-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">US cents / lb</div><div class="price-card-chg" id="ct-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
+    <div class="price-card"><span class="price-badge badge-live">DELAYED</span><div class="price-card-lbl">DXY (USD Index)</div><div class="price-card-val" id="dxy-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">Index</div><div class="price-card-chg" id="dxy-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
+    <div class="price-card"><span class="price-badge badge-live">DELAYED</span><div class="price-card-lbl">Crude Oil (WTI)</div><div class="price-card-val" id="cl-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">USD / barrel</div><div class="price-card-chg" id="cl-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
   </div>
   <div class="chart-wrap"><div class="chart-inner"><canvas id="priceChart"></canvas></div></div>
   <div class="info-grid">
@@ -315,7 +314,7 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:1.2
 </div>
 <footer>
   <div class="foot-left">© Safari Group · 1991–2026</div>
-  <div class="foot-langs"><a href="../ru/cotton.html">🇷🇺 RU</a><a href="../bn/cotton.html">🇧🇩 BN</a><a href="../fa/cotton.html">🇮🇷 FA</a><a href="../tg/cotton.html">🇹🇯 TG</a><a href="../ar/cotton.html">🇦🇪 AR</a><a href="../kk/cotton.html">🇰🇿 KK</a><a href="../tr/cotton.html">🇹🇷 TR</a><a href="../uz/cotton.html">🇺🇿 UZ</a><a href="../zh/cotton.html">🇨🇳 ZH</a><a href="../cotton.html">🇬🇧 EN</a></div>
+  <div class="foot-langs"><a href="../ru/cotton.html">🇷🇺 RU</a><a href="../bn/cotton.html">🇧🇩 BN</a><a href="../fa/cotton.html">🇮🇷 FA</a><a href="../tg/cotton.html">🇹🇯 TG</a><a href="../ar/cotton.html">🇦🇪 AR</a><a href="../kk/cotton.html">🇰🇿 KK</a><a href="../uz/cotton.html">🇺🇿 UZ</a><a href="../zh/cotton.html">🇨🇳 ZH</a><a href="../cotton.html">🇬🇧 EN</a></div>
   <div class="foot-right">
     <a href="../contact.html">Aloqa</a>
     <a href="../index.html">Umumiy ko'rinish</a>
@@ -353,7 +352,6 @@ async function fetchAll(){
     if(ctM){
       const p=ctM.regularMarketPrice,prev=ctM.chartPreviousClose||ctM.previousClose,ch=p-prev,pct=(ch/prev)*100;
       setCard('ct-price','ct-change',p,ch,pct);
-      document.getElementById('ca-price').textContent=fmt(p+4.5);
       document.getElementById('h52').textContent=fmt(ctM.fiftyTwoWeekHigh)+' ¢';
       document.getElementById('l52').textContent=fmt(ctM.fiftyTwoWeekLow)+' ¢';
       document.getElementById('open-v').textContent=fmt(ctM.regularMarketOpen||ctM.open)+' ¢';
@@ -365,8 +363,8 @@ async function fetchAll(){
     if(dM){const p=dM.regularMarketPrice,prev=dM.chartPreviousClose||dM.previousClose;setCard('dxy-price','dxy-change',p,p-prev,((p-prev)/prev)*100);}
     const cM=cl?.chart?.result?.[0]?.meta;
     if(cM){const p=cM.regularMarketPrice,prev=cM.chartPreviousClose||cM.previousClose;setCard('cl-price','cl-change',p,p-prev,((p-prev)/prev)*100);}
-    document.getElementById('price-ts').textContent='Last updated: '+new Date().toLocaleTimeString();
-  }catch(e){document.getElementById('price-ts').textContent='Market closed — cached data shown';}
+    document.getElementById('price-ts').textContent=ctM&&ctM.regularMarketTime?'Quote time: '+new Date(ctM.regularMarketTime*1000).toLocaleString():'Quote time unavailable';
+  }catch(e){document.getElementById('price-ts').textContent='Prices could not load just now. See the latest ICE cotton price on Yahoo Finance (link above).';}
   showSpin(false);
 }
 fetchAll();setInterval(fetchAll,60000);

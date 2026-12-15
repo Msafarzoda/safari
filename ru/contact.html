@@ -141,7 +141,6 @@ footer{background:var(--navy-2);border-top:1px solid rgba(255,255,255,.07)}
         <a href="../tg/contact.html">🇹🇯 Тоҷикӣ</a>
         <a href="../ar/contact.html">🇦🇪 العربية</a>
         <a href="../kk/contact.html">🇰🇿 Қазақша</a>
-        <a href="../tr/contact.html">🇹🇷 Türkçe</a>
         <a href="../uz/contact.html">🇺🇿 O'zbek</a>
         <a href="../zh/contact.html">🇨🇳 中文</a>
       </div>
@@ -177,7 +176,6 @@ footer{background:var(--navy-2);border-top:1px solid rgba(255,255,255,.07)}
     <a href="../tg/contact.html">🇹🇯 TG</a>
     <a href="../ar/contact.html">🇦🇪 AR</a>
     <a href="../kk/contact.html">🇰🇿 KK</a>
-    <a href="../tr/contact.html">🇹🇷 TR</a>
     <a href="../uz/contact.html">🇺🇿 UZ</a>
     <a href="../zh/contact.html">🇨🇳 ZH</a>
   </div>
@@ -191,7 +189,7 @@ footer{background:var(--navy-2);border-top:1px solid rgba(255,255,255,.07)}
   <div class="contact-grid">
     <div>
       <div class="section-eyebrow" style="margin-bottom:1.5rem">Свяжитесь с нами</div>
-      <form class="form" onsubmit="return false">
+      <form class="form" onsubmit="return sgMail(this)">
         <div class="row"><label>Full name</label><input type="text" placeholder="Your full name" /></div>
         <div class="row"><label>Company</label><input type="text" placeholder="Company / organisation" /></div>
         <div class="row"><label>Email address</label><input type="email" placeholder="you@company.com" /></div>
@@ -207,7 +205,6 @@ footer{background:var(--navy-2);border-top:1px solid rgba(255,255,255,.07)}
         <div class="ic-lbl">Address</div>
         <p style="white-space:pre-line">Safari House, Deira
 Dubai, United Arab Emirates
-+971 (0)4 000 0000
 info@safarigrp.com</p>
       </div>
       <div class="info-card">
@@ -276,7 +273,6 @@ cotton@safarigrp.com</p>
         <a href="../tg/contact.html">🇹🇯 TG</a>
         <a href="../ar/contact.html">🇦🇪 AR</a>
         <a href="../kk/contact.html">🇰🇿 KK</a>
-        <a href="../tr/contact.html">🇹🇷 TR</a>
         <a href="../uz/contact.html">🇺🇿 UZ</a>
         <a href="../zh/contact.html">🇨🇳 ZH</a>
       </div>
@@ -285,6 +281,16 @@ cotton@safarigrp.com</p>
 </footer>
 <script>
 (function(){var burger=document.getElementById('burger');var drawer=document.getElementById('drawer');var close=document.getElementById('drawer-close');if(!burger||!drawer)return;burger.addEventListener('click',function(){var open=drawer.classList.toggle('open');burger.setAttribute('aria-expanded',String(open));drawer.setAttribute('aria-hidden',String(!open));var s=burger.querySelectorAll('span');if(open){s[0].style.transform='rotate(45deg) translate(4.5px,4.5px)';s[1].style.opacity='0';s[2].style.transform='rotate(-45deg) translate(4.5px,-4.5px)';}else{s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';}});if(close)close.addEventListener('click',function(){drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');drawer.setAttribute('aria-hidden','true');var s=burger.querySelectorAll('span');s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';});drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');});});document.addEventListener('click',function(e){if(!e.target.closest('.lang-drop')){var m=document.getElementById('lmenu');if(m)m.classList.remove('open');}});})();
+</script>
+<script>
+function sgMail(f){
+  var lines=[].map.call(f.querySelectorAll('input,select,textarea'),function(e){
+    var r=e.closest('.row'),l=r&&r.querySelector('label');
+    return (l?l.textContent:'')+': '+e.value;
+  });
+  location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent('Website enquiry')+'&body='+encodeURIComponent(lines.join('\n'));
+  return false;
+}
 </script>
 </body>
 </html>

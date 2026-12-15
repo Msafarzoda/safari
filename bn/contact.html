@@ -206,7 +206,7 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:1.2
   </div>
   <div class="lang-drop">
     <button class="lang-btn" onclick="document.getElementById('lmenu').classList.toggle('open')">🇧🇩 BN ▾</button>
-    <div class="lang-menu" id="lmenu"><a href="../contact.html">🇬🇧 English</a><a href="../ru/contact.html">🇷🇺 Русский</a><a href="../bn/contact.html" class="active">🇧🇩 বাংলা</a><a href="../fa/contact.html">🇮🇷 فارسی</a><a href="../tg/contact.html">🇹🇯 Тоҷикӣ</a><a href="../ar/contact.html">🇦🇪 العربية</a><a href="../kk/contact.html">🇰🇿 Қазақша</a><a href="../tr/contact.html">🇹🇷 Türkçe</a><a href="../uz/contact.html">🇺🇿 O'zbek</a><a href="../zh/contact.html">🇨🇳 中文</a></div>
+    <div class="lang-menu" id="lmenu"><a href="../contact.html">🇬🇧 English</a><a href="../ru/contact.html">🇷🇺 Русский</a><a href="../bn/contact.html" class="active">🇧🇩 বাংলা</a><a href="../fa/contact.html">🇮🇷 فارسی</a><a href="../tg/contact.html">🇹🇯 Тоҷикӣ</a><a href="../ar/contact.html">🇦🇪 العربية</a><a href="../kk/contact.html">🇰🇿 Қазақша</a><a href="../uz/contact.html">🇺🇿 O'zbek</a><a href="../zh/contact.html">🇨🇳 中文</a></div>
   </div>
 </nav>
 <div class="hero" style="grid-template-columns:1fr;max-width:700px;margin:auto">
@@ -220,7 +220,7 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:1.2
   <div class="contact-grid">
     <div>
       <div class="section-eyebrow" style="margin-bottom:1.5rem">Full name</div>
-      <form class="form" onsubmit="return false">
+      <form class="form" onsubmit="return sgMail(this)">
         <div class="row"><label>Full name</label><input type="text" placeholder="Your full name" /></div>
         <div class="row"><label>Company</label><input type="text" placeholder="Company / organisation" /></div>
         <div class="row"><label>Email address</label><input type="email" placeholder="you@company.com" /></div>
@@ -236,7 +236,6 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:1.2
         <div class="ic-lbl">Address</div>
         <p style="white-space:pre-line">Safari House, Deira
 Dubai, United Arab Emirates
-+971 (0)4 000 0000
 info@safarigrp.com</p>
       </div>
       <div class="info-card">
@@ -264,7 +263,7 @@ cotton@safarigrp.com</p>
 </div>
 <footer>
   <div class="foot-left">© Safari Group · 1991–2026</div>
-  <div class="foot-langs"><a href="../ru/contact.html">🇷🇺 RU</a><a href="../bn/contact.html">🇧🇩 BN</a><a href="../fa/contact.html">🇮🇷 FA</a><a href="../tg/contact.html">🇹🇯 TG</a><a href="../ar/contact.html">🇦🇪 AR</a><a href="../kk/contact.html">🇰🇿 KK</a><a href="../tr/contact.html">🇹🇷 TR</a><a href="../uz/contact.html">🇺🇿 UZ</a><a href="../zh/contact.html">🇨🇳 ZH</a><a href="../contact.html">🇬🇧 EN</a></div>
+  <div class="foot-langs"><a href="../ru/contact.html">🇷🇺 RU</a><a href="../bn/contact.html">🇧🇩 BN</a><a href="../fa/contact.html">🇮🇷 FA</a><a href="../tg/contact.html">🇹🇯 TG</a><a href="../ar/contact.html">🇦🇪 AR</a><a href="../kk/contact.html">🇰🇿 KK</a><a href="../uz/contact.html">🇺🇿 UZ</a><a href="../zh/contact.html">🇨🇳 ZH</a><a href="../contact.html">🇬🇧 EN</a></div>
   <div class="foot-right">
     <a href="../contact.html">যোগাযোগ</a>
     <a href="../index.html">সংক্ষিপ্ত বিবরণ</a>
@@ -272,6 +271,16 @@ cotton@safarigrp.com</p>
 </footer>
 <script>
 document.addEventListener('click',function(e){if(!e.target.closest('.lang-drop')){const m=document.getElementById('lmenu');if(m)m.classList.remove('open')}});
+</script>
+<script>
+function sgMail(f){
+  var lines=[].map.call(f.querySelectorAll('input,select,textarea'),function(e){
+    var r=e.closest('.row'),l=r&&r.querySelector('label');
+    return (l?l.textContent:'')+': '+e.value;
+  });
+  location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent('Website enquiry')+'&body='+encodeURIComponent(lines.join('\n'));
+  return false;
+}
 </script>
 </body>
 </html>
