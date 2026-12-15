@@ -2,8 +2,32 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<title>Zehn — Safari Group</title>
+<title>Zehn | Safari Group</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="description" content="Zehn is Safari Group&#x27;s book-summary app. It turns 10,000+ non-fiction books into 15 to 20 minute audio and text summaries."/>
+<link rel="canonical" href="https://safarigrp.com/zehn.html"/>
+<link rel="alternate" hreflang="en" href="https://safarigrp.com/zehn.html"/>
+<link rel="alternate" hreflang="ru" href="https://safarigrp.com/ru/zehn.html"/>
+<link rel="alternate" hreflang="bn" href="https://safarigrp.com/bn/zehn.html"/>
+<link rel="alternate" hreflang="fa" href="https://safarigrp.com/fa/zehn.html"/>
+<link rel="alternate" hreflang="tg" href="https://safarigrp.com/tg/zehn.html"/>
+<link rel="alternate" hreflang="ar" href="https://safarigrp.com/ar/zehn.html"/>
+<link rel="alternate" hreflang="kk" href="https://safarigrp.com/kk/zehn.html"/>
+<link rel="alternate" hreflang="uz" href="https://safarigrp.com/uz/zehn.html"/>
+<link rel="alternate" hreflang="zh" href="https://safarigrp.com/zh/zehn.html"/>
+<link rel="alternate" hreflang="x-default" href="https://safarigrp.com/zehn.html"/>
+<meta property="og:title" content="Zehn | Safari Group"/>
+<meta property="og:description" content="Zehn is Safari Group&#x27;s book-summary app. It turns 10,000+ non-fiction books into 15 to 20 minute audio and text summaries."/>
+<meta property="og:url" content="https://safarigrp.com/zehn.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://safarigrp.com/assets/logo.png"/>
+<meta property="og:site_name" content="Safari Group"/>
+<meta name="theme-color" content="#0A1838"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
 <style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap');
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--navy:#0A1838;--navy-2:#0D1F4E;--gold:#C9A84C;--gold-soft:#B89540;--cream:#FFFDF8;--cream-2:#F5F3EE;--border:#E8E4D8;--border-light:#F0EDE6;--muted:#9CA3AF;--body:#4B5563;--max-w:1160px;--px:clamp(1.25rem,5vw,2.5rem)}
@@ -131,179 +155,213 @@ footer{background:var(--navy);color:#fff;padding:4rem var(--px) 2rem}
   .cta-section{padding:3.5rem var(--px)}
   .foot-top{grid-template-columns:1fr;gap:2.5rem}
   .foot-bottom{flex-direction:column;align-items:flex-start}
-}</style>
+}
+/* readability polish: same design, larger small text, stronger grey */
+:root{--muted:#6B7280}
+.nav-links a{font-size:14.5px}
+.lang-btn,.lang-menu a,.drawer-langs a{font-size:14px}
+.btn-primary,.btn-p,.btn-outline,.btn-o{font-size:15px;min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn-wa svg{color:#0B7A3E;flex:none}
+.hero-pill-text,.badge-text{font-size:13px}
+.hero-p{font-size:17px;line-height:1.75}
+.hc-label,.hcard-lbl,.section-eyebrow,.sect-eye,.ops-card .tag,.div-tag,.db-eyebrow,.db-eye,.foot-col h5,.form label,.info-card .ic-lbl{font-size:12px}
+.hc-sub,.hcard-sub,.hc-status span,.hcard-status span,.stat-lbl,.stat-l{font-size:13.5px}
+.hc-row,.hcard-row{font-size:14.5px;gap:14px}
+.hc-row-r,.hcard-row-r{text-align:end}
+.hc-btn,.hcard-cta{font-size:14.5px}
+.section-sub,.sect-sub{font-size:16px;line-height:1.75}
+.ops-card p,.div-card p,.step-card p{font-size:15.5px;line-height:1.75}
+.ops-card ul li,.div-card ul li,.info-card ul li{font-size:15px}
+.ops-card h3,.div-card h3{line-height:1.3}
+.db-feat-title{font-size:15px}.db-feat-sub{font-size:14px}
+.foot-tagline,.foot-contact-links a,.foot-col ul a,.foot-col ul li{font-size:14.5px}
+.foot-col ul li{color:rgba(255,255,255,.75);line-height:1.6}
+.foot-tagline{color:rgba(255,255,255,.72)}.foot-contact-links a{color:rgba(255,255,255,.85)}.foot-col ul a{color:rgba(255,255,255,.75)}
+.foot-copy,.foot-left{font-size:13px;color:rgba(255,255,255,.6)}.foot-langs a{font-size:12.5px}
+.info-card p{font-size:15.5px;line-height:1.7}
+.form input,.form select,.form textarea{font-size:16px;border-color:#948E7F}
+.form-note{font-size:14px;color:var(--muted);margin-top:.6rem}
+html[dir="rtl"] *{letter-spacing:0!important}
+html[lang="fa"] body,html[lang="ar"] body,html[lang="fa"] :is(h1,h2,h3,h4,em,.section-title,.sect-title,.db-h,.db-title,.hc-grade,.hcard-grade,.stat-num,.stat-n,.nav-name,.foot-logo-name),html[lang="ar"] :is(h1,h2,h3,h4,em,.section-title,.sect-title,.db-h,.db-title,.hc-grade,.hcard-grade,.stat-num,.stat-n,.nav-name,.foot-logo-name){font-family:'Vazirmatn',Tahoma,sans-serif}
+html[lang="bn"] body{font-family:'Hanken Grotesk','Noto Sans Bengali',system-ui,sans-serif}
+html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif}
+@media(max-width:540px){.hero-actions,.hero-btns,.cta-actions,.cta-btns{flex-direction:column;align-items:stretch}.hc-row,.hcard-row{font-size:14px}}
+</style>
 </head>
 <body>
-<nav class="nav">
+
+<nav class="nav" aria-label="Menu">
   <a class="nav-logo" href="index.html">
     <img class="nav-mark" src="assets/laurel.png" alt="Safari Group"/>
     <div class="nav-name">Safari Group</div>
   </a>
   <div class="nav-links">
-    <a href="index.html">Overview</a>
-    <a href="railway.html">Railway</a>
-    <a href="farms.html">Agriculture</a>
-    <a href="trucking.html">Logistics</a>
+    <a href="index.html">Home</a>
     <a href="cotton.html">Cotton</a>
-    <a href="car-transport.html">Auto Transport</a>
+    <a href="railway.html">Transport</a>
+    <a href="farms.html">Agriculture</a>
     <a class="active" href="zehn.html">Zehn</a>
     <a href="contact.html">Contact</a>
   </div>
   <div class="nav-right">
     <div class="lang-drop">
-      <button class="lang-btn" onclick="document.getElementById('lmenu').classList.toggle('open')">🇬🇧 EN ▾</button>
+      <button class="lang-btn" type="button" aria-label="Language" onclick="document.getElementById('lmenu').classList.toggle('open')">🇬🇧 EN ▾</button>
       <div class="lang-menu" id="lmenu">
-        <a href="zehn.html" class="active">🇬🇧 English</a>
-        <a href="ru/zehn.html">🇷🇺 Русский</a>
-        <a href="bn/zehn.html">🇧🇩 বাংলা</a>
-        <a href="fa/zehn.html">🇮🇷 فارسی</a>
-        <a href="tg/zehn.html">🇹🇯 Тоҷикӣ</a>
-        <a href="ar/zehn.html">🇦🇪 العربية</a>
-        <a href="kk/zehn.html">🇰🇿 Қазақша</a>
-        <a href="tr/zehn.html">🇹🇷 Türkçe</a>
-        <a href="uz/zehn.html">🇺🇿 O'zbek</a>
-        <a href="zh/zehn.html">🇨🇳 中文</a>
+        <a href="zehn.html" class="active" lang="en">🇬🇧 English</a>
+        <a href="ru/zehn.html" lang="ru">🇷🇺 Русский</a>
+        <a href="bn/zehn.html" lang="bn">🇧🇩 বাংলা</a>
+        <a href="fa/zehn.html" lang="fa">🇮🇷 فارسی</a>
+        <a href="tg/zehn.html" lang="tg">🇹🇯 Тоҷикӣ</a>
+        <a href="ar/zehn.html" lang="ar">🇦🇪 العربية</a>
+        <a href="kk/zehn.html" lang="kk">🇰🇿 Қазақша</a>
+        <a href="uz/zehn.html" lang="uz">🇺🇿 Oʻzbekcha</a>
+        <a href="zh/zehn.html" lang="zh">🇨🇳 中文</a>
       </div>
     </div>
-    <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
+    <button class="nav-burger" id="burger" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
 </nav>
 <div class="nav-drawer" id="drawer" aria-hidden="true">
-  <a href="index.html">Overview</a>
-  <a href="railway.html">Railway</a>
-  <a href="farms.html">Agriculture</a>
-  <a href="trucking.html">Logistics</a>
-  <a href="cotton.html">Cotton</a>
-  <a href="car-transport.html">Auto Transport</a>
-  <a class="active" href="zehn.html">Zehn</a>
-  <a href="contact.html">Contact</a>
+    <a href="index.html">Home</a>
+    <a href="cotton.html">Cotton</a>
+    <a href="railway.html">Transport</a>
+    <a href="farms.html">Agriculture</a>
+    <a class="active" href="zehn.html">Zehn</a>
+    <a href="contact.html">Contact</a>
   <div class="drawer-langs">
-    <a href="zehn.html">🇬🇧 EN</a>
-    <a href="ru/zehn.html">🇷🇺 RU</a>
-    <a href="bn/zehn.html">🇧🇩 BN</a>
-    <a href="fa/zehn.html">🇮🇷 FA</a>
-    <a href="tg/zehn.html">🇹🇯 TG</a>
-    <a href="ar/zehn.html">🇦🇪 AR</a>
-    <a href="kk/zehn.html">🇰🇿 KK</a>
-    <a href="tr/zehn.html">🇹🇷 TR</a>
-    <a href="uz/zehn.html">🇺🇿 UZ</a>
-    <a href="zh/zehn.html">🇨🇳 ZH</a>
+    <a href="zehn.html" class="active" lang="en">🇬🇧 EN</a>
+    <a href="ru/zehn.html" lang="ru">🇷🇺 RU</a>
+    <a href="bn/zehn.html" lang="bn">🇧🇩 BN</a>
+    <a href="fa/zehn.html" lang="fa">🇮🇷 FA</a>
+    <a href="tg/zehn.html" lang="tg">🇹🇯 TG</a>
+    <a href="ar/zehn.html" lang="ar">🇦🇪 AR</a>
+    <a href="kk/zehn.html" lang="kk">🇰🇿 KK</a>
+    <a href="uz/zehn.html" lang="uz">🇺🇿 UZ</a>
+    <a href="zh/zehn.html" lang="zh">🇨🇳 ZH</a>
   </div>
 </div>
+
+<main id="main">
 <div class="hero">
   <div>
-    <div class="hero-pill"><div class="hero-pill-dot"><span></span></div><span class="hero-pill-text">Division 06 · Reading App · Since 2023</span></div>
-    <h1>A whole <em>book.</em> Fifteen minutes. Zero fluff.</h1>
-    <p class="hero-p">Zehn is the Group's reading app. Honest, well-paced fifteen-minute summaries of important non-fiction — paired with a chatbot that knows the book and will argue with you about it.</p>
-    <div class="hero-actions">
-      <a class="btn-primary" href="contact.html">Become an early reader</a>
-      <a class="btn-outline" href="index.html">Overview</a>
-    </div>
+    <div class="hero-pill"><div class="hero-pill-dot"><span></span></div><span class="hero-pill-text">Zehn</span></div>
+    <h1>Zehn: a whole book in about 15 minutes</h1>
+    <p class="hero-p">Zehn is Safari Group's book-summary app. It turns 10,000+ non-fiction books into 15 to 20 minute audio and text summaries.</p>
+    <div class="hero-actions"><a class="btn-primary" href="https://thezehnapp.com" rel="noopener">Get Zehn</a></div>
   </div>
   <div class="hero-card">
     <div class="hc-top">
-      <div class="hc-label">Zehn · Reading App</div>
-      <div class="hc-grade">110<sup style="font-size:1rem">+</sup></div>
-      <div class="hc-sub">Titles in library</div>
-      <div class="hc-status"><div class="hc-status-dot"></div><span>Private beta · 2026</span></div>
+      <div class="hc-label">Zehn</div>
+      <div class="hc-grade">10,000+</div>
+      <div class="hc-sub">Books</div>
+      <div class="hc-status"><div class="hc-status-dot"></div><span dir="auto">thezehnapp.com</span></div>
     </div>
     <div class="hc-rows">
-      <div class="hc-row"><span class="hc-row-l">Average summary length</span><span class="hc-row-r">15 min</span></div>
-      <div class="hc-row"><span class="hc-row-l">New titles added</span><span class="hc-row-r">Weekly</span></div>
-      <div class="hc-row"><span class="hc-row-l">Editors on staff</span><span class="hc-row-r">12</span></div>
-      <div class="hc-row"><span class="hc-row-l">Auto-generated content</span><span class="hc-row-r">None</span></div>
+      <div class="hc-row"><span class="hc-row-l">Books</span><span class="hc-row-r">10,000+</span></div>
+      <div class="hc-row"><span class="hc-row-l">Summary length</span><span class="hc-row-r">15–20 min</span></div>
+      <div class="hc-row"><span class="hc-row-l">Languages</span><span class="hc-row-r">6</span></div>
+      <div class="hc-row"><span class="hc-row-l">Formats</span><span class="hc-row-r">Audio · Text</span></div>
     </div>
-    <div class="hc-bot"><a class="hc-btn" href="contact.html">Become an early reader</a></div>
+    <div class="hc-bot"><a class="hc-btn" href="https://thezehnapp.com" rel="noopener">Get Zehn</a></div>
   </div>
 </div>
 <div class="stats-bar">
-  <div class="stat-item"><div class="stat-num">110<sup style="font-size:1.2rem;color:var(--gold)">+</sup></div><div class="stat-lbl">Titles in library</div></div>
-  <div class="stat-item"><div class="stat-num">15<sup style="font-size:1.2rem;color:var(--gold)">m</sup></div><div class="stat-lbl">Average summary</div></div>
-  <div class="stat-item"><div class="stat-num">1</div><div class="stat-lbl">New title / week</div></div>
-  <div class="stat-item"><div class="stat-num">12</div><div class="stat-lbl">Editors on staff</div></div>
+  <div class="stat-item"><div class="stat-num">10,000+</div><div class="stat-lbl">Books</div></div>
+  <div class="stat-item"><div class="stat-num">15–20 min</div><div class="stat-lbl">Summary length</div></div>
+  <div class="stat-item"><div class="stat-num">6</div><div class="stat-lbl">Languages</div></div>
+  <div class="stat-item"><div class="stat-num">Audio · Text</div><div class="stat-lbl">Formats</div></div>
 </div>
 <div class="section">
-  <div class="section-eyebrow">Division 06</div>
-  <div class="section-title">What Zehn is, in plain language.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">Zehn is for people who would rather read books than scrolls. Each title condensed to a fifteen-minute essay by a working editor — no automatic summaries, no padding.</div>
-  <p style="font-size:15px;color:var(--body);line-height:1.8;max-width:720px">The Group is, by an order of magnitude, the least obvious investor in a literary app. We came to it because the founder's daughter complained that the existing summary apps either lied about the book or stretched a thirty-page idea over a hundred and twenty bullet points. Zehn now has over 110 titles and a working chatbot trained on each.</p>
-</div>
-<div class="section" style="padding-top:0">
-  <div class="section-eyebrow">How it works</div>
-  <div class="section-title">How a book becomes a Zehn.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">Three things, sequentially. No automation between them.</div>
-  <div class="steps-grid">
-    <div class="step-card"><span class="r">01.</span><h4>Pick a <em>book.</em></h4><p>Browse 110+ editorially curated titles, organised by argument. New titles weekly. No bestseller lists, no top-ten round-ups.</p></div>
-    <div class="step-card"><span class="r">02.</span><h4>Listen <em>fifteen</em> minutes.</h4><p>Each summary written by a commissioned editor and structured as a single argument with three or four supporting moves. Read or listen.</p></div>
-    <div class="step-card"><span class="r">03.</span><h4>Argue with <em>Zehn.</em></h4><p>A chatbot trained on the book's full text and the principal counter-arguments. Ask it questions. Disagree. It will push back, in writing, on the spot.</p></div>
-  </div>
-</div>
-<div class="section" style="padding-top:0">
-  <div class="section-eyebrow">The shelf</div>
-  <div class="section-title">A glance at the library.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">Selection from volume III · 2026</div>
+  <div class="section-eyebrow">Zehn</div>
+  <div class="section-title">What you get</div>
+  
   <div class="ops-grid">
-    <div class="ops-card"><span class="tag">14 min · vol. I</span><h3><em>Antifragile</em></h3><p>On things that gain from disorder.</p><ul><li>N. N. Taleb · 2012</li></ul></div>
-    <div class="ops-card"><span class="tag">22 min · vol. II</span><h3><em>The Power Broker</em></h3><p>A man, his city, and the price of getting things built.</p><ul><li>R. A. Caro · 1974</li></ul></div>
-    <div class="ops-card"><span class="tag">17 min · vol. II</span><h3><em>Seeing Like a State</em></h3><p>Why grand plans so often fail.</p><ul><li>J. C. Scott · 1998</li></ul></div>
+    <div class="ops-card"><span class="tag">Zehn</span><p>Full libraries in English, Arabic, Russian, Tajik, Hindi and Urdu</p></div>
+    <div class="ops-card"><span class="tag">Zehn</span><p>Narrated audio with playback speed, a sleep timer and bookmarks</p></div>
+    <div class="ops-card"><span class="tag">Zehn</span><p>Text that highlights as you listen</p></div>
+    <div class="ops-card"><span class="tag">Zehn</span><p>Ask AI on every book, answering from that book's ideas</p></div>
+    <div class="ops-card"><span class="tag">Zehn</span><p>A library sorted by topic, a Book Club, and daily goals and streaks</p></div>
+    <div class="ops-card"><span class="tag">Zehn</span><p>Free to download on iPhone, iPad and Android, with one free book every day</p></div>
   </div>
 </div>
 <div class="cta-section">
-  <h2>A book, on your <em>walk</em> to work.</h2>
-  <p>Zehn is in private testing through 2026. Tell us your name and the last book you read; we will write back when an invitation is available.</p>
-  <div class="cta-actions">
-    <a class="btn-primary" href="contact.html">Become an early reader</a>
-    <a class="btn-outline" href="index.html">Overview</a>
-  </div>
+  <h2>Zehn: a whole book in about 15 minutes</h2>
+  <p>Zehn is Safari Group's book-summary app. It turns 10,000+ non-fiction books into 15 to 20 minute audio and text summaries.</p>
+  <div class="cta-actions"><a class="btn-primary" href="https://thezehnapp.com" rel="noopener">Get Zehn</a></div>
 </div>
+</main>
+
 <footer>
   <div class="foot">
     <div class="foot-top">
       <div class="foot-brand">
-        <div class="foot-logo"><img class="foot-logo-mark" src="assets/laurel.png" alt=""/><span class="foot-logo-name">Safari Group</span></div>
-        <p class="foot-tagline">A privately held trading &amp; logistics group operating across six divisions since 1991.</p>
+        <div class="foot-logo">
+          <img class="foot-logo-mark" src="assets/laurel.png" alt=""/>
+          <span class="foot-logo-name">Safari Group</span>
+        </div>
+        <p class="foot-tagline">Safari Group is a trading company based in Dubai. We supply cotton lint from Tajikistan and Kazakhstan and deliver it with our own rail wagons and trucks.</p>
         <div class="foot-contact-links">
-          <a href="contact.html">contact@safarigrp.com</a>
-          <a href="contact.html">Dubai, UAE · Established 1991</a>
+          <a href="tel:+992907009008" dir="ltr">+992 90 700 9008</a>
+          <a href="https://wa.me/992907009008" rel="noopener">WhatsApp</a>
+          <a href="mailto:info@safarigrp.com">info@safarigrp.com</a>
         </div>
       </div>
       <div class="foot-col">
-        <h5>Divisions</h5>
-        <ul>
-          <li><a href="railway.html">Railway</a></li>
-          <li><a href="farms.html">Agriculture</a></li>
-          <li><a href="trucking.html">Logistics</a></li>
-          <li><a href="cotton.html">Cotton</a></li>
-          <li><a href="car-transport.html">Auto Transport</a></li>
-          <li><a href="zehn.html">Zehn</a></li>
-        </ul>
+        <h5>Pages</h5>
+        <ul><li><a href="index.html">Home</a></li><li><a href="cotton.html">Cotton</a></li><li><a href="railway.html">Transport</a></li><li><a href="farms.html">Agriculture</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">Contact</a></li></ul>
       </div>
       <div class="foot-col">
-        <h5>Company</h5>
-        <ul>
-          <li><a href="index.html">Overview</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+        <h5>Head office</h5>
+        <ul><li>Dubai, United Arab Emirates</li><li><strong>Office in Tajikistan</strong></li><li>Dushanbe–Chanak Road, Sughd Region, Tajikistan</li></ul>
       </div>
     </div>
     <div class="foot-bottom">
-      <div class="foot-copy">&copy; Safari Group &middot; Established 1991 &middot; Dubai, UAE</div>
-      <div class="foot-langs">
-        <a href="ru/zehn.html">🇷🇺 RU</a>
-        <a href="bn/zehn.html">🇧🇩 BN</a>
-        <a href="fa/zehn.html">🇮🇷 FA</a>
-        <a href="tg/zehn.html">🇹🇯 TG</a>
-        <a href="ar/zehn.html">🇦🇪 AR</a>
-        <a href="kk/zehn.html">🇰🇿 KK</a>
-        <a href="tr/zehn.html">🇹🇷 TR</a>
-        <a href="uz/zehn.html">🇺🇿 UZ</a>
-        <a href="zh/zehn.html">🇨🇳 ZH</a>
-      </div>
+      <div class="foot-copy">© Safari Group · Established 2000 · Dubai, United Arab Emirates</div>
+      <div class="foot-langs"><a href="index.html" lang="en">🇬🇧 EN</a><a href="ru/index.html" lang="ru">🇷🇺 RU</a><a href="bn/index.html" lang="bn">🇧🇩 BN</a><a href="fa/index.html" lang="fa">🇮🇷 FA</a><a href="tg/index.html" lang="tg">🇹🇯 TG</a><a href="ar/index.html" lang="ar">🇦🇪 AR</a><a href="kk/index.html" lang="kk">🇰🇿 KK</a><a href="uz/index.html" lang="uz">🇺🇿 UZ</a><a href="zh/index.html" lang="zh">🇨🇳 ZH</a></div>
     </div>
   </div>
 </footer>
-<script>(function(){var burger=document.getElementById('burger');var drawer=document.getElementById('drawer');if(!burger||!drawer)return;burger.addEventListener('click',function(){var open=drawer.classList.toggle('open');burger.setAttribute('aria-expanded',String(open));var s=burger.querySelectorAll('span');if(open){s[0].style.transform='rotate(45deg) translate(4.5px,4.5px)';s[1].style.opacity='0';s[2].style.transform='rotate(-45deg) translate(4.5px,-4.5px)';}else{s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';}});drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');var s=burger.querySelectorAll('span');s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';});});document.addEventListener('click',function(e){if(!e.target.closest('.lang-drop')){var m=document.getElementById('lmenu');if(m)m.classList.remove('open');}});})();</script>
+
+<script>
+// Close lang dropdown on outside click
+document.addEventListener('click',function(e){
+  if(!e.target.closest('.lang-drop')){
+    const m=document.getElementById('lmenu');
+    if(m)m.classList.remove('open');
+  }
+});
+
+// Hamburger / drawer toggle
+(function(){
+  const burger=document.getElementById('burger');
+  const drawer=document.getElementById('drawer');
+  if(!burger||!drawer)return;
+  burger.addEventListener('click',function(){
+    const open=drawer.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open);
+    drawer.setAttribute('aria-hidden',!open);
+    const s=burger.querySelectorAll('span');
+    if(open){
+      s[0].style.transform='rotate(45deg) translate(4.5px,4.5px)';
+      s[1].style.opacity='0';
+      s[2].style.transform='rotate(-45deg) translate(4.5px,-4.5px)';
+    } else {
+      s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';
+    }
+  });
+  // Close drawer on nav link click
+  drawer.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      drawer.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      drawer.setAttribute('aria-hidden','true');
+      const s=burger.querySelectorAll('span');
+      s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';
+    });
+  });
+})();
+</script>
 </body>
 </html>
