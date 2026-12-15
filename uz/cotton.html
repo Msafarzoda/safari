@@ -71,16 +71,6 @@
   <ul class="checks"><li>Kompaniyangiz va mamlakatingiz</li><li>Hajm, tonnada</li><li>Kerakli paxta navi</li><li>Tashish kerak bo‘lsa, manzil</li><li>Afzal ko‘rgan yetkazish shartlari (Incoterms)</li></ul>
   <div class="actions"><a class="btn btn-wa" href="https://wa.me/992907009008" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg><span>WhatsApp’da yozing</span></a><a class="btn btn-primary" href="contact.html">Narx so‘rash</a></div>
 </div></section>
-<section class="section alt"><div class="wrap narrow">
-  <h2>Jahon andoza narxi</h2>
-  <div class="bench" id="bench" data-time-label="Narx vaqti:" data-fail="Hozir andoza narxni yuklab bo‘lmadi.">
-    <p class="bench-label">ICE Cotton No.2 (CT=F)</p>
-    <p class="bench-row"><span class="bench-price" id="b-price" dir="ltr">Yuklanmoqda…</span> <span class="bench-unit">bir funt uchun AQSh senti</span></p>
-    <p class="bench-change" id="b-change" dir="ltr"></p>
-    <p class="bench-time" id="b-time"></p>
-    <p class="small">ICE Cotton No.2 fyucherslari, Yahoo Finance’dan kechiktirilgan narx. Bu jahon mo‘ljal narxi, bizning sotish narximiz emas. <a href="https://finance.yahoo.com/quote/CT=F" rel="noopener">Yahoo Finance’da ko‘rish</a></p>
-  </div>
-</div></section>
 <section class="section"><div class="wrap narrow">
   <h2>Xaridorlar savollari</h2>
   <details class="faq"><summary>Paxtangiz qayerdan?</summary><p>Tojikiston va Qozog‘istondan.</p></details><details class="faq"><summary>Paxtani bizga yetkazib bera olasizmi?</summary><p>Ha. Biz paxtani o‘z temir yo‘l vagonlari va yuk mashinalarimizda tashiymiz va yetkazib berishni narx taklifiga qo‘sha olamiz.</p></details><details class="faq"><summary>Narxni qanday bilaman?</summary><p>Hajm, nav va manzil ko‘rsatilgan so‘rov yuboring yoki WhatsApp orqali yozing: +992 90 700 9008. Narx kelib chiqishi, navi, hajmi va yetkazib berish shartlariga bog‘liq.</p></details><details class="faq"><summary>Safari Group qayerda joylashgan?</summary><p>Bosh ofisimiz Dubayda, BAA.</p></details>
@@ -114,23 +104,5 @@
   </div>
   <div class="wrap foot-base">© 2026 Safari Group</div>
 </footer>
-<script>
-(function(){
-  var T=document.getElementById('bench'); if(!T) return;
-  var lang=document.documentElement.lang;
-  function f(n){return (n==null||isNaN(n))?'—':n.toLocaleString(lang,{minimumFractionDigits:2,maximumFractionDigits:2});}
-  var u='https://query1.finance.yahoo.com/v8/finance/chart/CT=F?interval=1d&range=1mo';
-  fetch('https://api.allorigins.win/get?url='+encodeURIComponent(u)).then(function(r){return r.json();}).then(function(j){
-    var m=JSON.parse(j.contents).chart.result[0].meta;
-    var p=m.regularMarketPrice, prev=m.chartPreviousClose||m.previousClose;
-    if(p==null) throw 0;
-    document.getElementById('b-price').textContent=f(p);
-    if(prev){var ch=p-prev,pc=ch/prev*100,el=document.getElementById('b-change');
-      el.textContent=(ch>=0?'▲ ':'▼ ')+f(Math.abs(ch))+' ('+f(Math.abs(pc))+'%)';
-      el.className='bench-change '+(ch>=0?'up':'down');}
-    if(m.regularMarketTime) document.getElementById('b-time').textContent=T.dataset.timeLabel+' '+new Date(m.regularMarketTime*1000).toLocaleString(lang);
-  }).catch(function(){document.getElementById('b-price').textContent='—';document.getElementById('b-time').textContent=T.dataset.fail;});
-})();
-</script>
 </body>
 </html>

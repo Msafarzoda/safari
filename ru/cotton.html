@@ -71,16 +71,6 @@
   <ul class="checks"><li>Вашу компанию и страну</li><li>Объём в тоннах</li><li>Нужный сорт хлопка</li><li>Пункт назначения, если нужна доставка</li><li>Желаемые условия поставки (Инкотермс)</li></ul>
   <div class="actions"><a class="btn btn-wa" href="https://wa.me/992907009008" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg><span>Написать в WhatsApp</span></a><a class="btn btn-primary" href="contact.html">Запросить цену</a></div>
 </div></section>
-<section class="section alt"><div class="wrap narrow">
-  <h2>Мировая эталонная цена</h2>
-  <div class="bench" id="bench" data-time-label="Время котировки:" data-fail="Сейчас не удалось загрузить эталонную цену.">
-    <p class="bench-label">ICE Cotton No.2 (CT=F)</p>
-    <p class="bench-row"><span class="bench-price" id="b-price" dir="ltr">Загрузка…</span> <span class="bench-unit">центов США за фунт</span></p>
-    <p class="bench-change" id="b-change" dir="ltr"></p>
-    <p class="bench-time" id="b-time"></p>
-    <p class="small">Фьючерсы ICE Cotton No.2, котировка с задержкой от Yahoo Finance. Это мировой ориентир, а не наша цена продажи. <a href="https://finance.yahoo.com/quote/CT=F" rel="noopener">Смотреть на Yahoo Finance</a></p>
-  </div>
-</div></section>
 <section class="section"><div class="wrap narrow">
   <h2>Частые вопросы покупателей</h2>
   <details class="faq"><summary>Откуда ваш хлопок?</summary><p>Из Таджикистана и Казахстана.</p></details><details class="faq"><summary>Можете ли вы доставить хлопок?</summary><p>Да. Мы перевозим хлопок собственными железнодорожными вагонами и грузовиками и можем включить доставку в предложение.</p></details><details class="faq"><summary>Как узнать цену?</summary><p>Отправьте запрос с объёмом, сортом и пунктом назначения или напишите нам в WhatsApp: +992 90 700 9008. Цена зависит от происхождения, сорта, объёма и условий поставки.</p></details><details class="faq"><summary>Где находится Safari Group?</summary><p>Головной офис находится в Дубае, ОАЭ.</p></details>
@@ -114,23 +104,5 @@
   </div>
   <div class="wrap foot-base">© 2026 Safari Group</div>
 </footer>
-<script>
-(function(){
-  var T=document.getElementById('bench'); if(!T) return;
-  var lang=document.documentElement.lang;
-  function f(n){return (n==null||isNaN(n))?'—':n.toLocaleString(lang,{minimumFractionDigits:2,maximumFractionDigits:2});}
-  var u='https://query1.finance.yahoo.com/v8/finance/chart/CT=F?interval=1d&range=1mo';
-  fetch('https://api.allorigins.win/get?url='+encodeURIComponent(u)).then(function(r){return r.json();}).then(function(j){
-    var m=JSON.parse(j.contents).chart.result[0].meta;
-    var p=m.regularMarketPrice, prev=m.chartPreviousClose||m.previousClose;
-    if(p==null) throw 0;
-    document.getElementById('b-price').textContent=f(p);
-    if(prev){var ch=p-prev,pc=ch/prev*100,el=document.getElementById('b-change');
-      el.textContent=(ch>=0?'▲ ':'▼ ')+f(Math.abs(ch))+' ('+f(Math.abs(pc))+'%)';
-      el.className='bench-change '+(ch>=0?'up':'down');}
-    if(m.regularMarketTime) document.getElementById('b-time').textContent=T.dataset.timeLabel+' '+new Date(m.regularMarketTime*1000).toLocaleString(lang);
-  }).catch(function(){document.getElementById('b-price').textContent='—';document.getElementById('b-time').textContent=T.dataset.fail;});
-})();
-</script>
 </body>
 </html>
