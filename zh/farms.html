@@ -30,54 +30,77 @@
 <link rel="manifest" href="/site.webmanifest"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500&display=swap"/>
 <link rel="stylesheet" href="../site.css"/>
 </head>
 <body>
-<a class="skip" href="#main">首页 ↓</a>
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="brand" href="index.html"><img src="../assets/logo.png" width="36" height="36" alt=""/><span>Safari Group</span></a>
-    <nav class="main-nav" aria-label="菜单"><a href="index.html">首页</a><a href="cotton.html">棉花</a><a href="railway.html">运输</a><a href="farms.html" aria-current="page">农业</a><a href="zehn.html">Zehn</a><a href="contact.html">联系我们</a></nav>
-    <details class="lang">
-      <summary aria-label="语言"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>中文</span></summary>
-      <div class="lang-list"><a href="../farms.html" hreflang="en" lang="en">English</a><a href="../ru/farms.html" hreflang="ru" lang="ru">Русский</a><a href="../bn/farms.html" hreflang="bn" lang="bn">বাংলা</a><a href="../fa/farms.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/farms.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/farms.html" hreflang="ar" lang="ar">العربية</a><a href="../kk/farms.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/farms.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/farms.html" hreflang="zh" lang="zh" aria-current="true">中文</a></div>
+<a class="skip" href="#main">首页</a>
+<nav class="nav" aria-label="菜单">
+  <a class="nav-logo" href="index.html">
+    <img class="nav-mark" src="../assets/logo.png" width="30" height="30" alt=""/>
+    <span class="nav-name">Safari Group</span>
+  </a>
+  <div class="nav-links"><a href="index.html">首页</a><a href="cotton.html">棉花</a><a href="railway.html">运输</a><a href="farms.html" class="active" aria-current="page">农业</a><a href="zehn.html">Zehn</a><a href="contact.html">联系我们</a></div>
+  <div class="nav-right">
+    <details class="lang-drop">
+      <summary class="lang-btn" aria-label="语言"><span>中文</span><span aria-hidden="true">▾</span></summary>
+      <div class="lang-menu"><a href="../farms.html" hreflang="en" lang="en">English</a><a href="../ru/farms.html" hreflang="ru" lang="ru">Русский</a><a href="../bn/farms.html" hreflang="bn" lang="bn">বাংলা</a><a href="../fa/farms.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/farms.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/farms.html" hreflang="ar" lang="ar">العربية</a><a href="../kk/farms.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/farms.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/farms.html" hreflang="zh" lang="zh" class="active" aria-current="true">中文</a></div>
     </details>
-    <details class="mobile-menu">
-      <summary>菜单</summary>
-      <nav class="mobile-list" aria-label="菜单"><a href="index.html">首页</a><a href="cotton.html">棉花</a><a href="railway.html">运输</a><a href="farms.html" aria-current="page">农业</a><a href="zehn.html">Zehn</a><a href="contact.html">联系我们</a></nav>
-    </details>
+    <button class="nav-burger" id="burger" type="button" aria-label="菜单" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
   </div>
-</header>
+</nav>
+<div class="nav-drawer" id="drawer">
+  <a href="index.html">首页</a><a href="cotton.html">棉花</a><a href="railway.html">运输</a><a href="farms.html" class="active" aria-current="page">农业</a><a href="zehn.html">Zehn</a><a href="contact.html">联系我们</a>
+  <a class="btn-p drawer-cta" href="contact.html">询价</a>
+  <div class="drawer-langs"><a href="../farms.html" hreflang="en" lang="en">English</a><a href="../ru/farms.html" hreflang="ru" lang="ru">Русский</a><a href="../bn/farms.html" hreflang="bn" lang="bn">বাংলা</a><a href="../fa/farms.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/farms.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/farms.html" hreflang="ar" lang="ar">العربية</a><a href="../kk/farms.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/farms.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/farms.html" hreflang="zh" lang="zh" class="active">中文</a></div>
+</div>
 <main id="main">
-<section class="hero"><div class="wrap narrow"><h1>农业</h1><p class="lead">Safari Group 的农业板块在阿联酋经营家禽养殖场，为海湾地区的酒店、肉铺和家庭供货。详情请联系我们。</p></div></section>
-<section class="section"><div class="wrap narrow">
-  <div class="actions"><a class="btn btn-wa" href="https://wa.me/992907009008" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg><span>WhatsApp 联系</span></a><a class="btn btn-primary" href="contact.html">联系我们</a></div>
-</div></section>
+<section class="hero hero-solo">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge"><span class="badge-dot"><span></span></span><span class="badge-text">农业</span></div>
+      <h1>农业</h1>
+      <p class="hero-p">Safari Group 的农业板块在阿联酋经营家禽养殖场，为海湾地区的酒店、肉铺和家庭供货。详情请联系我们。</p>
+      <div class="hero-btns"><a class="btn-p" href="contact.html">询价 <span class="arr">→</span></a><a class="btn-o btn-wa-o" href="https://wa.me/992907009008" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg><span>WhatsApp 联系</span></a></div>
+    </div>
+    
+  </div>
+</section><section class="cta-sect">
+  <div class="cta-inner">
+    <div class="cta-rule"></div>
+    <h2>立即询价</h2>
+    <p>告诉我们您需要的数量、等级和目的地，我们会给您发送报价。</p>
+    <div class="cta-btns"><a class="btn-p" href="contact.html">询价 <span class="arr">→</span></a><a class="btn-o btn-wa-o" href="https://wa.me/992907009008" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg><span>WhatsApp 联系</span></a></div>
+  </div>
+</section>
 </main>
-<footer class="site-footer">
-  <div class="wrap foot-grid">
-    <div>
-      <div class="brand brand-foot"><img src="../assets/logo.png" width="32" height="32" alt=""/><span>Safari Group</span></div>
-      <p>Safari Group 是一家总部位于迪拜的贸易公司。我们供应塔吉克斯坦和哈萨克斯坦棉花，并用自有铁路货车和卡车运输。</p>
+<footer>
+  <div class="foot">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="foot-logo"><img class="foot-logo-mark" src="../assets/logo.png" width="26" height="26" alt=""/><span class="foot-logo-name">Safari Group</span></div>
+        <p class="foot-tagline">Safari Group 是一家总部位于迪拜的贸易公司。我们供应塔吉克斯坦和哈萨克斯坦棉花，并用自有铁路货车和卡车运输。</p>
+        <div class="foot-contact-links"><a href="tel:+992907009008"><span dir="ltr">+992 90 700 9008</span></a><a href="https://wa.me/992907009008" rel="noopener">WhatsApp</a><a href="mailto:info@safarigrp.com">info@safarigrp.com</a></div>
+      </div>
+      <div class="foot-col"><h2>页面</h2><ul><li><a href="index.html">首页</a></li><li><a href="cotton.html">棉花</a></li><li><a href="railway.html">运输</a></li><li><a href="farms.html">农业</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">联系我们</a></li></ul></div>
+      <div class="foot-col"><h2>总部</h2><ul class="foot-addr"><li>阿联酋迪拜</li><li class="foot-addr-h">塔吉克斯坦办事处</li><li>杜尚别—恰纳克公路，索格德州，塔吉克斯坦</li></ul></div>
     </div>
-    <div>
-      <h2>页面</h2>
-      <ul><li><a href="index.html">首页</a></li><li><a href="cotton.html">棉花</a></li><li><a href="railway.html">运输</a></li><li><a href="farms.html">农业</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">联系我们</a></li></ul>
-    </div>
-    <div>
-      <h2>联系方式</h2>
-      <ul>
-        <li><a href="tel:+992907009008"><span dir="ltr">+992 90 700 9008</span></a></li>
-        <li><a href="https://wa.me/992907009008" rel="noopener">WhatsApp</a></li>
-        <li><a href="mailto:info@safarigrp.com">info@safarigrp.com</a></li>
-        <li>阿联酋迪拜</li>
-        <li>杜尚别—恰纳克公路，索格德州，塔吉克斯坦</li>
-      </ul>
+    <div class="foot-bottom">
+      <div class="foot-copy">© 2026 Safari Group</div>
+      <div class="foot-langs"><a href="../index.html" hreflang="en" lang="en">English</a><a href="../ru/index.html" hreflang="ru" lang="ru">Русский</a><a href="../bn/index.html" hreflang="bn" lang="bn">বাংলা</a><a href="../fa/index.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/index.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/index.html" hreflang="ar" lang="ar">العربية</a><a href="../kk/index.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/index.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/index.html" hreflang="zh" lang="zh">中文</a></div>
     </div>
   </div>
-  <div class="wrap foot-base">© 2026 Safari Group</div>
 </footer>
-
+<script>
+(function(){
+  var b=document.getElementById('burger'),d=document.getElementById('drawer');
+  if(!b||!d)return;
+  function set(o){d.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));document.body.classList.toggle('menu-open',o);}
+  b.addEventListener('click',function(){set(!d.classList.contains('open'));});
+  d.querySelectorAll('a').forEach(function(x){x.addEventListener('click',function(){set(false);});});
+  document.addEventListener('keydown',function(ev){if(ev.key==='Escape')set(false);});
+  document.addEventListener('click',function(ev){var l=document.querySelector('.lang-drop[open]');if(l&&!l.contains(ev.target))l.removeAttribute('open');});
+})();
+</script>
 </body>
 </html>
