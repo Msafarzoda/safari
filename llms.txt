@@ -1,20 +1,28 @@
 # Safari Group
 
-> Safari Group is a trading company based in Dubai, United Arab Emirates. It was established in 2000. It supplies cotton lint (ginned cotton fibre, seeds removed) from Tajikistan and Kazakhstan to spinning mills and traders, and it can deliver it with its own rail wagons and trucks. It does not sell raw seed cotton.
+> Safari Group is a cotton lint company with its head office on Chanak Street, Buston, Sughd Region, Tajikistan. It was established in 2000. It gins cotton in five of its own factories in Tajikistan, Afghanistan and Kazakhstan and sells the lint (ginned cotton fibre, seeds removed) to buyers in any country. It does not sell raw seed cotton. It also carries cargo with its own rail wagons and trucks.
 
-- Offices: head office in Dubai, UAE; office on the Dushanbe–Chanak Road, Sughd Region, Tajikistan
-- Product: cotton lint
-- Cotton lint origins: Tajikistan and Kazakhstan
-- Buyers welcome from Iran, Bangladesh and other countries
-- Delivery: own rail wagons and trucks; transport can be included in a quote
-- Prices: quoted per order, depending on origin, grade, volume and delivery terms
+- Head office: Chanak Street, Buston, Sughd Region, Tajikistan
+- Established: 2000; first gin: Zarnishon in Buston
+- Product: cotton lint, short and long staple; grade depends on region, farm and seed
+- Volume: about 15,000 tonnes of lint a year
+- Minimum order: 100 tonnes
+- Quality: every lot is HVI tested; results are sent to the buyer before shipping
+- Documents with each load: invoice, packing list with each bale's weight, certificate of origin, phytosanitary certificate, gin cotton fibre certificate, CMR for truck loads
+- Bales: weight differs by gin; bales from the Mazar-i-Sharif gin average about 157 kg
+- Ginning factories (5): Buston (Zarnishon), Zafarobod and Uchaska-1 in Tajikistan; Mazar-i-Sharif in Afghanistan; Zhetisay, Turkistan Region in Kazakhstan
+- In Tajikistan, seed cotton is bought directly from farmers
+- Buyers: any country; current buyers in Iran, Pakistan and Turkey
+- Routes: to China through the Kulma pass; to other countries through the Oybek crossing into Uzbekistan
+- Insurance: arranged by the buyer
+- Transport: 8 covered rail wagons (about 250 m³, up to 50 tonnes each), rented to other companies outside the cotton season; about 20 own trucks that also carry other companies' cargo
+- Prices: agreed per order; no prices are published
 - Contact: phone and WhatsApp +992 90 700 9008, email info@safarigrp.com
 - Website languages: English, Russian, Bengali, Farsi, Tajik, Arabic, Kazakh, Uzbek, Chinese
 
 ## Pages
 
-- [Cotton](https://safarigrp.com/cotton.html): cotton lint supply, how orders work, delivery and buyer questions
-- [Transport](https://safarigrp.com/railway.html): delivery by own rail wagons and trucks
-- [Contact](https://safarigrp.com/contact.html): quote requests
-- [Agriculture](https://safarigrp.com/farms.html): agriculture division
+- [Cotton](https://safarigrp.com/cotton.html): cotton lint, factories, testing, documents, delivery and buyer questions
+- [Transport](https://safarigrp.com/railway.html): rail wagons, wagon rental, trucks and border crossings
+- [Contact](https://safarigrp.com/contact.html): enquiries by WhatsApp, phone or email
 - [Zehn](https://safarigrp.com/zehn.html): Zehn, the Group's book-summary app
