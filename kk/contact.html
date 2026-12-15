@@ -318,7 +318,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="../kk/index.html">Басты бет</a>
     <a href="../kk/cotton.html">Мақта</a>
     <a href="../kk/railway.html">Тасымал</a>
-    <a href="../kk/farms.html">Ауыл шаруашылығы</a>
     <a href="../kk/zehn.html">Zehn</a>
     <a class="active" href="../kk/contact.html">Байланыс</a>
   </div>
@@ -346,7 +345,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="../kk/index.html">Басты бет</a>
     <a href="../kk/cotton.html">Мақта</a>
     <a href="../kk/railway.html">Тасымал</a>
-    <a href="../kk/farms.html">Ауыл шаруашылығы</a>
     <a href="../kk/zehn.html">Zehn</a>
     <a class="active" href="../kk/contact.html">Байланыс</a>
   <div class="drawer-langs">
@@ -380,13 +378,13 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
       <form class="form" id="qform" data-labels="{&quot;f_name&quot;: &quot;Аты-жөні&quot;, &quot;f_company&quot;: &quot;Компания&quot;, &quot;f_country&quot;: &quot;Ел&quot;, &quot;f_email&quot;: &quot;Электрондық пошта&quot;, &quot;f_phone&quot;: &quot;Телефон немесе WhatsApp&quot;, &quot;f_interest&quot;: &quot;Сізге не керек?&quot;, &quot;f_volume&quot;: &quot;Көлемі (тонна)&quot;, &quot;f_message&quot;: &quot;Хабарламаңыз&quot;}">
         <div class="row"><label for="f-name">Аты-жөні *</label><input id="f-name" type="text" name="name" required autocomplete="name"/></div>
         <div class="row"><label for="f-company">Компания</label><input id="f-company" type="text" name="company" autocomplete="organization"/></div>
-        <div class="row"><label for="f-email">Электрондық пошта *</label><input id="f-email" type="email" name="email" required autocomplete="email"/></div>
+        <div class="row"><label for="f-email">Электрондық пошта</label><input id="f-email" type="email" name="email" autocomplete="email"/></div>
         <div class="row"><label for="f-phone">Телефон немесе WhatsApp</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"/></div>
         <div class="row"><label for="f-country">Ел</label><input id="f-country" type="text" name="country" autocomplete="country-name"/></div>
         <div class="row"><label for="f-volume">Көлемі (тонна)</label><input id="f-volume" type="text" name="volume"/></div>
-        <div class="row full"><label for="f-interest">Сізге не керек?</label><select id="f-interest" name="interest"><option>Мақта</option><option>Жеткізумен мақта</option><option>Тек тасымал</option><option>Ауыл шаруашылығы</option><option>Zehn</option><option>Басқа</option></select></div>
+        <div class="row full"><label for="f-interest">Сізге не керек?</label><select id="f-interest" name="interest"><option>Мақта</option><option>Жеткізумен мақта</option><option>Тек тасымал</option><option>Zehn</option><option>Басқа</option></select></div>
         <div class="row full"><label for="f-message">Хабарламаңыз</label><textarea id="f-message" name="message" rows="5"></textarea></div>
-        <div class="row full"><button class="btn-primary" type="submit">Жіберу үшін поштаны ашу</button><p class="form-note">Түйме деректеріңіз толтырылған пошта қолданбасын ашады. WhatsApp-қа да жаза аласыз.</p></div>
+        <div class="row full"><div class="cta-actions"><button class="btn-primary" type="submit" value="wa">WhatsApp арқылы жіберу</button><button class="btn-outline" type="submit" value="email">Поштамен жіберу</button></div><p class="form-note">Екі түйме де деректеріңіз толтырылған күйде ашылады. Бізге жету үшін WhatsApp-та немесе пошта қолданбасында «Жіберу» түймесін басыңыз.</p></div>
       </form>
     </div>
     <div>
@@ -410,6 +408,16 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     </div>
   </div>
 </div>
+<div class="section" style="padding-top:0">
+  <div class="section-eyebrow">Байланыс</div>
+  <div class="section-title">Әрі қарай не болады</div>
+  
+  <div class="steps-grid">
+    <div class="step-card"><span class="r">01.</span><h4><em>Сұраныс</em></h4><p>Көлемді, сортты және баратын жерді форма, пошта немесе WhatsApp арқылы жазыңыз.</p></div>
+    <div class="step-card"><span class="r">02.</span><h4><em>Баға ұсынысы</em></h4><p>Бағаны шығу тегіне, сортқа, көлемге және жеткізу шарттарына қарай береміз.</p></div>
+    <div class="step-card"><span class="r">03.</span><h4><em>Жеткізу</em></h4><p>Қаласаңыз, талшықты өз вагондарымыз бен жүк көліктерімізбен жеткіземіз.</p></div>
+  </div>
+</div>
 <script>
 document.getElementById('qform').addEventListener('submit',function(ev){
   ev.preventDefault();
@@ -417,7 +425,9 @@ document.getElementById('qform').addEventListener('submit',function(ev){
   var keys=[['f_name','name'],['f_company','company'],['f_country','country'],['f_email','email'],['f_phone','phone'],['f_interest','interest'],['f_volume','volume'],['f_message','message']];
   var body=keys.map(function(k){return L[k[0]]+': '+(f.elements[k[1]].value||'');}).join('\n');
   var subj='Safari Group: '+f.elements.interest.value+(f.elements.company.value?' ('+f.elements.company.value+')':'');
-  window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  var via=(ev.submitter&&ev.submitter.value)||'wa';
+  if(via==='email'){window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);}
+  else{window.location.href='https://wa.me/992907009008?text='+encodeURIComponent(subj+'\n'+body);}
 });
 </script>
 </main>
@@ -439,7 +449,7 @@ document.getElementById('qform').addEventListener('submit',function(ev){
       </div>
       <div class="foot-col">
         <h5>Беттер</h5>
-        <ul><li><a href="../kk/index.html">Басты бет</a></li><li><a href="../kk/cotton.html">Мақта</a></li><li><a href="../kk/railway.html">Тасымал</a></li><li><a href="../kk/farms.html">Ауыл шаруашылығы</a></li><li><a href="../kk/zehn.html">Zehn</a></li><li><a href="../kk/contact.html">Байланыс</a></li></ul>
+        <ul><li><a href="../kk/index.html">Басты бет</a></li><li><a href="../kk/cotton.html">Мақта</a></li><li><a href="../kk/railway.html">Тасымал</a></li><li><a href="../kk/zehn.html">Zehn</a></li><li><a href="../kk/contact.html">Байланыс</a></li></ul>
       </div>
       <div class="foot-col">
         <h5>Бас кеңсе</h5>

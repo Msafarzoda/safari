@@ -319,7 +319,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="../fa/index.html">خانه</a>
     <a href="../fa/cotton.html">پنبه</a>
     <a href="../fa/railway.html">حمل‌ونقل</a>
-    <a href="../fa/farms.html">کشاورزی</a>
     <a href="../fa/zehn.html">Zehn</a>
     <a class="active" href="../fa/contact.html">تماس</a>
   </div>
@@ -347,7 +346,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="../fa/index.html">خانه</a>
     <a href="../fa/cotton.html">پنبه</a>
     <a href="../fa/railway.html">حمل‌ونقل</a>
-    <a href="../fa/farms.html">کشاورزی</a>
     <a href="../fa/zehn.html">Zehn</a>
     <a class="active" href="../fa/contact.html">تماس</a>
   <div class="drawer-langs">
@@ -381,13 +379,13 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
       <form class="form" id="qform" data-labels="{&quot;f_name&quot;: &quot;نام و نام خانوادگی&quot;, &quot;f_company&quot;: &quot;شرکت&quot;, &quot;f_country&quot;: &quot;کشور&quot;, &quot;f_email&quot;: &quot;ایمیل&quot;, &quot;f_phone&quot;: &quot;تلفن یا واتس‌اپ&quot;, &quot;f_interest&quot;: &quot;به چه چیزی نیاز دارید؟&quot;, &quot;f_volume&quot;: &quot;حجم (تن)&quot;, &quot;f_message&quot;: &quot;پیام شما&quot;}">
         <div class="row"><label for="f-name">نام و نام خانوادگی *</label><input id="f-name" type="text" name="name" required autocomplete="name"/></div>
         <div class="row"><label for="f-company">شرکت</label><input id="f-company" type="text" name="company" autocomplete="organization"/></div>
-        <div class="row"><label for="f-email">ایمیل *</label><input id="f-email" type="email" name="email" required autocomplete="email"/></div>
+        <div class="row"><label for="f-email">ایمیل</label><input id="f-email" type="email" name="email" autocomplete="email"/></div>
         <div class="row"><label for="f-phone">تلفن یا واتس‌اپ</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"/></div>
         <div class="row"><label for="f-country">کشور</label><input id="f-country" type="text" name="country" autocomplete="country-name"/></div>
         <div class="row"><label for="f-volume">حجم (تن)</label><input id="f-volume" type="text" name="volume"/></div>
-        <div class="row full"><label for="f-interest">به چه چیزی نیاز دارید؟</label><select id="f-interest" name="interest"><option>پنبه</option><option>پنبه با حمل</option><option>فقط حمل</option><option>کشاورزی</option><option>Zehn</option><option>سایر</option></select></div>
+        <div class="row full"><label for="f-interest">به چه چیزی نیاز دارید؟</label><select id="f-interest" name="interest"><option>پنبه</option><option>پنبه با حمل</option><option>فقط حمل</option><option>Zehn</option><option>سایر</option></select></div>
         <div class="row full"><label for="f-message">پیام شما</label><textarea id="f-message" name="message" rows="5"></textarea></div>
-        <div class="row full"><button class="btn-primary" type="submit">باز کردن ایمیل برای ارسال</button><p class="form-note">این دکمه برنامه ایمیل شما را با اطلاعات پرشده باز می‌کند. می‌توانید در واتس‌اپ هم پیام دهید.</p></div>
+        <div class="row full"><div class="cta-actions"><button class="btn-primary" type="submit" value="wa">ارسال در واتس‌اپ</button><button class="btn-outline" type="submit" value="email">ارسال با ایمیل</button></div><p class="form-note">هر دو دکمه با اطلاعات پرشده شما باز می‌شوند. برای رسیدن پیام به ما، در واتس‌اپ یا برنامه ایمیل دکمه ارسال را بزنید.</p></div>
       </form>
     </div>
     <div>
@@ -411,6 +409,16 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     </div>
   </div>
 </div>
+<div class="section" style="padding-top:0">
+  <div class="section-eyebrow">تماس</div>
+  <div class="section-title">مراحل بعدی</div>
+  
+  <div class="steps-grid">
+    <div class="step-card"><span class="r">01.</span><h4><em>ارسال درخواست</em></h4><p>حجم، درجه و مقصد را با فرم، ایمیل یا واتس‌اپ بفرستید.</p></div>
+    <div class="step-card"><span class="r">02.</span><h4><em>دریافت قیمت</em></h4><p>قیمت هر سفارش بر اساس مبدأ، درجه، حجم و شرایط تحویل اعلام می‌شود.</p></div>
+    <div class="step-card"><span class="r">03.</span><h4><em>تحویل</em></h4><p>در صورت تمایل، الیاف را با واگن‌ها و کامیون‌های خودمان حمل می‌کنیم.</p></div>
+  </div>
+</div>
 <script>
 document.getElementById('qform').addEventListener('submit',function(ev){
   ev.preventDefault();
@@ -418,7 +426,9 @@ document.getElementById('qform').addEventListener('submit',function(ev){
   var keys=[['f_name','name'],['f_company','company'],['f_country','country'],['f_email','email'],['f_phone','phone'],['f_interest','interest'],['f_volume','volume'],['f_message','message']];
   var body=keys.map(function(k){return L[k[0]]+': '+(f.elements[k[1]].value||'');}).join('\n');
   var subj='Safari Group: '+f.elements.interest.value+(f.elements.company.value?' ('+f.elements.company.value+')':'');
-  window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  var via=(ev.submitter&&ev.submitter.value)||'wa';
+  if(via==='email'){window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);}
+  else{window.location.href='https://wa.me/992907009008?text='+encodeURIComponent(subj+'\n'+body);}
 });
 </script>
 </main>
@@ -440,7 +450,7 @@ document.getElementById('qform').addEventListener('submit',function(ev){
       </div>
       <div class="foot-col">
         <h5>صفحه‌ها</h5>
-        <ul><li><a href="../fa/index.html">خانه</a></li><li><a href="../fa/cotton.html">پنبه</a></li><li><a href="../fa/railway.html">حمل‌ونقل</a></li><li><a href="../fa/farms.html">کشاورزی</a></li><li><a href="../fa/zehn.html">Zehn</a></li><li><a href="../fa/contact.html">تماس</a></li></ul>
+        <ul><li><a href="../fa/index.html">خانه</a></li><li><a href="../fa/cotton.html">پنبه</a></li><li><a href="../fa/railway.html">حمل‌ونقل</a></li><li><a href="../fa/zehn.html">Zehn</a></li><li><a href="../fa/contact.html">تماس</a></li></ul>
       </div>
       <div class="foot-col">
         <h5>دفتر مرکزی</h5>

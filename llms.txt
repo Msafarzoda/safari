@@ -18,5 +18,4 @@
 - [Cotton](https://safarigrp.com/cotton.html): cotton lint supply, how orders work, delivery and buyer questions
 - [Transport](https://safarigrp.com/railway.html): delivery by own rail wagons and trucks
 - [Contact](https://safarigrp.com/contact.html): quote requests
-- [Agriculture](https://safarigrp.com/farms.html): agriculture division
 - [Zehn](https://safarigrp.com/zehn.html): Zehn, the Group's book-summary app

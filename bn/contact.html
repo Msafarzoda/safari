@@ -319,7 +319,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="../bn/index.html">হোম</a>
     <a href="../bn/cotton.html">তুলা</a>
     <a href="../bn/railway.html">পরিবহন</a>
-    <a href="../bn/farms.html">কৃষি</a>
     <a href="../bn/zehn.html">Zehn</a>
     <a class="active" href="../bn/contact.html">যোগাযোগ</a>
   </div>
@@ -347,7 +346,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="../bn/index.html">হোম</a>
     <a href="../bn/cotton.html">তুলা</a>
     <a href="../bn/railway.html">পরিবহন</a>
-    <a href="../bn/farms.html">কৃষি</a>
     <a href="../bn/zehn.html">Zehn</a>
     <a class="active" href="../bn/contact.html">যোগাযোগ</a>
   <div class="drawer-langs">
@@ -381,13 +379,13 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
       <form class="form" id="qform" data-labels="{&quot;f_name&quot;: &quot;পুরো নাম&quot;, &quot;f_company&quot;: &quot;কোম্পানি&quot;, &quot;f_country&quot;: &quot;দেশ&quot;, &quot;f_email&quot;: &quot;ইমেইল&quot;, &quot;f_phone&quot;: &quot;ফোন বা WhatsApp&quot;, &quot;f_interest&quot;: &quot;আপনার কী প্রয়োজন?&quot;, &quot;f_volume&quot;: &quot;পরিমাণ (টন)&quot;, &quot;f_message&quot;: &quot;আপনার বার্তা&quot;}">
         <div class="row"><label for="f-name">পুরো নাম *</label><input id="f-name" type="text" name="name" required autocomplete="name"/></div>
         <div class="row"><label for="f-company">কোম্পানি</label><input id="f-company" type="text" name="company" autocomplete="organization"/></div>
-        <div class="row"><label for="f-email">ইমেইল *</label><input id="f-email" type="email" name="email" required autocomplete="email"/></div>
+        <div class="row"><label for="f-email">ইমেইল</label><input id="f-email" type="email" name="email" autocomplete="email"/></div>
         <div class="row"><label for="f-phone">ফোন বা WhatsApp</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"/></div>
         <div class="row"><label for="f-country">দেশ</label><input id="f-country" type="text" name="country" autocomplete="country-name"/></div>
         <div class="row"><label for="f-volume">পরিমাণ (টন)</label><input id="f-volume" type="text" name="volume"/></div>
-        <div class="row full"><label for="f-interest">আপনার কী প্রয়োজন?</label><select id="f-interest" name="interest"><option>তুলা</option><option>ডেলিভারিসহ তুলা</option><option>শুধু পরিবহন</option><option>কৃষি</option><option>Zehn</option><option>অন্যান্য</option></select></div>
+        <div class="row full"><label for="f-interest">আপনার কী প্রয়োজন?</label><select id="f-interest" name="interest"><option>তুলা</option><option>ডেলিভারিসহ তুলা</option><option>শুধু পরিবহন</option><option>Zehn</option><option>অন্যান্য</option></select></div>
         <div class="row full"><label for="f-message">আপনার বার্তা</label><textarea id="f-message" name="message" rows="5"></textarea></div>
-        <div class="row full"><button class="btn-primary" type="submit">পাঠাতে ইমেইল খুলুন</button><p class="form-note">বোতামটি আপনার তথ্যসহ ইমেইল অ্যাপ খুলে দেয়। আপনি WhatsApp-এও লিখতে পারেন।</p></div>
+        <div class="row full"><div class="cta-actions"><button class="btn-primary" type="submit" value="wa">WhatsApp-এ পাঠান</button><button class="btn-outline" type="submit" value="email">ইমেইলে পাঠান</button></div><p class="form-note">দুটি বোতামই আপনার তথ্য পূরণ করে খোলে। আমাদের কাছে পৌঁছাতে WhatsApp বা ইমেইল অ্যাপে পাঠান চাপুন।</p></div>
       </form>
     </div>
     <div>
@@ -411,6 +409,16 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     </div>
   </div>
 </div>
+<div class="section" style="padding-top:0">
+  <div class="section-eyebrow">যোগাযোগ</div>
+  <div class="section-title">এরপর কী হয়</div>
+  
+  <div class="steps-grid">
+    <div class="step-card"><span class="r">01.</span><h4><em>অনুসন্ধান পাঠান</em></h4><p>ফর্ম, ইমেইল বা WhatsApp-এ পরিমাণ, গ্রেড ও গন্তব্য জানান।</p></div>
+    <div class="step-card"><span class="r">02.</span><h4><em>দাম নিন</em></h4><p>উৎস, গ্রেড, পরিমাণ ও ডেলিভারি শর্ত অনুযায়ী প্রতিটি অর্ডারের দাম দিই।</p></div>
+    <div class="step-card"><span class="r">03.</span><h4><em>ডেলিভারি</em></h4><p>চাইলে নিজস্ব রেল ওয়াগন ও ট্রাকে লিন্ট পৌঁছে দিই।</p></div>
+  </div>
+</div>
 <script>
 document.getElementById('qform').addEventListener('submit',function(ev){
   ev.preventDefault();
@@ -418,7 +426,9 @@ document.getElementById('qform').addEventListener('submit',function(ev){
   var keys=[['f_name','name'],['f_company','company'],['f_country','country'],['f_email','email'],['f_phone','phone'],['f_interest','interest'],['f_volume','volume'],['f_message','message']];
   var body=keys.map(function(k){return L[k[0]]+': '+(f.elements[k[1]].value||'');}).join('\n');
   var subj='Safari Group: '+f.elements.interest.value+(f.elements.company.value?' ('+f.elements.company.value+')':'');
-  window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  var via=(ev.submitter&&ev.submitter.value)||'wa';
+  if(via==='email'){window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);}
+  else{window.location.href='https://wa.me/992907009008?text='+encodeURIComponent(subj+'\n'+body);}
 });
 </script>
 </main>
@@ -440,7 +450,7 @@ document.getElementById('qform').addEventListener('submit',function(ev){
       </div>
       <div class="foot-col">
         <h5>পৃষ্ঠা</h5>
-        <ul><li><a href="../bn/index.html">হোম</a></li><li><a href="../bn/cotton.html">তুলা</a></li><li><a href="../bn/railway.html">পরিবহন</a></li><li><a href="../bn/farms.html">কৃষি</a></li><li><a href="../bn/zehn.html">Zehn</a></li><li><a href="../bn/contact.html">যোগাযোগ</a></li></ul>
+        <ul><li><a href="../bn/index.html">হোম</a></li><li><a href="../bn/cotton.html">তুলা</a></li><li><a href="../bn/railway.html">পরিবহন</a></li><li><a href="../bn/zehn.html">Zehn</a></li><li><a href="../bn/contact.html">যোগাযোগ</a></li></ul>
       </div>
       <div class="foot-col">
         <h5>প্রধান কার্যালয়</h5>

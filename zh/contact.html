@@ -319,7 +319,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="../zh/index.html">首页</a>
     <a href="../zh/cotton.html">棉花</a>
     <a href="../zh/railway.html">运输</a>
-    <a href="../zh/farms.html">农业</a>
     <a href="../zh/zehn.html">Zehn</a>
     <a class="active" href="../zh/contact.html">联系我们</a>
   </div>
@@ -347,7 +346,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="../zh/index.html">首页</a>
     <a href="../zh/cotton.html">棉花</a>
     <a href="../zh/railway.html">运输</a>
-    <a href="../zh/farms.html">农业</a>
     <a href="../zh/zehn.html">Zehn</a>
     <a class="active" href="../zh/contact.html">联系我们</a>
   <div class="drawer-langs">
@@ -381,13 +379,13 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
       <form class="form" id="qform" data-labels="{&quot;f_name&quot;: &quot;姓名&quot;, &quot;f_company&quot;: &quot;公司&quot;, &quot;f_country&quot;: &quot;国家&quot;, &quot;f_email&quot;: &quot;电子邮件&quot;, &quot;f_phone&quot;: &quot;电话或 WhatsApp&quot;, &quot;f_interest&quot;: &quot;您需要什么？&quot;, &quot;f_volume&quot;: &quot;数量（吨）&quot;, &quot;f_message&quot;: &quot;留言&quot;}">
         <div class="row"><label for="f-name">姓名 *</label><input id="f-name" type="text" name="name" required autocomplete="name"/></div>
         <div class="row"><label for="f-company">公司</label><input id="f-company" type="text" name="company" autocomplete="organization"/></div>
-        <div class="row"><label for="f-email">电子邮件 *</label><input id="f-email" type="email" name="email" required autocomplete="email"/></div>
+        <div class="row"><label for="f-email">电子邮件</label><input id="f-email" type="email" name="email" autocomplete="email"/></div>
         <div class="row"><label for="f-phone">电话或 WhatsApp</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"/></div>
         <div class="row"><label for="f-country">国家</label><input id="f-country" type="text" name="country" autocomplete="country-name"/></div>
         <div class="row"><label for="f-volume">数量（吨）</label><input id="f-volume" type="text" name="volume"/></div>
-        <div class="row full"><label for="f-interest">您需要什么？</label><select id="f-interest" name="interest"><option>棉花</option><option>棉花含运输</option><option>仅运输</option><option>农业</option><option>Zehn</option><option>其他</option></select></div>
+        <div class="row full"><label for="f-interest">您需要什么？</label><select id="f-interest" name="interest"><option>棉花</option><option>棉花含运输</option><option>仅运输</option><option>Zehn</option><option>其他</option></select></div>
         <div class="row full"><label for="f-message">留言</label><textarea id="f-message" name="message" rows="5"></textarea></div>
-        <div class="row full"><button class="btn-primary" type="submit">打开邮件发送</button><p class="form-note">点击按钮会打开您的邮件应用并填好信息。您也可以通过 WhatsApp 联系我们。</p></div>
+        <div class="row full"><div class="cta-actions"><button class="btn-primary" type="submit" value="wa">通过 WhatsApp 发送</button><button class="btn-outline" type="submit" value="email">通过电子邮件发送</button></div><p class="form-note">两个按钮都会自动填好您的信息。在 WhatsApp 或邮件应用中点击发送即可联系我们。</p></div>
       </form>
     </div>
     <div>
@@ -411,6 +409,16 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     </div>
   </div>
 </div>
+<div class="section" style="padding-top:0">
+  <div class="section-eyebrow">联系我们</div>
+  <div class="section-title">接下来会怎样</div>
+  
+  <div class="steps-grid">
+    <div class="step-card"><span class="r">01.</span><h4><em>发送询价</em></h4><p>通过表单、邮件或 WhatsApp 告诉我们数量、等级和目的地。</p></div>
+    <div class="step-card"><span class="r">02.</span><h4><em>获取报价</em></h4><p>我们按产地、等级、数量和交货条件为每笔订单报价。</p></div>
+    <div class="step-card"><span class="r">03.</span><h4><em>交货</em></h4><p>如您需要，我们用自有铁路车皮和卡车运送皮棉。</p></div>
+  </div>
+</div>
 <script>
 document.getElementById('qform').addEventListener('submit',function(ev){
   ev.preventDefault();
@@ -418,7 +426,9 @@ document.getElementById('qform').addEventListener('submit',function(ev){
   var keys=[['f_name','name'],['f_company','company'],['f_country','country'],['f_email','email'],['f_phone','phone'],['f_interest','interest'],['f_volume','volume'],['f_message','message']];
   var body=keys.map(function(k){return L[k[0]]+': '+(f.elements[k[1]].value||'');}).join('\n');
   var subj='Safari Group: '+f.elements.interest.value+(f.elements.company.value?' ('+f.elements.company.value+')':'');
-  window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  var via=(ev.submitter&&ev.submitter.value)||'wa';
+  if(via==='email'){window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);}
+  else{window.location.href='https://wa.me/992907009008?text='+encodeURIComponent(subj+'\n'+body);}
 });
 </script>
 </main>
@@ -440,7 +450,7 @@ document.getElementById('qform').addEventListener('submit',function(ev){
       </div>
       <div class="foot-col">
         <h5>页面</h5>
-        <ul><li><a href="../zh/index.html">首页</a></li><li><a href="../zh/cotton.html">棉花</a></li><li><a href="../zh/railway.html">运输</a></li><li><a href="../zh/farms.html">农业</a></li><li><a href="../zh/zehn.html">Zehn</a></li><li><a href="../zh/contact.html">联系我们</a></li></ul>
+        <ul><li><a href="../zh/index.html">首页</a></li><li><a href="../zh/cotton.html">棉花</a></li><li><a href="../zh/railway.html">运输</a></li><li><a href="../zh/zehn.html">Zehn</a></li><li><a href="../zh/contact.html">联系我们</a></li></ul>
       </div>
       <div class="foot-col">
         <h5>总部</h5>

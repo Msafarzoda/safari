@@ -318,7 +318,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="index.html">Home</a>
     <a href="cotton.html">Cotton</a>
     <a href="railway.html">Transport</a>
-    <a href="farms.html">Agriculture</a>
     <a href="zehn.html">Zehn</a>
     <a class="active" href="contact.html">Contact</a>
   </div>
@@ -346,7 +345,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="index.html">Home</a>
     <a href="cotton.html">Cotton</a>
     <a href="railway.html">Transport</a>
-    <a href="farms.html">Agriculture</a>
     <a href="zehn.html">Zehn</a>
     <a class="active" href="contact.html">Contact</a>
   <div class="drawer-langs">
@@ -380,13 +378,13 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
       <form class="form" id="qform" data-labels="{&quot;f_name&quot;: &quot;Full name&quot;, &quot;f_company&quot;: &quot;Company&quot;, &quot;f_country&quot;: &quot;Country&quot;, &quot;f_email&quot;: &quot;Email&quot;, &quot;f_phone&quot;: &quot;Phone or WhatsApp&quot;, &quot;f_interest&quot;: &quot;What do you need?&quot;, &quot;f_volume&quot;: &quot;Volume (tonnes)&quot;, &quot;f_message&quot;: &quot;Your message&quot;}">
         <div class="row"><label for="f-name">Full name *</label><input id="f-name" type="text" name="name" required autocomplete="name"/></div>
         <div class="row"><label for="f-company">Company</label><input id="f-company" type="text" name="company" autocomplete="organization"/></div>
-        <div class="row"><label for="f-email">Email *</label><input id="f-email" type="email" name="email" required autocomplete="email"/></div>
+        <div class="row"><label for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email"/></div>
         <div class="row"><label for="f-phone">Phone or WhatsApp</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"/></div>
         <div class="row"><label for="f-country">Country</label><input id="f-country" type="text" name="country" autocomplete="country-name"/></div>
         <div class="row"><label for="f-volume">Volume (tonnes)</label><input id="f-volume" type="text" name="volume"/></div>
-        <div class="row full"><label for="f-interest">What do you need?</label><select id="f-interest" name="interest"><option>Cotton</option><option>Cotton with delivery</option><option>Transport only</option><option>Agriculture</option><option>Zehn</option><option>Other</option></select></div>
+        <div class="row full"><label for="f-interest">What do you need?</label><select id="f-interest" name="interest"><option>Cotton</option><option>Cotton with delivery</option><option>Transport only</option><option>Zehn</option><option>Other</option></select></div>
         <div class="row full"><label for="f-message">Your message</label><textarea id="f-message" name="message" rows="5"></textarea></div>
-        <div class="row full"><button class="btn-primary" type="submit">Open email to send</button><p class="form-note">The button opens your email app with your details filled in. You can also message us on WhatsApp.</p></div>
+        <div class="row full"><div class="cta-actions"><button class="btn-primary" type="submit" value="wa">Send on WhatsApp</button><button class="btn-outline" type="submit" value="email">Send by email</button></div><p class="form-note">Both buttons open with your details filled in. Press send in WhatsApp or your email app to reach us.</p></div>
       </form>
     </div>
     <div>
@@ -410,6 +408,16 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     </div>
   </div>
 </div>
+<div class="section" style="padding-top:0">
+  <div class="section-eyebrow">Contact</div>
+  <div class="section-title">What happens next</div>
+  
+  <div class="steps-grid">
+    <div class="step-card"><span class="r">01.</span><h4><em>Send an enquiry</em></h4><p>Tell us the volume, grade and destination by form, email or WhatsApp.</p></div>
+    <div class="step-card"><span class="r">02.</span><h4><em>Get a quote</em></h4><p>We quote each order based on origin, grade, volume and delivery terms.</p></div>
+    <div class="step-card"><span class="r">03.</span><h4><em>Delivery</em></h4><p>If you want, we deliver the lint with our own rail wagons and trucks.</p></div>
+  </div>
+</div>
 <script>
 document.getElementById('qform').addEventListener('submit',function(ev){
   ev.preventDefault();
@@ -417,7 +425,9 @@ document.getElementById('qform').addEventListener('submit',function(ev){
   var keys=[['f_name','name'],['f_company','company'],['f_country','country'],['f_email','email'],['f_phone','phone'],['f_interest','interest'],['f_volume','volume'],['f_message','message']];
   var body=keys.map(function(k){return L[k[0]]+': '+(f.elements[k[1]].value||'');}).join('\n');
   var subj='Safari Group: '+f.elements.interest.value+(f.elements.company.value?' ('+f.elements.company.value+')':'');
-  window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  var via=(ev.submitter&&ev.submitter.value)||'wa';
+  if(via==='email'){window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);}
+  else{window.location.href='https://wa.me/992907009008?text='+encodeURIComponent(subj+'\n'+body);}
 });
 </script>
 </main>
@@ -439,7 +449,7 @@ document.getElementById('qform').addEventListener('submit',function(ev){
       </div>
       <div class="foot-col">
         <h5>Pages</h5>
-        <ul><li><a href="index.html">Home</a></li><li><a href="cotton.html">Cotton</a></li><li><a href="railway.html">Transport</a></li><li><a href="farms.html">Agriculture</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">Contact</a></li></ul>
+        <ul><li><a href="index.html">Home</a></li><li><a href="cotton.html">Cotton</a></li><li><a href="railway.html">Transport</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">Contact</a></li></ul>
       </div>
       <div class="foot-col">
         <h5>Head office</h5>

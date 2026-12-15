@@ -318,7 +318,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="../uz/index.html">Bosh sahifa</a>
     <a href="../uz/cotton.html">Paxta</a>
     <a href="../uz/railway.html">Tashish</a>
-    <a href="../uz/farms.html">Qishloq xo‘jaligi</a>
     <a href="../uz/zehn.html">Zehn</a>
     <a class="active" href="../uz/contact.html">Aloqa</a>
   </div>
@@ -346,7 +345,6 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     <a href="../uz/index.html">Bosh sahifa</a>
     <a href="../uz/cotton.html">Paxta</a>
     <a href="../uz/railway.html">Tashish</a>
-    <a href="../uz/farms.html">Qishloq xo‘jaligi</a>
     <a href="../uz/zehn.html">Zehn</a>
     <a class="active" href="../uz/contact.html">Aloqa</a>
   <div class="drawer-langs">
@@ -380,13 +378,13 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
       <form class="form" id="qform" data-labels="{&quot;f_name&quot;: &quot;To‘liq ism&quot;, &quot;f_company&quot;: &quot;Kompaniya&quot;, &quot;f_country&quot;: &quot;Mamlakat&quot;, &quot;f_email&quot;: &quot;Elektron pochta&quot;, &quot;f_phone&quot;: &quot;Telefon yoki WhatsApp&quot;, &quot;f_interest&quot;: &quot;Sizga nima kerak?&quot;, &quot;f_volume&quot;: &quot;Hajm (tonna)&quot;, &quot;f_message&quot;: &quot;Xabaringiz&quot;}">
         <div class="row"><label for="f-name">To‘liq ism *</label><input id="f-name" type="text" name="name" required autocomplete="name"/></div>
         <div class="row"><label for="f-company">Kompaniya</label><input id="f-company" type="text" name="company" autocomplete="organization"/></div>
-        <div class="row"><label for="f-email">Elektron pochta *</label><input id="f-email" type="email" name="email" required autocomplete="email"/></div>
+        <div class="row"><label for="f-email">Elektron pochta</label><input id="f-email" type="email" name="email" autocomplete="email"/></div>
         <div class="row"><label for="f-phone">Telefon yoki WhatsApp</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"/></div>
         <div class="row"><label for="f-country">Mamlakat</label><input id="f-country" type="text" name="country" autocomplete="country-name"/></div>
         <div class="row"><label for="f-volume">Hajm (tonna)</label><input id="f-volume" type="text" name="volume"/></div>
-        <div class="row full"><label for="f-interest">Sizga nima kerak?</label><select id="f-interest" name="interest"><option>Paxta</option><option>Yetkazish bilan paxta</option><option>Faqat tashish</option><option>Qishloq xo‘jaligi</option><option>Zehn</option><option>Boshqa</option></select></div>
+        <div class="row full"><label for="f-interest">Sizga nima kerak?</label><select id="f-interest" name="interest"><option>Paxta</option><option>Yetkazish bilan paxta</option><option>Faqat tashish</option><option>Zehn</option><option>Boshqa</option></select></div>
         <div class="row full"><label for="f-message">Xabaringiz</label><textarea id="f-message" name="message" rows="5"></textarea></div>
-        <div class="row full"><button class="btn-primary" type="submit">Yuborish uchun pochtani ochish</button><p class="form-note">Tugma ma’lumotlaringiz to‘ldirilgan pochta ilovasini ochadi. WhatsApp’da ham yozishingiz mumkin.</p></div>
+        <div class="row full"><div class="cta-actions"><button class="btn-primary" type="submit" value="wa">WhatsApp orqali yuborish</button><button class="btn-outline" type="submit" value="email">Pochta orqali yuborish</button></div><p class="form-note">Ikkala tugma ham ma’lumotlaringiz to‘ldirilgan holda ochiladi. Bizga yetkazish uchun WhatsApp yoki pochta ilovasida «Yuborish»ni bosing.</p></div>
       </form>
     </div>
     <div>
@@ -410,6 +408,16 @@ html[lang="zh"] body{font-family:'Hanken Grotesk','Noto Sans SC','PingFang SC','
     </div>
   </div>
 </div>
+<div class="section" style="padding-top:0">
+  <div class="section-eyebrow">Aloqa</div>
+  <div class="section-title">Keyin nima bo‘ladi</div>
+  
+  <div class="steps-grid">
+    <div class="step-card"><span class="r">01.</span><h4><em>So‘rov</em></h4><p>Hajm, nav va manzilni forma, pochta yoki WhatsApp orqali yozing.</p></div>
+    <div class="step-card"><span class="r">02.</span><h4><em>Narx taklifi</em></h4><p>Narxni kelib chiqishi, nav, hajm va yetkazish shartlariga qarab beramiz.</p></div>
+    <div class="step-card"><span class="r">03.</span><h4><em>Yetkazish</em></h4><p>Istasangiz, tolani o‘z vagonlarimiz va yuk mashinalarimiz bilan yetkazamiz.</p></div>
+  </div>
+</div>
 <script>
 document.getElementById('qform').addEventListener('submit',function(ev){
   ev.preventDefault();
@@ -417,7 +425,9 @@ document.getElementById('qform').addEventListener('submit',function(ev){
   var keys=[['f_name','name'],['f_company','company'],['f_country','country'],['f_email','email'],['f_phone','phone'],['f_interest','interest'],['f_volume','volume'],['f_message','message']];
   var body=keys.map(function(k){return L[k[0]]+': '+(f.elements[k[1]].value||'');}).join('\n');
   var subj='Safari Group: '+f.elements.interest.value+(f.elements.company.value?' ('+f.elements.company.value+')':'');
-  window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  var via=(ev.submitter&&ev.submitter.value)||'wa';
+  if(via==='email'){window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);}
+  else{window.location.href='https://wa.me/992907009008?text='+encodeURIComponent(subj+'\n'+body);}
 });
 </script>
 </main>
@@ -439,7 +449,7 @@ document.getElementById('qform').addEventListener('submit',function(ev){
       </div>
       <div class="foot-col">
         <h5>Sahifalar</h5>
-        <ul><li><a href="../uz/index.html">Bosh sahifa</a></li><li><a href="../uz/cotton.html">Paxta</a></li><li><a href="../uz/railway.html">Tashish</a></li><li><a href="../uz/farms.html">Qishloq xo‘jaligi</a></li><li><a href="../uz/zehn.html">Zehn</a></li><li><a href="../uz/contact.html">Aloqa</a></li></ul>
+        <ul><li><a href="../uz/index.html">Bosh sahifa</a></li><li><a href="../uz/cotton.html">Paxta</a></li><li><a href="../uz/railway.html">Tashish</a></li><li><a href="../uz/zehn.html">Zehn</a></li><li><a href="../uz/contact.html">Aloqa</a></li></ul>
       </div>
       <div class="foot-col">
         <h5>Bosh ofis</h5>
