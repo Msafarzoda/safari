@@ -1,309 +1,86 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<title>Zehn — Safari Group</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"/>
-<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap');
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--navy:#0A1838;--navy-2:#0D1F4E;--gold:#C9A84C;--gold-soft:#B89540;--cream:#FFFDF8;--cream-2:#F5F3EE;--border:#E8E4D8;--border-light:#F0EDE6;--muted:#9CA3AF;--body:#4B5563;--max-w:1160px;--px:clamp(1.25rem,5vw,2.5rem)}
-html,body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:#fff;color:var(--navy);-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
-a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border);padding:0 var(--px);height:68px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.nav::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,transparent,var(--gold) 25%,var(--gold) 75%,transparent);opacity:.4;pointer-events:none}
-.nav-logo{display:flex;align-items:center;gap:11px;flex-shrink:0}
-.nav-mark{width:30px;height:30px;display:block;object-fit:contain}
-.nav-name{font-family:'Playfair Display',serif;font-size:16px;font-weight:600;color:var(--navy);letter-spacing:.07em}
-.nav-links{display:flex;flex:1;justify-content:center}
-.nav-links a{padding:0 .85rem;font-size:13px;color:var(--muted);font-weight:500;line-height:68px;border-bottom:2px solid transparent;transition:color .15s;white-space:nowrap}
-.nav-links a:hover{color:var(--navy)}
-.nav-links a.active{color:var(--navy);border-bottom-color:var(--gold)}
-.nav-right{display:flex;align-items:center;gap:.7rem;flex-shrink:0}
-.lang-drop{position:relative}
-.lang-btn{background:#fff;border:1px solid var(--border);border-radius:7px;padding:7px 12px;cursor:pointer;font-size:12.5px;font-weight:500;color:#374151;display:flex;align-items:center;gap:5px;font-family:'Hanken Grotesk',sans-serif;transition:border-color .15s;white-space:nowrap}
-.lang-btn:hover{border-color:var(--navy)}
-.lang-menu{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--border);border-radius:12px;padding:6px;min-width:340px;z-index:200;box-shadow:0 12px 40px rgba(0,0,0,.12)}
-.lang-menu.open{display:grid!important;grid-template-columns:1fr 1fr;gap:2px}
-.lang-menu a{display:flex;align-items:center;gap:7px;padding:8px 11px;border-radius:7px;font-size:13px;color:#374151;white-space:nowrap;font-weight:500}
-.lang-menu a:hover,.lang-menu a.active{background:#FBF7EC;color:var(--gold-soft)}
-.nav-burger{display:none;width:40px;height:40px;border:1px solid var(--border);border-radius:8px;background:transparent;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0}
-.nav-burger span{display:block;width:18px;height:1.5px;background:var(--navy);transition:.25s ease}
-.nav-drawer{display:none;position:fixed;top:68px;left:0;right:0;bottom:0;background:#fff;z-index:99;padding:1.25rem var(--px) 2rem;border-top:1px solid var(--border);overflow-y:auto;flex-direction:column}
-.nav-drawer.open{display:flex;gap:2px}
-.nav-drawer a{font-size:16px;font-weight:500;color:var(--navy);padding:14px 0;border-bottom:1px solid var(--border-light)}
-.nav-drawer a.active{color:var(--gold)}
-.drawer-langs{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:7px}
-.drawer-langs a{font-size:12.5px;padding:6px 12px;border:1px solid var(--border);border-radius:20px;color:#374151;font-weight:500}
-.btn-primary{background:var(--navy);color:#fff;border:none;border-radius:8px;padding:13px 26px;font-size:13.5px;font-weight:600;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:7px;text-decoration:none;letter-spacing:.02em;transition:background .2s}
-.btn-primary:hover{background:var(--gold)}
-.btn-outline{background:#fff;color:var(--navy);border:1.5px solid var(--border);border-radius:8px;padding:12px 26px;font-size:13.5px;font-weight:600;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:7px;text-decoration:none;letter-spacing:.02em;transition:border-color .2s}
-.btn-outline:hover{border-color:var(--navy)}
-.hero{background:linear-gradient(155deg,var(--cream) 55%,#F0EAD8 100%);border-bottom:1px solid var(--border);padding:5.5rem max(var(--px),calc((100vw - var(--max-w)) / 2)) 4.5rem;display:grid;grid-template-columns:1fr 340px;gap:4rem;align-items:center}
-.hero-pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--border);border-radius:100px;padding:5px 14px 5px 7px;margin-bottom:1.8rem}
-.hero-pill-dot{width:18px;height:18px;border-radius:50%;background:#E0E7FF;display:flex;align-items:center;justify-content:center}
-.hero-pill-dot span{width:7px;height:7px;border-radius:50%;background:#4F46E5;display:block}
-.hero-pill-text{font-size:12px;font-weight:600;color:#374151;letter-spacing:.03em}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.6rem,5.5vw,4rem);line-height:1.08;color:var(--navy);margin-bottom:1.3rem;font-weight:400}
-.hero h1 em{font-style:italic;color:var(--gold)}
-.hero-p{font-size:15.5px;color:var(--body);line-height:1.9;margin-bottom:2.2rem;max-width:440px}
-.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
-.hero-card{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 6px 32px rgba(10,24,56,.08)}
-.hc-top{padding:1.5rem;border-bottom:1px solid var(--border-light);position:relative}
-.hc-top::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--navy) 0%,var(--gold) 100%)}
-.hc-label{font-size:10.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:.9rem}
-.hc-grade{font-family:'Playfair Display',serif;font-size:2.2rem;color:var(--navy);line-height:1;margin-bottom:5px}
-.hc-sub{font-size:12px;color:var(--muted);margin-bottom:.9rem}
-.hc-status{display:inline-flex;align-items:center;gap:6px;background:#EEF2FF;border-radius:100px;padding:4px 12px}
-.hc-status-dot{width:6px;height:6px;border-radius:50%;background:#4F46E5}
-.hc-status span{font-size:11px;font-weight:600;color:#3730A3}
-.hc-rows{padding:1rem 1.5rem}
-.hc-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border-light);font-size:13px}
-.hc-row:last-child{border-bottom:none}
-.hc-row-l{color:var(--muted)}
-.hc-row-r{font-weight:600;color:var(--navy)}
-.hc-bot{padding:1rem 1.5rem;border-top:1px solid var(--border-light);background:var(--cream)}
-.hc-btn{width:100%;background:var(--navy);color:#fff;border:none;border-radius:8px;padding:12px;font-size:13px;font-weight:600;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:block;text-align:center;text-decoration:none;transition:background .2s}
-.hc-btn:hover{background:var(--gold)}
-.stats-bar{border-bottom:1px solid var(--border);padding:0 max(var(--px),calc((100vw - var(--max-w)) / 2));display:grid;grid-template-columns:repeat(4,1fr)}
-.stat-item{padding:2.2rem 2rem 2.2rem 0;border-right:1px solid var(--border)}
-.stat-item:first-child{padding-left:0}
-.stat-item:last-child{border-right:none;padding-right:0}
-.stat-num{font-family:'Playfair Display',serif;font-size:2.5rem;color:var(--navy);line-height:1;margin-bottom:5px}
-.stat-lbl{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:.03em}
-.section{padding:4rem max(var(--px),calc((100vw - var(--max-w)) / 2))}
-.section-eyebrow{display:flex;align-items:center;gap:10px;font-size:10.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem}
-.section-eyebrow::before{content:"";display:block;width:26px;height:1px;background:var(--gold)}
-.section-title{font-family:'Playfair Display',serif;font-size:2rem;color:var(--navy);font-weight:400;margin-bottom:.35rem}
-.section-sub{font-size:13px;color:var(--muted)}
-.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border-radius:16px;overflow:hidden;border:1px solid var(--border)}
-.step-card{background:#fff;padding:2rem;transition:background .15s}
-.step-card:hover{background:var(--cream)}
-.step-card .r{font-family:'Playfair Display',serif;font-size:.9rem;color:var(--muted);margin-bottom:.5rem;display:block}
-.step-card h4{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--navy);margin-bottom:.5rem;font-weight:400}
-.step-card h4 em{font-style:italic;color:var(--gold)}
-.step-card p{font-size:13.5px;color:var(--body);line-height:1.75}
-.ops-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border-radius:16px;overflow:hidden;border:1px solid var(--border)}
-.ops-card{background:#fff;padding:2rem;transition:background .15s;position:relative;overflow:hidden}
-.ops-card::after{content:"";position:absolute;top:0;left:0;bottom:0;width:3px;background:var(--gold);transform:scaleY(0);transform-origin:bottom;transition:transform .25s ease}
-.ops-card:hover{background:var(--cream)}
-.ops-card:hover::after{transform:scaleY(1)}
-.ops-card .tag{font-size:10px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--gold);margin-bottom:.85rem;display:block}
-.ops-card h3{font-family:'Playfair Display',serif;font-size:1.45rem;color:var(--navy);margin-bottom:.6rem;font-weight:400;line-height:1.2}
-.ops-card h3 em{font-style:italic;color:var(--gold)}
-.ops-card p{font-size:13.5px;color:var(--body);line-height:1.75;margin-bottom:1rem}
-.ops-card ul{list-style:none}
-.ops-card ul li{font-size:12.5px;color:var(--muted);padding:6px 0;border-bottom:1px solid var(--border-light);display:flex;align-items:center;gap:9px}
-.ops-card ul li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--gold);flex-shrink:0}
-.ops-card ul li:last-child{border-bottom:none}
-.cta-section{padding:5.5rem max(var(--px),calc((100vw - var(--max-w)) / 2));text-align:center;background:var(--cream);border-top:1px solid var(--border)}
-.cta-section h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;color:var(--navy);font-weight:400;margin-bottom:1.2rem}
-.cta-section h2 em{font-style:italic;color:var(--gold)}
-.cta-section p{font-size:15px;color:var(--body);line-height:1.85;margin-bottom:2.2rem;max-width:500px;margin-left:auto;margin-right:auto}
-.cta-actions{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center}
-footer{background:var(--navy);color:#fff;padding:4rem var(--px) 2rem}
-.foot{max-width:var(--max-w);margin:0 auto}
-.foot-top{display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:4rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.08)}
-.foot-logo{display:flex;align-items:center;gap:10px;margin-bottom:1rem}
-.foot-logo-mark{width:28px;height:28px;object-fit:contain;opacity:.85}
-.foot-logo-name{font-family:'Playfair Display',serif;font-size:16px;font-weight:600;color:#fff;letter-spacing:.07em}
-.foot-tagline{font-size:13px;color:rgba(255,255,255,.45);line-height:1.75;margin-bottom:1.2rem;max-width:280px}
-.foot-contact-links{display:flex;flex-direction:column;gap:5px}
-.foot-contact-links a{font-size:12.5px;color:rgba(255,255,255,.4);transition:color .15s}
-.foot-contact-links a:hover{color:var(--gold)}
-.foot-col h5{font-size:10.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:1.1rem}
-.foot-col ul{list-style:none}
-.foot-col ul li{margin-bottom:.5rem}
-.foot-col ul li a{font-size:13.5px;color:rgba(255,255,255,.55);transition:color .15s}
-.foot-col ul li a:hover{color:#fff}
-.foot-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:1.8rem;flex-wrap:wrap;gap:10px}
-.foot-copy{font-size:12px;color:rgba(255,255,255,.25)}
-.foot-langs{display:flex;gap:6px;flex-wrap:wrap}
-.foot-langs a{font-size:11px;color:rgba(255,255,255,.3);padding:4px 10px;border:1px solid rgba(255,255,255,.1);border-radius:20px;transition:all .15s}
-.foot-langs a:hover{color:#fff;border-color:rgba(255,255,255,.3)}
-@media(max-width:768px){
-  .nav-links{display:none}
-  .nav-burger{display:flex}
-  .hero{grid-template-columns:1fr;padding:3.5rem var(--px) 3rem}
-  .hero-card{display:none}
-  .stats-bar{grid-template-columns:1fr 1fr}
-  .stat-item{padding:1.5rem 1rem}
-  .steps-grid,.ops-grid{grid-template-columns:1fr}
-  .cta-section{padding:3.5rem var(--px)}
-  .foot-top{grid-template-columns:1fr;gap:2.5rem}
-  .foot-bottom{flex-direction:column;align-items:flex-start}
-}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Zehn | Safari Group</title>
+<meta name="description" content="Zehn is Safari Group&#x27;s book-summary app. It turns 10,000+ non-fiction books into 15 to 20 minute audio and text summaries."/>
+<link rel="canonical" href="https://safarigrp.com/zehn.html"/>
+<link rel="alternate" hreflang="en" href="https://safarigrp.com/zehn.html"/>
+<link rel="alternate" hreflang="ru" href="https://safarigrp.com/ru/zehn.html"/>
+<link rel="alternate" hreflang="bn" href="https://safarigrp.com/bn/zehn.html"/>
+<link rel="alternate" hreflang="fa" href="https://safarigrp.com/fa/zehn.html"/>
+<link rel="alternate" hreflang="tg" href="https://safarigrp.com/tg/zehn.html"/>
+<link rel="alternate" hreflang="ar" href="https://safarigrp.com/ar/zehn.html"/>
+<link rel="alternate" hreflang="kk" href="https://safarigrp.com/kk/zehn.html"/>
+<link rel="alternate" hreflang="uz" href="https://safarigrp.com/uz/zehn.html"/>
+<link rel="alternate" hreflang="zh" href="https://safarigrp.com/zh/zehn.html"/>
+<link rel="alternate" hreflang="x-default" href="https://safarigrp.com/zehn.html"/>
+<meta property="og:title" content="Zehn | Safari Group"/>
+<meta property="og:description" content="Zehn is Safari Group&#x27;s book-summary app. It turns 10,000+ non-fiction books into 15 to 20 minute audio and text summaries."/>
+<meta property="og:url" content="https://safarigrp.com/zehn.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://safarigrp.com/assets/logo.png"/>
+<meta property="og:site_name" content="Safari Group"/>
+<meta name="theme-color" content="#0A1838"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap"/>
+<link rel="stylesheet" href="site.css"/>
 </head>
 <body>
-<nav class="nav">
-  <a class="nav-logo" href="index.html">
-    <img class="nav-mark" src="assets/laurel.png" alt="Safari Group"/>
-    <div class="nav-name">Safari Group</div>
-  </a>
-  <div class="nav-links">
-    <a href="index.html">Overview</a>
-    <a href="railway.html">Railway</a>
-    <a href="farms.html">Agriculture</a>
-    <a href="trucking.html">Logistics</a>
-    <a href="cotton.html">Cotton</a>
-    <a href="car-transport.html">Auto Transport</a>
-    <a class="active" href="zehn.html">Zehn</a>
-    <a href="contact.html">Contact</a>
+<a class="skip" href="#main">Home ↓</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="assets/logo.png" width="36" height="36" alt=""/><span>Safari Group</span></a>
+    <nav class="main-nav" aria-label="Menu"><a href="index.html">Home</a><a href="cotton.html">Cotton</a><a href="railway.html">Transport</a><a href="farms.html">Agriculture</a><a href="zehn.html" aria-current="page">Zehn</a><a href="contact.html">Contact</a></nav>
+    <details class="lang">
+      <summary aria-label="Language"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>English</span></summary>
+      <div class="lang-list"><a href="zehn.html" hreflang="en" lang="en" aria-current="true">English</a><a href="ru/zehn.html" hreflang="ru" lang="ru">Русский</a><a href="bn/zehn.html" hreflang="bn" lang="bn">বাংলা</a><a href="fa/zehn.html" hreflang="fa" lang="fa">فارسی</a><a href="tg/zehn.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="ar/zehn.html" hreflang="ar" lang="ar">العربية</a><a href="kk/zehn.html" hreflang="kk" lang="kk">Қазақша</a><a href="uz/zehn.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="zh/zehn.html" hreflang="zh" lang="zh">中文</a></div>
+    </details>
+    <details class="mobile-menu">
+      <summary>Menu</summary>
+      <nav class="mobile-list" aria-label="Menu"><a href="index.html">Home</a><a href="cotton.html">Cotton</a><a href="railway.html">Transport</a><a href="farms.html">Agriculture</a><a href="zehn.html" aria-current="page">Zehn</a><a href="contact.html">Contact</a></nav>
+    </details>
   </div>
-  <div class="nav-right">
-    <div class="lang-drop">
-      <button class="lang-btn" onclick="document.getElementById('lmenu').classList.toggle('open')">🇬🇧 EN ▾</button>
-      <div class="lang-menu" id="lmenu">
-        <a href="zehn.html" class="active">🇬🇧 English</a>
-        <a href="ru/zehn.html">🇷🇺 Русский</a>
-        <a href="bn/zehn.html">🇧🇩 বাংলা</a>
-        <a href="fa/zehn.html">🇮🇷 فارسی</a>
-        <a href="tg/zehn.html">🇹🇯 Тоҷикӣ</a>
-        <a href="ar/zehn.html">🇦🇪 العربية</a>
-        <a href="kk/zehn.html">🇰🇿 Қазақша</a>
-        <a href="tr/zehn.html">🇹🇷 Türkçe</a>
-        <a href="uz/zehn.html">🇺🇿 O'zbek</a>
-        <a href="zh/zehn.html">🇨🇳 中文</a>
-      </div>
+</header>
+<main id="main">
+<section class="hero"><div class="wrap narrow"><p class="eyebrow">Zehn</p><h1>Zehn: a whole book in about 15 minutes</h1><p class="lead">Zehn is Safari Group's book-summary app. It turns 10,000+ non-fiction books into 15 to 20 minute audio and text summaries.</p>
+<div class="actions"><a class="btn btn-gold" href="https://thezehnapp.com" rel="noopener">Get Zehn</a></div></div></section>
+<section class="section"><div class="wrap narrow">
+  <h2>What you get</h2>
+  <ul class="checks"><li>Full libraries in English, Arabic, Russian, Tajik, Hindi and Urdu</li><li>Narrated audio with playback speed, a sleep timer and bookmarks</li><li>Text that highlights as you listen</li><li>Ask AI on every book, answering from that book's ideas</li><li>A library sorted by topic, a Book Club, and daily goals and streaks</li><li>Free to download on iPhone, iPad and Android, with one free book every day</li></ul>
+  <p><a href="https://thezehnapp.com" rel="noopener">thezehnapp.com</a></p>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="brand brand-foot"><img src="assets/logo.png" width="32" height="32" alt=""/><span>Safari Group</span></div>
+      <p>Safari Group is a trading company based in Dubai. We supply cotton from Tajikistan and Kazakhstan and deliver it with our own rail wagons and trucks.</p>
     </div>
-    <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-<div class="nav-drawer" id="drawer" aria-hidden="true">
-  <a href="index.html">Overview</a>
-  <a href="railway.html">Railway</a>
-  <a href="farms.html">Agriculture</a>
-  <a href="trucking.html">Logistics</a>
-  <a href="cotton.html">Cotton</a>
-  <a href="car-transport.html">Auto Transport</a>
-  <a class="active" href="zehn.html">Zehn</a>
-  <a href="contact.html">Contact</a>
-  <div class="drawer-langs">
-    <a href="zehn.html">🇬🇧 EN</a>
-    <a href="ru/zehn.html">🇷🇺 RU</a>
-    <a href="bn/zehn.html">🇧🇩 BN</a>
-    <a href="fa/zehn.html">🇮🇷 FA</a>
-    <a href="tg/zehn.html">🇹🇯 TG</a>
-    <a href="ar/zehn.html">🇦🇪 AR</a>
-    <a href="kk/zehn.html">🇰🇿 KK</a>
-    <a href="tr/zehn.html">🇹🇷 TR</a>
-    <a href="uz/zehn.html">🇺🇿 UZ</a>
-    <a href="zh/zehn.html">🇨🇳 ZH</a>
-  </div>
-</div>
-<div class="hero">
-  <div>
-    <div class="hero-pill"><div class="hero-pill-dot"><span></span></div><span class="hero-pill-text">Division 06 · Reading App · Since 2023</span></div>
-    <h1>A whole <em>book.</em> Fifteen minutes. Zero fluff.</h1>
-    <p class="hero-p">Zehn is the Group's reading app. Honest, well-paced fifteen-minute summaries of important non-fiction — paired with a chatbot that knows the book and will argue with you about it.</p>
-    <div class="hero-actions">
-      <a class="btn-primary" href="contact.html">Become an early reader</a>
-      <a class="btn-outline" href="index.html">Overview</a>
+    <div>
+      <h2>Pages</h2>
+      <ul><li><a href="index.html">Home</a></li><li><a href="cotton.html">Cotton</a></li><li><a href="railway.html">Transport</a></li><li><a href="farms.html">Agriculture</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="tel:+992907009008"><span dir="ltr">+992 90 700 9008</span></a></li>
+        <li><a href="https://wa.me/992907009008" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:info@safarigrp.com">info@safarigrp.com</a></li>
+        <li>Dubai, United Arab Emirates</li>
+        <li>Dushanbe–Chanak Road, Sughd Region, Tajikistan</li>
+      </ul>
     </div>
   </div>
-  <div class="hero-card">
-    <div class="hc-top">
-      <div class="hc-label">Zehn · Reading App</div>
-      <div class="hc-grade">110<sup style="font-size:1rem">+</sup></div>
-      <div class="hc-sub">Titles in library</div>
-      <div class="hc-status"><div class="hc-status-dot"></div><span>Private beta · 2026</span></div>
-    </div>
-    <div class="hc-rows">
-      <div class="hc-row"><span class="hc-row-l">Average summary length</span><span class="hc-row-r">15 min</span></div>
-      <div class="hc-row"><span class="hc-row-l">New titles added</span><span class="hc-row-r">Weekly</span></div>
-      <div class="hc-row"><span class="hc-row-l">Editors on staff</span><span class="hc-row-r">12</span></div>
-      <div class="hc-row"><span class="hc-row-l">Auto-generated content</span><span class="hc-row-r">None</span></div>
-    </div>
-    <div class="hc-bot"><a class="hc-btn" href="contact.html">Become an early reader</a></div>
-  </div>
-</div>
-<div class="stats-bar">
-  <div class="stat-item"><div class="stat-num">110<sup style="font-size:1.2rem;color:var(--gold)">+</sup></div><div class="stat-lbl">Titles in library</div></div>
-  <div class="stat-item"><div class="stat-num">15<sup style="font-size:1.2rem;color:var(--gold)">m</sup></div><div class="stat-lbl">Average summary</div></div>
-  <div class="stat-item"><div class="stat-num">1</div><div class="stat-lbl">New title / week</div></div>
-  <div class="stat-item"><div class="stat-num">12</div><div class="stat-lbl">Editors on staff</div></div>
-</div>
-<div class="section">
-  <div class="section-eyebrow">Division 06</div>
-  <div class="section-title">What Zehn is, in plain language.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">Zehn is for people who would rather read books than scrolls. Each title condensed to a fifteen-minute essay by a working editor — no automatic summaries, no padding.</div>
-  <p style="font-size:15px;color:var(--body);line-height:1.8;max-width:720px">The Group is, by an order of magnitude, the least obvious investor in a literary app. We came to it because the founder's daughter complained that the existing summary apps either lied about the book or stretched a thirty-page idea over a hundred and twenty bullet points. Zehn now has over 110 titles and a working chatbot trained on each.</p>
-</div>
-<div class="section" style="padding-top:0">
-  <div class="section-eyebrow">How it works</div>
-  <div class="section-title">How a book becomes a Zehn.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">Three things, sequentially. No automation between them.</div>
-  <div class="steps-grid">
-    <div class="step-card"><span class="r">01.</span><h4>Pick a <em>book.</em></h4><p>Browse 110+ editorially curated titles, organised by argument. New titles weekly. No bestseller lists, no top-ten round-ups.</p></div>
-    <div class="step-card"><span class="r">02.</span><h4>Listen <em>fifteen</em> minutes.</h4><p>Each summary written by a commissioned editor and structured as a single argument with three or four supporting moves. Read or listen.</p></div>
-    <div class="step-card"><span class="r">03.</span><h4>Argue with <em>Zehn.</em></h4><p>A chatbot trained on the book's full text and the principal counter-arguments. Ask it questions. Disagree. It will push back, in writing, on the spot.</p></div>
-  </div>
-</div>
-<div class="section" style="padding-top:0">
-  <div class="section-eyebrow">The shelf</div>
-  <div class="section-title">A glance at the library.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">Selection from volume III · 2026</div>
-  <div class="ops-grid">
-    <div class="ops-card"><span class="tag">14 min · vol. I</span><h3><em>Antifragile</em></h3><p>On things that gain from disorder.</p><ul><li>N. N. Taleb · 2012</li></ul></div>
-    <div class="ops-card"><span class="tag">22 min · vol. II</span><h3><em>The Power Broker</em></h3><p>A man, his city, and the price of getting things built.</p><ul><li>R. A. Caro · 1974</li></ul></div>
-    <div class="ops-card"><span class="tag">17 min · vol. II</span><h3><em>Seeing Like a State</em></h3><p>Why grand plans so often fail.</p><ul><li>J. C. Scott · 1998</li></ul></div>
-  </div>
-</div>
-<div class="cta-section">
-  <h2>A book, on your <em>walk</em> to work.</h2>
-  <p>Zehn is in private testing through 2026. Tell us your name and the last book you read; we will write back when an invitation is available.</p>
-  <div class="cta-actions">
-    <a class="btn-primary" href="contact.html">Become an early reader</a>
-    <a class="btn-outline" href="index.html">Overview</a>
-  </div>
-</div>
-<footer>
-  <div class="foot">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <div class="foot-logo"><img class="foot-logo-mark" src="assets/laurel.png" alt=""/><span class="foot-logo-name">Safari Group</span></div>
-        <p class="foot-tagline">A privately held trading &amp; logistics group operating across six divisions since 1991.</p>
-        <div class="foot-contact-links">
-          <a href="contact.html">contact@safarigrp.com</a>
-          <a href="contact.html">Dubai, UAE · Established 1991</a>
-        </div>
-      </div>
-      <div class="foot-col">
-        <h5>Divisions</h5>
-        <ul>
-          <li><a href="railway.html">Railway</a></li>
-          <li><a href="farms.html">Agriculture</a></li>
-          <li><a href="trucking.html">Logistics</a></li>
-          <li><a href="cotton.html">Cotton</a></li>
-          <li><a href="car-transport.html">Auto Transport</a></li>
-          <li><a href="zehn.html">Zehn</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h5>Company</h5>
-        <ul>
-          <li><a href="index.html">Overview</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <div class="foot-copy">&copy; Safari Group &middot; Established 1991 &middot; Dubai, UAE</div>
-      <div class="foot-langs">
-        <a href="ru/zehn.html">🇷🇺 RU</a>
-        <a href="bn/zehn.html">🇧🇩 BN</a>
-        <a href="fa/zehn.html">🇮🇷 FA</a>
-        <a href="tg/zehn.html">🇹🇯 TG</a>
-        <a href="ar/zehn.html">🇦🇪 AR</a>
-        <a href="kk/zehn.html">🇰🇿 KK</a>
-        <a href="tr/zehn.html">🇹🇷 TR</a>
-        <a href="uz/zehn.html">🇺🇿 UZ</a>
-        <a href="zh/zehn.html">🇨🇳 ZH</a>
-      </div>
-    </div>
-  </div>
+  <div class="wrap foot-base">© 2026 Safari Group</div>
 </footer>
-<script>(function(){var burger=document.getElementById('burger');var drawer=document.getElementById('drawer');if(!burger||!drawer)return;burger.addEventListener('click',function(){var open=drawer.classList.toggle('open');burger.setAttribute('aria-expanded',String(open));var s=burger.querySelectorAll('span');if(open){s[0].style.transform='rotate(45deg) translate(4.5px,4.5px)';s[1].style.opacity='0';s[2].style.transform='rotate(-45deg) translate(4.5px,-4.5px)';}else{s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';}});drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');var s=burger.querySelectorAll('span');s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';});});document.addEventListener('click',function(e){if(!e.target.closest('.lang-drop')){var m=document.getElementById('lmenu');if(m)m.classList.remove('open');}});})();</script>
+
 </body>
 </html>
