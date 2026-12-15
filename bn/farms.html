@@ -1,129 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="bn">
 <head>
 <meta charset="utf-8"/>
-<title>কৃষি — Safari Group</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
-<style>
-:root{--navy:#0A1838;--navy-2:#0D1F4E;--gold:#C9A84C;--gold-soft:#B89540;--cream:#FFFDF8;--cream-2:#F5F3EE;--border:#E8E4D8;--border-light:#F0EDE6;--muted:#9CA3AF;--body:#4B5563;--max-w:1160px;--px:clamp(1.25rem,5vw,2.5rem)}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:var(--cream);color:var(--navy);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:0 var(--px);height:64px;background:rgba(255,253,248,.96);backdrop-filter:blur(14px);position:sticky;top:0;z-index:100;border-bottom:1px solid var(--border-light)}
-.nav::after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold) 0%,var(--gold-soft) 100%);opacity:.18}
-.nav-logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.nav-mark{width:30px;height:30px;object-fit:contain}
-.nav-name{font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:var(--navy);letter-spacing:.06em}
-.nav-links{display:flex;flex:1;justify-content:center;gap:0}
-.nav-links a{padding:0 .85rem;font-size:13px;color:var(--muted);font-weight:500;line-height:64px;border-bottom:2px solid transparent;transition:color .15s;white-space:nowrap}
-.nav-links a:hover{color:var(--navy)}
-.nav-links a.active{color:var(--navy);border-bottom-color:var(--gold)}
-.nav-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.lang-drop{position:relative}
-.lang-btn{background:var(--cream);border:1px solid var(--border);border-radius:8px;padding:6px 12px;cursor:pointer;font-size:13px;font-weight:500;color:var(--navy);display:flex;align-items:center;gap:5px;font-family:'Hanken Grotesk',sans-serif;white-space:nowrap}
-.lang-btn:hover{border-color:var(--gold)}
-.lang-menu{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--border);border-radius:12px;padding:6px;min-width:360px;z-index:200;box-shadow:0 8px 32px rgba(10,24,56,.12)}
-.lang-menu.open{display:grid!important;grid-template-columns:1fr 1fr;gap:2px}
-.lang-menu a{display:flex;align-items:center;gap:6px;padding:7px 10px;border-radius:8px;font-size:13px;color:var(--navy);white-space:nowrap;font-weight:500}
-.lang-menu a:hover,.lang-menu a.active{background:var(--cream-2);color:var(--gold)}
-.nav-burger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:38px;height:38px;background:none;border:1px solid var(--border);border-radius:8px;cursor:pointer;padding:0;flex-shrink:0}
-.nav-burger span{display:block;width:16px;height:1.5px;background:var(--navy);transition:transform .25s,opacity .25s}
-.nav-drawer{position:fixed;inset:0;background:var(--navy);z-index:200;transform:translateX(100%);transition:transform .3s cubic-bezier(.4,0,.2,1);overflow-y:auto}
-.nav-drawer.open{transform:translateX(0)}
-.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:1.25rem var(--px);border-bottom:1px solid rgba(255,255,255,.08)}
-.drawer-logo{display:flex;align-items:center;gap:10px}
-.drawer-logo img{width:28px;height:28px;object-fit:contain}
-.drawer-logo span{font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:#fff;letter-spacing:.06em}
-.drawer-close{background:none;border:1px solid rgba(255,255,255,.2);border-radius:8px;color:#fff;font-size:18px;width:36px;height:36px;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.drawer-links{padding:1.5rem var(--px);display:flex;flex-direction:column;gap:2px}
-.drawer-links a{padding:.75rem 1rem;font-size:15px;font-weight:500;color:rgba(255,255,255,.7);border-radius:8px;transition:background .15s}
-.drawer-links a:hover,.drawer-links a.active{background:rgba(255,255,255,.07);color:#fff}
-.drawer-langs{display:flex;flex-wrap:wrap;gap:8px;padding:1.5rem var(--px);border-top:1px solid rgba(255,255,255,.08)}
-.drawer-langs a{font-size:12px;color:rgba(255,255,255,.5);padding:5px 10px;border:1px solid rgba(255,255,255,.15);border-radius:6px}
-.drawer-langs a:hover,.drawer-langs a.active{border-color:var(--gold);color:var(--gold)}
-.hero{padding:4.5rem var(--px) 3.5rem;display:grid;grid-template-columns:1fr 360px;gap:4rem;align-items:center;border-bottom:1px solid var(--border);background:var(--cream)}
-.hero-pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--border);border-radius:100px;padding:5px 14px 5px 6px;margin-bottom:1.6rem}
-.hero-pill-dot{width:20px;height:20px;border-radius:100px;display:flex;align-items:center;justify-content:center}
-.hero-pill-dot span{width:8px;height:8px;border-radius:50%;display:block}
-.hero-pill-text{font-size:12px;font-weight:500;color:var(--body)}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;color:var(--navy);margin-bottom:1.2rem;font-weight:400}
-.hero h1 em{font-style:italic;color:var(--gold)}
-.hero-p{font-size:15px;color:var(--body);line-height:1.85;margin-bottom:2rem;max-width:460px}
-.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
-.btn-primary{background:var(--navy);color:#fff;border:none;border-radius:9px;padding:12px 24px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none;transition:background .2s}
-.btn-primary:hover{background:var(--gold)}
-.btn-outline{background:transparent;color:var(--navy);border:1px solid var(--border);border-radius:9px;padding:12px 24px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
-.btn-outline:hover{border-color:var(--navy)}
-.btn-outline-white{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:9px;padding:12px 24px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
-.btn-outline-white:hover{border-color:#fff}
-.hero-card{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden}
-.hc-top{padding:1.5rem;border-bottom:1px solid var(--border-light)}
-.hc-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem}
-.hc-grade{font-family:'Playfair Display',serif;font-size:2.2rem;color:var(--navy);line-height:1;margin-bottom:4px}
-.hc-sub{font-size:12px;color:var(--muted);margin-bottom:.8rem}
-.hc-status{display:inline-flex;align-items:center;gap:6px;border-radius:100px;padding:4px 12px}
-.hc-status-dot{width:6px;height:6px;border-radius:50%}
-.hc-status span{font-size:11px;font-weight:600}
-.hc-rows{padding:1rem 1.5rem}
-.hc-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border-light);font-size:13px}
-.hc-row:last-child{border-bottom:none}
-.hc-row-l{color:var(--muted)}
-.hc-row-r{font-weight:600;color:var(--navy)}
-.hc-bot{padding:1rem 1.5rem;border-top:1px solid var(--border-light);background:var(--cream-2)}
-.hc-btn{width:100%;background:var(--gold);color:#fff;border:none;border-radius:8px;padding:11px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:block;text-align:center;text-decoration:none}
-.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--border)}
-.stat-item{padding:2rem var(--px);border-right:1px solid var(--border)}
-.stat-item:last-child{border-right:none}
-.stat-num{font-family:'Playfair Display',serif;font-size:2.4rem;color:var(--navy);line-height:1;margin-bottom:4px}
-.stat-lbl{font-size:12px;color:var(--muted);font-weight:500}
-.section{padding:3rem var(--px)}
-.section-eyebrow{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
-.section-title{font-family:'Playfair Display',serif;font-size:2rem;color:var(--navy);margin-bottom:.4rem;font-weight:400}
-.section-sub{font-size:13px;color:var(--muted);margin-bottom:2rem}
-.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border-radius:14px;overflow:hidden;border:1px solid var(--border)}
-.step-card{background:var(--cream);padding:1.5rem}
-.step-card .r{font-family:'Playfair Display',serif;font-size:.9rem;color:var(--muted);margin-bottom:.4rem;display:block}
-.step-card h4{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--navy);margin-bottom:.5rem;font-weight:400}
-.step-card h4 em{font-style:italic;color:var(--gold)}
-.step-card p{font-size:13px;color:var(--body);line-height:1.7}
-.cta-section{padding:5rem var(--px);text-align:center;background:var(--navy)}
-.cta-section h2{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.05;color:#fff;font-weight:400;margin-bottom:1.2rem}
-.cta-section h2 em{font-style:italic;color:var(--gold)}
-.cta-section p{font-size:15px;color:rgba(255,255,255,.7);line-height:1.8;margin-bottom:2rem;max-width:500px;margin-left:auto;margin-right:auto}
-.cta-actions{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center}
-footer{background:var(--navy-2)}
-.foot{max-width:var(--max-w);margin:0 auto;padding:0 var(--px)}
-.foot-top{display:grid;grid-template-columns:1.8fr 1fr 1fr;gap:3rem;padding:3.5rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
-.foot-logo{display:flex;align-items:center;gap:10px;margin-bottom:1rem}
-.foot-logo-mark{width:28px;height:28px;object-fit:contain}
-.foot-logo-name{font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:#fff;letter-spacing:.06em}
-.foot-tagline{font-size:13px;color:rgba(255,255,255,.4);line-height:1.7;margin-bottom:1.25rem;max-width:280px}
-.foot-contact-links{display:flex;flex-direction:column;gap:4px}
-.foot-contact-links a{font-size:13px;color:rgba(255,255,255,.4)}
-.foot-contact-links a:hover{color:var(--gold)}
-.foot-col h5{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.25);margin-bottom:1rem}
-.foot-col ul{list-style:none;display:flex;flex-direction:column;gap:6px}
-.foot-col ul li a{font-size:13px;color:rgba(255,255,255,.5)}
-.foot-col ul li a:hover{color:#fff}
-.foot-bottom{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;gap:1rem;flex-wrap:wrap}
-.foot-copy{font-size:12px;color:rgba(255,255,255,.25)}
-.foot-langs{display:flex;gap:6px;flex-wrap:wrap}
-.foot-langs a{font-size:11px;color:rgba(255,255,255,.3);padding:3px 8px;border:1px solid rgba(255,255,255,.1);border-radius:4px}
-.foot-langs a:hover,.foot-langs a.active{border-color:var(--gold);color:var(--gold)}
-@media(max-width:900px){
-  .hero{grid-template-columns:1fr;gap:2rem;padding:3rem var(--px)}
-  .steps-grid{grid-template-columns:1fr}
-  .stats-bar{grid-template-columns:1fr 1fr}
-  .nav-links{display:none}
-  .nav-burger{display:flex}
-  .foot-top{grid-template-columns:1fr;gap:2rem}
-  .foot-bottom{flex-direction:column;align-items:flex-start;gap:.75rem}
-}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>কৃষি | Safari Group</title>
+<meta name="description" content="Safari Group-এর কৃষি বিভাগ সংযুক্ত আরব আমিরাতে পোল্ট্রি খামার চালায় এবং উপসাগরীয় অঞ্চলের হোটেল, কসাই ও পরিবারগুলোতে সরবরাহ করে। বিস্তারিত জানতে যোগাযোগ করুন।"/>
 <link rel="canonical" href="https://safarigrp.com/bn/farms.html"/>
 <link rel="alternate" hreflang="en" href="https://safarigrp.com/farms.html"/>
 <link rel="alternate" hreflang="ru" href="https://safarigrp.com/ru/farms.html"/>
@@ -135,181 +16,67 @@ footer{background:var(--navy-2)}
 <link rel="alternate" hreflang="uz" href="https://safarigrp.com/uz/farms.html"/>
 <link rel="alternate" hreflang="zh" href="https://safarigrp.com/zh/farms.html"/>
 <link rel="alternate" hreflang="x-default" href="https://safarigrp.com/farms.html"/>
+<meta property="og:title" content="কৃষি | Safari Group"/>
+<meta property="og:description" content="Safari Group-এর কৃষি বিভাগ সংযুক্ত আরব আমিরাতে পোল্ট্রি খামার চালায় এবং উপসাগরীয় অঞ্চলের হোটেল, কসাই ও পরিবারগুলোতে সরবরাহ করে। বিস্তারিত জানতে যোগাযোগ করুন।"/>
+<meta property="og:url" content="https://safarigrp.com/bn/farms.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://safarigrp.com/assets/logo.png"/>
+<meta property="og:site_name" content="Safari Group"/>
+<meta name="theme-color" content="#0A1838"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap"/>
+<link rel="stylesheet" href="../site.css"/>
 </head>
 <body>
-<nav class="nav">
-  <a class="nav-logo" href="../index.html">
-    <img class="nav-mark" src="../assets/laurel.png" alt="Safari Group"/>
-    <div class="nav-name">Safari Group</div>
-  </a>
-  <div class="nav-links">
-    <a href="../index.html">সংক্ষিপ্ত বিবরণ</a>
-    <a href="railway.html">রেলওয়ে</a>
-    <a class="active" href="farms.html">কৃষি</a>
-    <a href="trucking.html">লজিস্টিক্স</a>
-    <a href="cotton.html">তুলা</a>
-    <a href="car-transport.html">অটো পরিবহন</a>
-    <a href="zehn.html">Zehn</a>
-    <a href="contact.html">যোগাযোগ</a>
+<a class="skip" href="#main">হোম ↓</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="../assets/logo.png" width="36" height="36" alt=""/><span>Safari Group</span></a>
+    <nav class="main-nav" aria-label="মেনু"><a href="index.html">হোম</a><a href="cotton.html">তুলা</a><a href="railway.html">পরিবহন</a><a href="farms.html" aria-current="page">কৃষি</a><a href="zehn.html">Zehn</a><a href="contact.html">যোগাযোগ</a></nav>
+    <details class="lang">
+      <summary aria-label="ভাষা"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>বাংলা</span></summary>
+      <div class="lang-list"><a href="../farms.html" hreflang="en" lang="en">English</a><a href="../ru/farms.html" hreflang="ru" lang="ru">Русский</a><a href="../bn/farms.html" hreflang="bn" lang="bn" aria-current="true">বাংলা</a><a href="../fa/farms.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/farms.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/farms.html" hreflang="ar" lang="ar">العربية</a><a href="../kk/farms.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/farms.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/farms.html" hreflang="zh" lang="zh">中文</a></div>
+    </details>
+    <details class="mobile-menu">
+      <summary>মেনু</summary>
+      <nav class="mobile-list" aria-label="মেনু"><a href="index.html">হোম</a><a href="cotton.html">তুলা</a><a href="railway.html">পরিবহন</a><a href="farms.html" aria-current="page">কৃষি</a><a href="zehn.html">Zehn</a><a href="contact.html">যোগাযোগ</a></nav>
+    </details>
   </div>
-  <div class="nav-right">
-    <div class="lang-drop">
-      <button class="lang-btn" onclick="document.getElementById('lmenu').classList.toggle('open')">🇧🇩 BN ▾</button>
-      <div class="lang-menu" id="lmenu">
-        <a href="../farms.html">🇬🇧 English</a>
-        <a href="../ru/farms.html">🇷🇺 Русский</a>
-        <a href="../bn/farms.html" class="active">🇧🇩 বাংলা</a>
-        <a href="../fa/farms.html">🇮🇷 فارسی</a>
-        <a href="../tg/farms.html">🇹🇯 Тоҷикӣ</a>
-        <a href="../ar/farms.html">🇦🇪 العربية</a>
-        <a href="../kk/farms.html">🇰🇿 Қазақша</a>
-        <a href="../uz/farms.html">🇺🇿 O'zbek</a>
-        <a href="../zh/farms.html">🇨🇳 中文</a>
-      </div>
+</header>
+<main id="main">
+<section class="hero"><div class="wrap narrow"><h1>কৃষি</h1><p class="lead">Safari Group-এর কৃষি বিভাগ সংযুক্ত আরব আমিরাতে পোল্ট্রি খামার চালায় এবং উপসাগরীয় অঞ্চলের হোটেল, কসাই ও পরিবারগুলোতে সরবরাহ করে। বিস্তারিত জানতে যোগাযোগ করুন।</p></div></section>
+<section class="section"><div class="wrap narrow">
+  <div class="actions"><a class="btn btn-wa" href="https://wa.me/992907009008" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg><span>WhatsApp-এ লিখুন</span></a><a class="btn btn-primary" href="contact.html">যোগাযোগ</a></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="brand brand-foot"><img src="../assets/logo.png" width="32" height="32" alt=""/><span>Safari Group</span></div>
+      <p>Safari Group দুবাইভিত্তিক একটি ট্রেডিং কোম্পানি। আমরা তাজিকিস্তান ও কাজাখস্তানের তুলা সরবরাহ করি এবং নিজস্ব রেল ওয়াগন ও ট্রাকে তা পৌঁছে দিই।</p>
     </div>
-    <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-<div class="nav-drawer" id="drawer" aria-hidden="true">
-  <div class="drawer-head">
-    <div class="drawer-logo"><img src="../assets/laurel.png" alt=""/><span>Safari Group</span></div>
-    <button class="drawer-close" id="drawer-close">✕</button>
-  </div>
-  <div class="drawer-links">
-    <a href="../index.html">সংক্ষিপ্ত বিবরণ</a>
-    <a href="railway.html">রেলওয়ে</a>
-    <a class="active" href="farms.html">কৃষি</a>
-    <a href="trucking.html">লজিস্টিক্স</a>
-    <a href="cotton.html">তুলা</a>
-    <a href="car-transport.html">অটো পরিবহন</a>
-    <a href="zehn.html">Zehn</a>
-    <a href="contact.html">যোগাযোগ</a>
-  </div>
-  <div class="drawer-langs">
-    <a href="../farms.html">🇬🇧 EN</a>
-    <a href="../ru/farms.html">🇷🇺 RU</a>
-    <a href="../bn/farms.html" class="active">🇧🇩 BN</a>
-    <a href="../fa/farms.html">🇮🇷 FA</a>
-    <a href="../tg/farms.html">🇹🇯 TG</a>
-    <a href="../ar/farms.html">🇦🇪 AR</a>
-    <a href="../kk/farms.html">🇰🇿 KK</a>
-    <a href="../uz/farms.html">🇺🇿 UZ</a>
-    <a href="../zh/farms.html">🇨🇳 ZH</a>
-  </div>
-</div>
-<div class="hero">
-  <div>
-    <div class="hero-pill"><div class="hero-pill-dot" style="background:#DCFCE7"><span style="background:#16A34A"></span></div><span class="hero-pill-text">Division 02 · Agriculture · Since 2003</span></div>
-    <h1><em>খামার</em> থেকে টেবিলে। কোনো আপোষ নেই।</h1>
-    <p class="hero-p">ইউএই-এর অভ্যন্তরে দুটি পাস্তুরড পোল্ট্রি খামার। পাখি ধীরে বড় করা হয়, পরিষ্কার খাওয়ানো হয়, হাতে গ্রেড করা হয়।</p>
-    <div class="hero-actions">
-      <a class="btn-primary" href="contact.html">ট্রেড অনুসন্ধান</a>
+    <div>
+      <h2>পৃষ্ঠা</h2>
+      <ul><li><a href="index.html">হোম</a></li><li><a href="cotton.html">তুলা</a></li><li><a href="railway.html">পরিবহন</a></li><li><a href="farms.html">কৃষি</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">যোগাযোগ</a></li></ul>
+    </div>
+    <div>
+      <h2>যোগাযোগ</h2>
+      <ul>
+        <li><a href="tel:+992907009008"><span dir="ltr">+992 90 700 9008</span></a></li>
+        <li><a href="https://wa.me/992907009008" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:info@safarigrp.com">info@safarigrp.com</a></li>
+        <li>দুবাই, সংযুক্ত আরব আমিরাত</li>
+      </ul>
     </div>
   </div>
-  <div class="hero-card">
-    <div class="hc-top">
-      <div class="hc-label">Safari Farms & Poultry</div>
-      <div class="hc-grade">2.4<sup style="font-size:1rem">m</sup></div>
-      <div class="hc-sub">Birds raised annually</div>
-      <div class="hc-status" style="background:#DCFCE7"><div class="hc-status-dot" style="background:#16A34A"></div><span style="color:#15803D">Pastured · Antibiotic-free</span></div>
-    </div>
-    <div class="hc-rows">
-      <div class="hc-row"><span class="hc-row-l">Days to maturity</span><span class="hc-row-r">70 days min.</span></div>
-      <div class="hc-row"><span class="hc-row-l">Farms in operation</span><span class="hc-row-r">2 (Al Ain & Liwa)</span></div>
-      <div class="hc-row"><span class="hc-row-l">Off-grade rate</span><span class="hc-row-r">3% (absorbed)</span></div>
-      <div class="hc-row"><span class="hc-row-l">Third parties used</span><span class="hc-row-r">None</span></div>
-    </div>
-    <div class="hc-bot"><a class="hc-btn" href="contact.html">ট্রেড অনুসন্ধান</a></div>
-  </div>
-</div>
-<div class="stats-bar">
-  <div class="stat-item"><div class="stat-num">2.4<sup style="font-size:1.2rem;color:var(--gold)">m</sup></div><div class="stat-lbl">Birds annually</div></div>
-  <div class="stat-item"><div class="stat-num">70</div><div class="stat-lbl">Days to maturity</div></div>
-  <div class="stat-item"><div class="stat-num">2</div><div class="stat-lbl">Farms in operation</div></div>
-  <div class="stat-item"><div class="stat-num">3<sup style="font-size:1.2rem;color:var(--gold)">%</sup></div><div class="stat-lbl">Off-grade (absorbed)</div></div>
-</div>
-<div class="section">
-  <div class="section-eyebrow">Division 02</div>
-  <div class="section-title">Agriculture, at a glance.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">একটি ভালো মুরগির দরকার দশ সপ্তাহ, ছয় নয়। যব ও ভাঙা ভুট্টা খাওয়ানো হয়, প্রতিদিন সকালে শুকনো বালিতে হাঁটানো হয়।</div>
-  <p style="font-size:15px;color:var(--body);line-height:1.8;max-width:720px">গ্রুপ ২০০৩ সালে এই খাতে প্রবেশ করে। এখন দুটি খামার, তিনটি হ্যাচারি ও লিওয়ায় একটি প্যাকিং হাউস।</p>
-</div>
-<div class="section" style="padding-top:0">
-  <div class="section-eyebrow">Standards</div>
-  <div class="section-title">Three standards we keep.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">Audited annually by an independent vet.</div>
-  <div class="steps-grid">
-    <div class="step-card"><span class="r">01.</span><h4>সবচেয়ে পরিষ্কার ঘর।</h4><p>শেড বালি মেঝে, সূর্যবায়ু, প্রতিটি দলের পরে দুই সপ্তাহ খালি।</p></div>
-    <div class="step-card"><span class="r">02.</span><h4>ধীর পাখি।</h4><p>পাস্তুরড মুরগি দশ সপ্তাহে স্বাদযুক্ত হয়। আমরা এই যুক্তির পক্ষ নিয়েছি।</p></div>
-    <div class="step-card"><span class="r">03.</span><h4>ছোট শৃঙ্খল।</h4><p>ডিম থেকে বাক্স পর্যন্ত পাখি গ্রুপের তিন জোড়া হাত দিয়ে যায়।</p></div>
-  </div>
-</div>
-<div class="section" style="padding-top:0">
-  <div class="section-eyebrow">Process</div>
-  <div class="section-title">How a bird becomes a box.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">Sequential. No skipped steps.</div>
-  <div class="steps-grid" style="grid-template-columns:repeat(4,1fr)">
-    <div class="step-card"><span class="r">01.</span><h4><em>হ্যাচারি</em></h4><p>ডিম আল-আইনের হ্যাচারিতে বসানো ও ফোটানো হয়। তৃতীয় পক্ষের বাচ্চা নয়।</p></div>
-    <div class="step-card"><span class="r">02.</span><h4><em>পাস্তুর ও খাবার</em></h4><p>প্রতিদিন সকালে বালিতে হাঁটানো, যব ও ভুট্টা খাওয়ানো।</p></div>
-    <div class="step-card"><span class="r">03.</span><h4><em>হাতে গ্রেডিং</em></h4><p>দশ সপ্তাহে প্রতিটি পাখি ওজন ও পরীক্ষা করা হয়।</p></div>
-    <div class="step-card"><span class="r">04.</span><h4><em>ঠান্ডা ডেলিভারি</em></h4><p>লিওয়া প্যাকিং হাউসে বাক্সবন্দী, ঠান্ডা করা ও ২৪ ঘণ্টার মধ্যে পৌঁছানো।</p></div>
-  </div>
-</div>
-<div class="cta-section">
-  <h2>সাপ্তাহিক নিয়মিত অর্ডার, <em>ভোরে</em>।</h2>
-  <p>হোটেল, মাংসবিক্রেতা ও যত্নশীল পরিবার। ঠিকানা ও পছন্দের গ্রেড বলুন — মঙ্গল ও শুক্রবার ভোরে পৌঁছাই।</p>
-  <div class="cta-actions">
-    <a class="btn-primary" href="contact.html">ট্রেড অনুসন্ধান</a>
-    <a class="btn-outline-white" href="../index.html">সংক্ষিপ্ত বিবরণ</a>
-  </div>
-</div>
-<footer>
-  <div class="foot">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <div class="foot-logo"><img class="foot-logo-mark" src="../assets/laurel.png" alt=""/><span class="foot-logo-name">Safari Group</span></div>
-        <p class="foot-tagline">আন্তর্জাতিক বাণিজ্য ও লজিস্টিক্স গ্রুপ। ১৯৯১ সালে প্রতিষ্ঠিত।</p>
-        <div class="foot-contact-links"><a href="mailto:info@safarigrp.com">info@safarigrp.com</a><a href="tel:+992907009008">+992 90 700 9008</a><a href="https://wa.me/992907009008">WhatsApp</a><a href="contact.html">দুবাই, ইউএই</a></div>
-      </div>
-      <div class="foot-col">
-        <h5>বিভাগসমূহ</h5>
-        <ul>
-          <li><a href="railway.html">রেলওয়ে</a></li>
-          <li><a href="farms.html">কৃষি</a></li>
-          <li><a href="trucking.html">লজিস্টিক্স</a></li>
-          <li><a href="cotton.html">তুলা</a></li>
-          <li><a href="car-transport.html">অটো পরিবহন</a></li>
-          <li><a href="zehn.html">Zehn</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h5>কোম্পানি</h5>
-        <ul>
-          <li><a href="../index.html">সংক্ষিপ্ত বিবরণ</a></li>
-          <li><a href="contact.html">যোগাযোগ</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <div class="foot-copy">© Safari Group · ১৯৯১ সালে প্রতিষ্ঠিত · দুবাই, ইউএই</div>
-      <div class="foot-langs">
-        <a href="../farms.html">🇬🇧 EN</a>
-        <a href="../ru/farms.html">🇷🇺 RU</a>
-        <a href="../bn/farms.html" class="active">🇧🇩 BN</a>
-        <a href="../fa/farms.html">🇮🇷 FA</a>
-        <a href="../tg/farms.html">🇹🇯 TG</a>
-        <a href="../ar/farms.html">🇦🇪 AR</a>
-        <a href="../kk/farms.html">🇰🇿 KK</a>
-        <a href="../uz/farms.html">🇺🇿 UZ</a>
-        <a href="../zh/farms.html">🇨🇳 ZH</a>
-      </div>
-    </div>
-  </div>
+  <div class="wrap foot-base">© 2026 Safari Group</div>
 </footer>
-<script>
-(function(){var burger=document.getElementById('burger');var drawer=document.getElementById('drawer');var close=document.getElementById('drawer-close');if(!burger||!drawer)return;burger.addEventListener('click',function(){var open=drawer.classList.toggle('open');burger.setAttribute('aria-expanded',String(open));drawer.setAttribute('aria-hidden',String(!open));var s=burger.querySelectorAll('span');if(open){s[0].style.transform='rotate(45deg) translate(4.5px,4.5px)';s[1].style.opacity='0';s[2].style.transform='rotate(-45deg) translate(4.5px,-4.5px)';}else{s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';}});if(close)close.addEventListener('click',function(){drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');drawer.setAttribute('aria-hidden','true');var s=burger.querySelectorAll('span');s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';});drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');});});document.addEventListener('click',function(e){if(!e.target.closest('.lang-drop')){var m=document.getElementById('lmenu');if(m)m.classList.remove('open');}});})();
-</script>
+
 </body>
 </html>

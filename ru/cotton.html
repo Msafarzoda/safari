@@ -1,188 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Поставщик хлопка из Таджикистана и Казахстана | Safari Group</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
-<style>
-:root{--navy:#0A1838;--navy-2:#0D1F4E;--gold:#C9A84C;--gold-soft:#B89540;--cream:#FFFDF8;--cream-2:#F5F3EE;--border:#E8E4D8;--border-light:#F0EDE6;--muted:#9CA3AF;--body:#4B5563;--max-w:1160px;--px:clamp(1.25rem,5vw,2.5rem)}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:#fff;color:var(--navy);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:0 var(--px);height:64px;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border-light);position:sticky;top:0;z-index:100;gap:1rem}
-.nav::after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold) 0%,var(--gold-soft) 100%);opacity:.18;pointer-events:none}
-.nav-logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.nav-mark{width:30px;height:30px;object-fit:contain}
-.nav-name{font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:var(--navy);letter-spacing:.05em}
-.nav-links{display:flex;flex:1;justify-content:center}
-.nav-links a{padding:0 .75rem;font-size:13px;font-weight:500;color:var(--muted);line-height:64px;border-bottom:2px solid transparent;transition:color .15s;white-space:nowrap}
-.nav-links a:hover{color:var(--navy)}
-.nav-links a.active{color:var(--navy);border-bottom-color:var(--gold)}
-.nav-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.lang-drop{position:relative}
-.lang-btn{background:#fff;border:1px solid var(--border);border-radius:8px;padding:6px 12px;cursor:pointer;font-size:13px;font-weight:500;color:#374151;display:flex;align-items:center;gap:5px;font-family:'Hanken Grotesk',sans-serif;transition:border-color .15s;white-space:nowrap}
-.lang-btn:hover{border-color:var(--navy)}
-.lang-menu{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--border);border-radius:12px;padding:6px;min-width:340px;z-index:200;box-shadow:0 8px 32px rgba(0,0,0,.12)}
-.lang-menu.open{display:grid;grid-template-columns:1fr 1fr;gap:2px}
-.lang-menu a{display:flex;align-items:center;gap:6px;padding:7px 10px;border-radius:8px;font-size:13px;color:#374151;white-space:nowrap;font-weight:500}
-.lang-menu a:hover,.lang-menu a.active{background:#FBF7EC;color:var(--gold)}
-.nav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:36px;height:36px;background:none;border:1px solid var(--border);border-radius:8px;cursor:pointer;padding:8px}
-.nav-burger span{display:block;height:2px;background:var(--navy);border-radius:2px;transition:all .25s}
-.nav-drawer{position:fixed;inset:0;background:var(--navy);z-index:200;display:flex;flex-direction:column;padding:1.5rem var(--px);transform:translateX(100%);transition:transform .3s cubic-bezier(.4,0,.2,1)}
-.nav-drawer.open{transform:translateX(0)}
-.drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:2.5rem}
-.drawer-logo{display:flex;align-items:center;gap:10px}
-.drawer-logo img{width:28px;height:28px;object-fit:contain;filter:brightness(0) invert(1)}
-.drawer-logo span{font-family:'Playfair Display',serif;font-size:15px;color:#fff;font-weight:600}
-.drawer-close{background:rgba(255,255,255,.1);border:none;color:#fff;width:36px;height:36px;border-radius:8px;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.drawer-links{display:flex;flex-direction:column;gap:2px;margin-bottom:2rem}
-.drawer-links a{color:rgba(255,255,255,.7);font-size:1.1rem;font-weight:500;padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.07);transition:color .15s}
-.drawer-links a.active,.drawer-links a:hover{color:#fff}
-.drawer-langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:1.5rem}
-.drawer-langs a{font-size:12px;color:rgba(255,255,255,.5);padding:5px 10px;border:1px solid rgba(255,255,255,.15);border-radius:6px}
-.drawer-langs a:hover,.drawer-langs a.active{color:#fff;border-color:var(--gold)}
-.hero{padding:4.5rem var(--px) 3.5rem;display:grid;grid-template-columns:1fr 360px;gap:4rem;align-items:center;border-bottom:1px solid var(--border-light);background:var(--cream-2)}
-.hero-pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--border-light);border-radius:100px;padding:5px 14px 5px 6px;margin-bottom:1.6rem}
-.hero-pill-dot{width:20px;height:20px;border-radius:100px;background:#DCFCE7;display:flex;align-items:center;justify-content:center}
-.hero-pill-dot span{width:8px;height:8px;border-radius:50%;background:#16A34A;display:block}
-.hero-pill-text{font-size:12px;font-weight:500;color:#374151}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;color:var(--navy);margin-bottom:1.2rem;font-weight:400}
-.hero h1 em{font-style:italic;color:var(--gold)}
-.hero-p{font-size:15px;color:var(--body);line-height:1.85;margin-bottom:2rem;max-width:460px}
-.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
-.btn-primary{background:var(--navy);color:#fff;border:none;border-radius:9px;padding:12px 24px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none;transition:background .15s}
-.btn-outline{background:#fff;color:var(--navy);border:1px solid #D1D5DB;border-radius:9px;padding:12px 24px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
-.btn-primary:hover{background:var(--gold)}
-.btn-outline:hover{border-color:var(--navy)}
-.hero-card{background:#fff;border:1px solid var(--border-light);border-radius:16px;overflow:hidden;box-shadow:0 4px 24px rgba(10,24,56,.07)}
-.hc-top{padding:1.5rem;border-bottom:1px solid var(--border-light)}
-.hc-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem}
-.hc-grade{font-family:'Playfair Display',serif;font-size:2.2rem;color:var(--navy);line-height:1;margin-bottom:4px}
-.hc-sub{font-size:12px;color:var(--muted);margin-bottom:.8rem}
-.hc-status{display:inline-flex;align-items:center;gap:6px;background:#DCFCE7;border-radius:100px;padding:4px 12px}
-.hc-status-dot{width:6px;height:6px;border-radius:50%;background:#16A34A}
-.hc-status span{font-size:11px;font-weight:600;color:#15803D}
-.hc-rows{padding:1rem 1.5rem}
-.hc-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #F3F4F6;font-size:13px}
-.hc-row:last-child{border-bottom:none}
-.hc-row-l{color:var(--muted)}
-.hc-row-r{font-weight:600;color:var(--navy)}
-.hc-bot{padding:1rem 1.5rem;border-top:1px solid #F3F4F6;background:var(--cream-2)}
-.hc-btn{width:100%;background:var(--gold);color:#fff;border:none;border-radius:8px;padding:11px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:block;text-align:center;text-decoration:none}
-.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--border-light)}
-.stat-item{padding:2rem var(--px);border-right:1px solid var(--border-light)}
-.stat-item:last-child{border-right:none}
-.stat-num{font-family:'Playfair Display',serif;font-size:2.4rem;color:var(--navy);line-height:1;margin-bottom:4px}
-.stat-lbl{font-size:12px;color:var(--muted);font-weight:500}
-.section{padding:3rem var(--px)}
-.section-eyebrow{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
-.section-title{font-family:'Playfair Display',serif;font-size:2rem;color:var(--navy);margin-bottom:.4rem;font-weight:400}
-.section-sub{font-size:13px;color:var(--muted);margin-bottom:2rem}
-.ops-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border-light);border-radius:14px;overflow:hidden;border:1px solid var(--border-light)}
-.ops-card{background:#fff;padding:1.6rem;transition:background .15s}
-.ops-card:hover{background:var(--cream-2)}
-.ops-card .tag{font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:.7rem;display:block}
-.ops-card h3{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--navy);margin-bottom:.5rem;font-weight:400;line-height:1.2}
-.ops-card h3 em{font-style:italic;color:var(--gold)}
-.ops-card p{font-size:13px;color:var(--body);line-height:1.7;margin-bottom:.8rem}
-.ops-card ul{list-style:none}
-.ops-card ul li{font-size:12px;color:var(--muted);padding:5px 0;border-bottom:1px solid #F3F4F6;display:flex;align-items:center;gap:6px}
-.ops-card ul li::before{content:"·";color:var(--gold);font-weight:700}
-.ops-card ul li:last-child{border-bottom:none}
-.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border-light);border-radius:14px;overflow:hidden;border:1px solid var(--border-light)}
-.step-card{background:#fff;padding:1.5rem}
-.step-card .r{font-family:'Playfair Display',serif;font-size:.9rem;color:var(--muted);margin-bottom:.4rem;display:block}
-.step-card h4{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--navy);margin-bottom:.5rem;font-weight:400}
-.step-card h4 em{font-style:italic;color:var(--gold)}
-.step-card p{font-size:13px;color:var(--body);line-height:1.7}
-.ledger{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--border-light);border-radius:12px;overflow:hidden}
-.ledger-fig{padding:1.8rem;border-right:1px solid var(--border-light)}
-.ledger-fig:last-child{border-right:none}
-.ledger-fig .lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem}
-.ledger-fig .num{font-family:'Playfair Display',serif;font-size:3rem;line-height:1;color:var(--navy);margin-bottom:.5rem}
-.ledger-fig .num sup{font-size:1.2rem;color:var(--gold);vertical-align:super}
-.ledger-fig .desc{font-size:12px;color:var(--muted);line-height:1.6}
-.statement-section{padding:3rem var(--px);display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;border-top:1px solid var(--border-light)}
-.statement-q{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);line-height:1.15;color:var(--navy);font-weight:400}
-.statement-q em{font-style:italic;color:var(--gold)}
-.statement-body p{font-size:15px;color:var(--body);line-height:1.8;margin-bottom:1rem}
-.statement-sig{margin-top:1.5rem;font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--navy)}
-.statement-sig small{display:block;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:4px;font-family:'Hanken Grotesk',sans-serif}
-/* PRICE SECTION — preserved as-is */
-.price-section{padding:3rem var(--px);border-top:1px solid var(--border-light)}
-.price-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
-.price-live-dot{width:8px;height:8px;border-radius:50%;background:#16A34A;animation:pulse 2s infinite;display:inline-block;margin-right:6px}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
-.price-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:1.5rem}
-.price-card{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1rem 1.25rem;position:relative}
-.price-card-lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin-bottom:.5rem}
-.price-card-val{font-family:'Playfair Display',serif;font-size:1.8rem;color:#0A1838;line-height:1;margin-bottom:3px}
-.price-card-unit{font-size:11px;color:#9CA3AF;margin-bottom:.5rem}
-.price-card-chg{font-size:12px;font-weight:500}
-.price-badge{position:absolute;top:12px;right:12px;font-size:10px;padding:2px 7px;border-radius:100px;font-weight:600}
-.badge-live{background:rgba(22,163,74,.12);color:#15803D}
-.badge-est{background:#F3F4F6;color:#6B7280;border:1px solid #E5E7EB}
-.chart-wrap{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1.25rem;margin-bottom:1rem}
-.chart-inner{position:relative;height:200px}
-.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:1rem}
-.info-row{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:#FAFBFC;border:1px solid #EAECF0;border-radius:8px;font-size:12px}
-.info-row-label{color:#9CA3AF}
-.info-row-value{font-weight:600;color:#0A1838}
-.price-footer{display:flex;justify-content:space-between;align-items:center}
-.price-ts{font-size:11px;color:#9CA3AF}
-.price-refresh{background:#fff;border:1px solid #EAECF0;border-radius:6px;padding:5px 12px;font-size:12px;cursor:pointer;color:#6B7280;font-family:'Hanken Grotesk',sans-serif}
-.up{color:#16A34A}.down{color:#DC2626}.neutral{color:#9CA3AF}
-.skeleton{background:#E5E7EB;border-radius:4px;animation:shimmer 1.5s infinite}
-@keyframes shimmer{0%,100%{opacity:.5}50%{opacity:.9}}
-.spinner{width:12px;height:12px;border:2px solid #E5E7EB;border-top-color:#6B7280;border-radius:50%;animation:spin .7s linear infinite;display:none}
-@keyframes spin{to{transform:rotate(360deg)}}
-.cta-section{padding:5rem var(--px);text-align:center;background:var(--navy);border-top:1px solid var(--border-light)}
-.cta-section h2{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.05;color:#fff;font-weight:400;margin-bottom:1.2rem}
-.cta-section h2 em{font-style:italic;color:var(--gold)}
-.cta-section p{font-size:15px;color:rgba(255,255,255,.6);line-height:1.8;margin-bottom:2rem;max-width:500px;margin-left:auto;margin-right:auto}
-.cta-actions{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center}
-.btn-cta-primary{background:var(--gold);color:#fff;border:none;border-radius:9px;padding:13px 28px;font-size:14px;font-weight:600;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
-.btn-cta-outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:9px;padding:13px 28px;font-size:14px;font-weight:500;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
-.btn-cta-primary:hover{background:var(--gold-soft)}
-.btn-cta-outline:hover{border-color:rgba(255,255,255,.6)}
-footer{background:var(--navy-2);border-top:1px solid rgba(255,255,255,.07)}
-.foot{max-width:var(--max-w);margin:0 auto;padding:3.5rem var(--px) 2rem}
-.foot-top{display:grid;grid-template-columns:1.8fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
-.foot-logo{display:flex;align-items:center;gap:10px;margin-bottom:1rem}
-.foot-logo-mark{width:28px;height:28px;object-fit:contain;filter:brightness(0) invert(1);opacity:.8}
-.foot-logo-name{font-family:'Playfair Display',serif;font-size:16px;color:#fff;font-weight:600;letter-spacing:.04em}
-.foot-tagline{font-size:13px;color:rgba(255,255,255,.4);line-height:1.7;margin-bottom:1.2rem;max-width:260px}
-.foot-contact-links{display:flex;flex-direction:column;gap:5px}
-.foot-contact-links a{font-size:12px;color:rgba(255,255,255,.35);transition:color .15s}
-.foot-contact-links a:hover{color:var(--gold)}
-.foot-col h5{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:1rem}
-.foot-col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
-.foot-col ul li a{font-size:13px;color:rgba(255,255,255,.5);transition:color .15s}
-.foot-col ul li a:hover{color:#fff}
-.foot-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.foot-copy{font-size:12px;color:rgba(255,255,255,.25)}
-.foot-langs{display:flex;gap:6px;flex-wrap:wrap}
-.foot-langs a{font-size:11px;color:rgba(255,255,255,.35);padding:3px 8px;border:1px solid rgba(255,255,255,.1);border-radius:4px;transition:all .15s}
-.foot-langs a:hover{color:#fff;border-color:var(--gold)}
-@media(max-width:768px){
-  .nav-links{display:none}
-  .nav-burger{display:flex}
-  .hero{grid-template-columns:1fr;gap:2rem;padding:3rem var(--px)}
-  .hero-card{display:none}
-  .stats-bar{grid-template-columns:1fr 1fr}
-  .ops-grid,.steps-grid{grid-template-columns:1fr}
-  .ledger{grid-template-columns:1fr 1fr}
-  .price-cards{grid-template-columns:1fr 1fr}
-  .info-grid{grid-template-columns:1fr 1fr}
-  .statement-section{grid-template-columns:1fr}
-  .foot-top{grid-template-columns:1fr;gap:2rem}
-  .foot-bottom{flex-direction:column;align-items:flex-start}
-}
-</style>
 <meta name="description" content="Safari Group (Дубай) поставляет хлопок из Таджикистана и Казахстана текстильным фабрикам и трейдерам по всему миру и может доставить его собственными вагонами и грузовиками. Запросите цену."/>
 <link rel="canonical" href="https://safarigrp.com/ru/cotton.html"/>
 <link rel="alternate" hreflang="en" href="https://safarigrp.com/cotton.html"/>
@@ -195,294 +16,120 @@ footer{background:var(--navy-2);border-top:1px solid rgba(255,255,255,.07)}
 <link rel="alternate" hreflang="uz" href="https://safarigrp.com/uz/cotton.html"/>
 <link rel="alternate" hreflang="zh" href="https://safarigrp.com/zh/cotton.html"/>
 <link rel="alternate" hreflang="x-default" href="https://safarigrp.com/cotton.html"/>
-<meta property="og:title" content="Поставщик хлопка из Таджикистана и Казахстана | Safari Group"/><meta property="og:description" content="Safari Group (Дубай) поставляет хлопок из Таджикистана и Казахстана текстильным фабрикам и трейдерам по всему миру и может доставить его собственными вагонами и грузовиками. Запросите цену."/><meta property="og:url" content="https://safarigrp.com/ru/cotton.html"/><meta property="og:type" content="website"/><meta property="og:image" content="https://safarigrp.com/assets/logo.png"/>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://safarigrp.com/#org", "name": "Safari Group", "url": "https://safarigrp.com/", "logo": "https://safarigrp.com/assets/logo.png", "telephone": "+992907009008", "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"}, "contactPoint": {"@type": "ContactPoint", "telephone": "+992907009008", "contactType": "sales"}, "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Cotton from Tajikistan", "countryOfOrigin": {"@type": "Country", "name": "Tajikistan"}}}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Cotton from Kazakhstan", "countryOfOrigin": {"@type": "Country", "name": "Kazakhstan"}}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cotton transport by rail wagon and truck"}}], "description": "Safari Group (Дубай) поставляет хлопок из Таджикистана и Казахстана текстильным фабрикам и трейдерам по всему миру и может доставить его собственными вагонами и грузовиками. Запросите цену."}</script>
+<meta property="og:title" content="Поставщик хлопка из Таджикистана и Казахстана | Safari Group"/>
+<meta property="og:description" content="Safari Group (Дубай) поставляет хлопок из Таджикистана и Казахстана текстильным фабрикам и трейдерам по всему миру и может доставить его собственными вагонами и грузовиками. Запросите цену."/>
+<meta property="og:url" content="https://safarigrp.com/ru/cotton.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://safarigrp.com/assets/logo.png"/>
+<meta property="og:site_name" content="Safari Group"/>
+<meta name="theme-color" content="#0A1838"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap"/>
+<link rel="stylesheet" href="../site.css"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://safarigrp.com/#org", "name": "Safari Group", "url": "https://safarigrp.com/", "logo": "https://safarigrp.com/assets/logo.png", "email": "info@safarigrp.com", "telephone": "+992907009008", "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"}, "contactPoint": {"@type": "ContactPoint", "telephone": "+992907009008", "email": "info@safarigrp.com", "contactType": "sales"}, "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Cotton from Tajikistan", "countryOfOrigin": {"@type": "Country", "name": "Tajikistan"}}}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Cotton from Kazakhstan", "countryOfOrigin": {"@type": "Country", "name": "Kazakhstan"}}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cotton transport by rail wagon and truck"}}], "description": "Safari Group (Дубай) поставляет хлопок из Таджикистана и Казахстана текстильным фабрикам и трейдерам по всему миру и может доставить его собственными вагонами и грузовиками. Запросите цену."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ru", "mainEntity": [{"@type": "Question", "name": "Откуда ваш хлопок?", "acceptedAnswer": {"@type": "Answer", "text": "Из Таджикистана и Казахстана."}}, {"@type": "Question", "name": "Можете ли вы доставить хлопок?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Мы перевозим хлопок собственными железнодорожными вагонами и грузовиками и можем включить доставку в предложение."}}, {"@type": "Question", "name": "Как узнать цену?", "acceptedAnswer": {"@type": "Answer", "text": "Отправьте запрос с объёмом, сортом и пунктом назначения или напишите нам в WhatsApp: +992 90 700 9008. Цена зависит от происхождения, сорта, объёма и условий поставки."}}, {"@type": "Question", "name": "Где находится Safari Group?", "acceptedAnswer": {"@type": "Answer", "text": "Головной офис находится в Дубае, ОАЭ."}}]}</script>
 </head>
 <body>
-<nav class="nav">
-  <a class="nav-logo" href="../index.html">
-    <img class="nav-mark" src="../assets/laurel.png" alt="Safari Group"/>
-    <div class="nav-name">Safari Group</div>
-  </a>
-  <div class="nav-links">
-    <a href="../index.html">Обзор</a>
-    <a href="../railway.html">Железная дорога</a>
-    <a href="../farms.html">Сельское хозяйство</a>
-    <a href="../trucking.html">Логистика</a>
-    <a class="active" href="../cotton.html">Хлопок</a>
-    <a href="../car-transport.html">Автоперевозки</a>
-    <a href="../zehn.html">Zehn</a>
-    <a href="../contact.html">Контакты</a>
+<a class="skip" href="#main">Главная ↓</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="../assets/logo.png" width="36" height="36" alt=""/><span>Safari Group</span></a>
+    <nav class="main-nav" aria-label="Меню"><a href="index.html">Главная</a><a href="cotton.html" aria-current="page">Хлопок</a><a href="railway.html">Перевозка</a><a href="farms.html">Сельское хозяйство</a><a href="zehn.html">Zehn</a><a href="contact.html">Контакты</a></nav>
+    <details class="lang">
+      <summary aria-label="Язык"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Русский</span></summary>
+      <div class="lang-list"><a href="../cotton.html" hreflang="en" lang="en">English</a><a href="../ru/cotton.html" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="../bn/cotton.html" hreflang="bn" lang="bn">বাংলা</a><a href="../fa/cotton.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/cotton.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/cotton.html" hreflang="ar" lang="ar">العربية</a><a href="../kk/cotton.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/cotton.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/cotton.html" hreflang="zh" lang="zh">中文</a></div>
+    </details>
+    <details class="mobile-menu">
+      <summary>Меню</summary>
+      <nav class="mobile-list" aria-label="Меню"><a href="index.html">Главная</a><a href="cotton.html" aria-current="page">Хлопок</a><a href="railway.html">Перевозка</a><a href="farms.html">Сельское хозяйство</a><a href="zehn.html">Zehn</a><a href="contact.html">Контакты</a></nav>
+    </details>
   </div>
-  <div class="nav-right">
-    <div class="lang-drop">
-      <button class="lang-btn" onclick="document.getElementById('lmenu').classList.toggle('open')">🇷🇺 RU ▾</button>
-      <div class="lang-menu" id="lmenu">
-        <a href="../cotton.html">🇬🇧 English</a>
-        <a href="../ru/cotton.html" class="active">🇷🇺 Русский</a>
-        <a href="../bn/cotton.html">🇧🇩 বাংলা</a>
-        <a href="../fa/cotton.html">🇮🇷 فارسی</a>
-        <a href="../tg/cotton.html">🇹🇯 Тоҷикӣ</a>
-        <a href="../ar/cotton.html">🇦🇪 العربية</a>
-        <a href="../kk/cotton.html">🇰🇿 Қазақша</a>
-        <a href="../uz/cotton.html">🇺🇿 O'zbek</a>
-        <a href="../zh/cotton.html">🇨🇳 中文</a>
-      </div>
+</header>
+<main id="main">
+<section class="hero"><div class="wrap narrow"><p class="eyebrow">Поставщик хлопка · Дубай</p><h1>Поставщик хлопка из Таджикистана и Казахстана</h1><p class="lead">Мы поставляем хлопок из Таджикистана и Казахстана текстильным фабрикам и трейдерам и можем доставить его собственными вагонами и грузовиками.</p><div class="actions"><a class="btn btn-wa" href="https://wa.me/992907009008" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg><span>Написать в WhatsApp</span></a><a class="btn btn-light" href="contact.html">Запросить цену</a></div></div></section>
+<section class="section"><div class="wrap">
+  <h2>Откуда наш хлопок</h2>
+  <div class="cards two">
+    <article class="card"><h3>Таджикистан</h3><p>Наша работа с хлопком идёт вдоль коридора Бустон — Зафаробод, с пограничным переходом Учаска-1 на таджикской стороне.</p></article>
+    <article class="card"><h3>Казахстан</h3><p>Хранение и переработка у границы, экспорт по суше и морю.</p></article>
+  </div>
+</div></section>
+<section class="section alt"><div class="wrap narrow">
+  <h2>Доставка собственными вагонами и грузовиками</h2>
+  <p>Safari Group перевозит хлопок собственными железнодорожными вагонами и грузовиками. Покупатели могут включить доставку в предложение, и хлопок от покупки до прибытия ведёт одна компания.</p>
+  <ol class="steps"><li>Укажите пункт назначения в запросе цены.</li><li>Мы включаем перевозку в предложение.</li><li>Мы везём хлопок вагоном, грузовиком или обоими способами, в зависимости от маршрута.</li></ol>
+</div></section>
+<section class="section"><div class="wrap narrow">
+  <h2>Как узнать цену</h2>
+  <p>Цена зависит от происхождения, сорта, объёма и условий поставки, поэтому мы рассчитываем каждый заказ. Укажите, пожалуйста:</p>
+  <ul class="checks"><li>Вашу компанию и страну</li><li>Объём в тоннах</li><li>Нужный сорт хлопка</li><li>Пункт назначения, если нужна доставка</li><li>Желаемые условия поставки (Инкотермс)</li></ul>
+  <div class="actions"><a class="btn btn-wa" href="https://wa.me/992907009008" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg><span>Написать в WhatsApp</span></a><a class="btn btn-primary" href="contact.html">Запросить цену</a></div>
+</div></section>
+<section class="section alt"><div class="wrap narrow">
+  <h2>Мировая эталонная цена</h2>
+  <div class="bench" id="bench" data-time-label="Время котировки:" data-fail="Сейчас не удалось загрузить эталонную цену.">
+    <p class="bench-label">ICE Cotton No.2 (CT=F)</p>
+    <p class="bench-row"><span class="bench-price" id="b-price" dir="ltr">Загрузка…</span> <span class="bench-unit">центов США за фунт</span></p>
+    <p class="bench-change" id="b-change" dir="ltr"></p>
+    <p class="bench-time" id="b-time"></p>
+    <p class="small">Фьючерсы ICE Cotton No.2, котировка с задержкой от Yahoo Finance. Это мировой ориентир, а не наша цена продажи. <a href="https://finance.yahoo.com/quote/CT=F" rel="noopener">Смотреть на Yahoo Finance</a></p>
+  </div>
+</div></section>
+<section class="section"><div class="wrap narrow">
+  <h2>Частые вопросы покупателей</h2>
+  <details class="faq"><summary>Откуда ваш хлопок?</summary><p>Из Таджикистана и Казахстана.</p></details><details class="faq"><summary>Можете ли вы доставить хлопок?</summary><p>Да. Мы перевозим хлопок собственными железнодорожными вагонами и грузовиками и можем включить доставку в предложение.</p></details><details class="faq"><summary>Как узнать цену?</summary><p>Отправьте запрос с объёмом, сортом и пунктом назначения или напишите нам в WhatsApp: +992 90 700 9008. Цена зависит от происхождения, сорта, объёма и условий поставки.</p></details><details class="faq"><summary>Где находится Safari Group?</summary><p>Головной офис находится в Дубае, ОАЭ.</p></details>
+</div></section>
+<section class="cta"><div class="wrap narrow">
+  <h2>Запросите цену</h2>
+  <p>Укажите объём, сорт и пункт назначения, и мы пришлём вам предложение.</p>
+  <div class="actions"><a class="btn btn-wa" href="https://wa.me/992907009008" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg><span>Написать в WhatsApp</span></a><a class="btn btn-light" href="contact.html">Запросить цену</a></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="brand brand-foot"><img src="../assets/logo.png" width="32" height="32" alt=""/><span>Safari Group</span></div>
+      <p>Safari Group — торговая компания из Дубая. Мы поставляем хлопок из Таджикистана и Казахстана и доставляем его собственными вагонами и грузовиками.</p>
     </div>
-    <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-<div class="nav-drawer" id="drawer" aria-hidden="true">
-  <div class="drawer-head">
-    <div class="drawer-logo">
-      <img src="../assets/laurel.png" alt="Safari Group"/>
-      <span>Safari Group</span>
+    <div>
+      <h2>Страницы</h2>
+      <ul><li><a href="index.html">Главная</a></li><li><a href="cotton.html">Хлопок</a></li><li><a href="railway.html">Перевозка</a></li><li><a href="farms.html">Сельское хозяйство</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">Контакты</a></li></ul>
     </div>
-    <button class="drawer-close" id="drawer-close">✕</button>
-  </div>
-  <div class="drawer-links">
-    <a href="../index.html">Обзор</a>
-    <a href="../railway.html">Железная дорога</a>
-    <a href="../farms.html">Сельское хозяйство</a>
-    <a href="../trucking.html">Логистика</a>
-    <a class="active" href="../cotton.html">Хлопок</a>
-    <a href="../car-transport.html">Автоперевозки</a>
-    <a href="../zehn.html">Zehn</a>
-    <a href="../contact.html">Контакты</a>
-  </div>
-  <div class="drawer-langs">
-    <a href="../cotton.html">🇬🇧 EN</a>
-    <a href="../ru/cotton.html" class="active">🇷🇺 RU</a>
-    <a href="../bn/cotton.html">🇧🇩 BN</a>
-    <a href="../fa/cotton.html">🇮🇷 FA</a>
-    <a href="../tg/cotton.html">🇹🇯 TG</a>
-    <a href="../ar/cotton.html">🇦🇪 AR</a>
-    <a href="../kk/cotton.html">🇰🇿 KK</a>
-    <a href="../uz/cotton.html">🇺🇿 UZ</a>
-    <a href="../zh/cotton.html">🇨🇳 ZH</a>
-  </div>
-</div>
-<div class="hero">
-  <div>
-    <div class="hero-pill"><div class="hero-pill-dot"><span></span></div><span class="hero-pill-text">Tajikistan · Kazakhstan · Export cotton</span></div>
-    <h1>Хлопок из Центральной Азии,<br/>торгуемый <em>по всему миру.</em></h1>
-    <p class="hero-p">Мы работаем на хлопковых заводах, складах и с прицепным парком по коридору Бустон–Зафаробод в Таджикистане, на погранпереходе Учаска-1 (только с таджикской стороны) и через наш склад и завод в Казахстане.</p>
-    <div class="hero-actions">
-      <a class="btn-primary" href="../contact.html">Request a quote</a>
-      <a class="btn-outline" href="#prices">World benchmark price ↓</a>
-    </div>
-  </div>
-  <div class="hero-card">
-    <div class="hc-top">
-      <div class="hc-label">ICE Cotton No.2</div>
-      <div class="hc-grade">Front Month</div>
-      <div class="hc-sub">US cents per lb</div>
-      <div class="hc-status"><div class="hc-status-dot"></div><span>Delayed benchmark</span></div>
-    </div>
-    <div class="hc-rows">
-      <div class="hc-row"><span class="hc-row-l">Tajikistan ops</span><span class="hc-row-r">Buston → Zafarobod</span></div>
-      <div class="hc-row"><span class="hc-row-l">Border crossing</span><span class="hc-row-r">Uchaska-1 (TJ side)</span></div>
-      <div class="hc-row"><span class="hc-row-l">Kazakhstan</span><span class="hc-row-r">Storage + Factory</span></div>
-      <div class="hc-row"><span class="hc-row-l">Export mode</span><span class="hc-row-r">Land · Sea</span></div>
-    </div>
-    <div class="hc-bot"><a class="hc-btn" href="../contact.html">Get export quote</a></div>
-  </div>
-</div>
-<div class="stats-bar">
-  <div class="stat-item"><div class="stat-num">3</div><div class="stat-lbl">Active corridors</div></div>
-  <div class="stat-item"><div class="stat-num">2</div><div class="stat-lbl">Countries</div></div>
-  <div class="stat-item"><div class="stat-num">Land · Sea</div><div class="stat-lbl">Export routes</div></div>
-  <div class="stat-item"><div class="stat-num">30+</div><div class="stat-lbl">Export markets</div></div>
-</div>
-<div id="prices" class="price-section">
-  <div class="price-header">
-    <div style="display:flex;align-items:center;gap:8px">
-      <span class="price-live-dot"></span>
-      <div class="section-eyebrow" style="margin:0">Market reference</div>
-    </div>
-    <button class="price-refresh" onclick="fetchAll()"><span id="pspinner" class="spinner"></span> Refresh</button>
-  </div>
-  <div class="section-title">World cotton benchmark.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">ICE Cotton No.2 futures, delayed quote via Yahoo Finance. This is the world reference price, not our selling price. Prices for our cotton depend on origin, grade, volume and delivery terms, so please ask us for a quote.</div>
-  <div class="price-cards">
-    <div class="price-card"><span class="price-badge badge-live">DELAYED</span><div class="price-card-lbl">ICE Cotton No.2</div><div class="price-card-val" id="ct-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">US cents / lb</div><div class="price-card-chg" id="ct-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
-    <div class="price-card"><span class="price-badge badge-live">DELAYED</span><div class="price-card-lbl">DXY (USD Index)</div><div class="price-card-val" id="dxy-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">Index</div><div class="price-card-chg" id="dxy-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
-    <div class="price-card"><span class="price-badge badge-live">DELAYED</span><div class="price-card-lbl">Crude Oil (WTI)</div><div class="price-card-val" id="cl-price"><div class="skeleton" style="width:70px;height:29px"></div></div><div class="price-card-unit">USD / barrel</div><div class="price-card-chg" id="cl-change"><div class="skeleton" style="width:55px;height:13px;margin-top:2px"></div></div></div>
-  </div>
-  <div class="chart-wrap"><div class="chart-inner"><canvas id="priceChart"></canvas></div></div>
-  <div class="info-grid">
-    <div class="info-row"><span class="info-row-label">52w High</span><span class="info-row-value" id="h52">—</span></div>
-    <div class="info-row"><span class="info-row-label">52w Low</span><span class="info-row-value" id="l52">—</span></div>
-    <div class="info-row"><span class="info-row-label">Open</span><span class="info-row-value" id="open-v">—</span></div>
-    <div class="info-row"><span class="info-row-label">Prev. Close</span><span class="info-row-value" id="prev-c">—</span></div>
-    <div class="info-row"><span class="info-row-label">Volume</span><span class="info-row-value" id="vol-v">—</span></div>
-    <div class="info-row"><span class="info-row-label">Yahoo Finance</span><span class="info-row-value"><a href="https://finance.yahoo.com/quote/CT=F" target="_blank" style="color:#C9A84C">CT=F ↗</a></span></div>
-  </div>
-  <div class="price-footer"><span class="price-ts" id="price-ts">Loading…</span></div>
-</div>
-<div class="section">
-  <div class="section-eyebrow">Доставка</div>
-  <div class="section-title">Мы можем доставить хлопок.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem;max-width:720px">Safari Group перевозит хлопок собственными железнодорожными вагонами и грузовиками. Если вам нужна доставка, мы включим перевозку в коммерческое предложение, и от покупки до прибытия вы работаете с одной компанией. Укажите пункт назначения в запросе.</div>
-  <a class="btn-primary" href="contact.html">Запросить цену с доставкой</a>
-</div>
-<div class="section">
-  <div class="section-eyebrow">Export Route</div>
-  <div class="section-title">From field to global market.</div>
-  <div class="section-sub">Three zones · one supply chain · worldwide delivery</div>
-  <div class="ops-grid">
-    <div class="ops-card"><span class="tag">Tajikistan Corridor</span><h3>Buston to <em>Zafarobod</em></h3><p>Наша главная хлопковая зона. Завод, склады и прицепной парк, работающие на всём протяжении шоссе от Бустона до Зафаробода.</p><ul><li>Cotton ginning factory</li><li>Warehouse storage</li><li>Trailer fleet — full corridor</li></ul></div>
-    <div class="ops-card"><span class="tag">Border Operations</span><h3>Uchaska-1 <em>Crossing</em></h3><p>Мы работаем только на таджикской стороне погранперехода Учаска-1. Наши мощности обеспечивают хранение и отправку при трансграничных перевозках хлопка.</p><ul><li>TJ-side facility only</li><li>Storage & dispatch</li><li>Export documentation</li></ul></div>
-    <div class="ops-card"><span class="tag">Kazakhstan Hub</span><h3>Storage & <em>Factory</em></h3><p>Склад и завод в Казахстане у границы для закупки, переработки и экспорта хлопка во весь мир по суше и морем.</p><ul><li>Processing factory</li><li>Border-adjacent storage</li><li>Land & sea export routes</li></ul></div>
-  </div>
-</div>
-<div class="section" style="padding-top:0">
-  <div class="section-eyebrow">Process</div>
-  <div class="section-title">How we work.</div>
-  <div class="section-sub">From gin to global buyer — six steps, fully documented</div>
-  <div class="steps-grid" style="grid-template-columns:repeat(3,1fr)">
-    <div class="step-card"><span class="r">01.</span><h4><em>Procurement</em></h4><p>Raw cotton procured from Tajikistan and Kazakhstan farms. Graded, weighed, and logged on arrival.</p></div>
-    <div class="step-card"><span class="r">02.</span><h4><em>Ginning</em></h4><p>Cotton ginned at our Buston factory. Fibre separated, cleaned, and baled to export specification.</p></div>
-    <div class="step-card"><span class="r">03.</span><h4><em>Storage</em></h4><p>Bales stored in our warehouses along the corridor and at the Kazakhstan facility pending export.</p></div>
-    <div class="step-card"><span class="r">04.</span><h4><em>Documentation</em></h4><p>Phytosanitary, quality certificates, and customs paperwork prepared. All export regulations met.</p></div>
-    <div class="step-card"><span class="r">05.</span><h4><em>Loading</em></h4><p>Cotton loaded onto trailers or containers. Sealed and manifested for the route to port or rail head.</p></div>
-    <div class="step-card"><span class="r">06.</span><h4><em>Export</em></h4><p>Delivered by land or sea to textile mills in Bangladesh, China, Turkey, and other major markets.</p></div>
-  </div>
-</div>
-<div class="ledger" style="margin:0 var(--px) 3rem">
-  <div class="ledger-fig"><div class="lbl">Annual capacity</div><div class="num">80<sup>k</sup></div><div class="desc">Tonnes of cotton processed and stored across all facilities.</div></div>
-  <div class="ledger-fig"><div class="lbl">Corridors active</div><div class="num">3</div><div class="desc">Buston–Zafarobod, Uchaska-1, and Kazakhstan.</div></div>
-  <div class="ledger-fig"><div class="lbl">Export markets</div><div class="num">30<sup>+</sup></div><div class="desc">Textile destinations by land and sea.</div></div>
-  <div class="ledger-fig"><div class="lbl">Cotton grade</div><div class="num">A<sup>+</sup></div><div class="desc">Certified export grade. Phytosanitary compliant.</div></div>
-</div>
-<div class="statement-section">
-  <div class="statement-q">Хлопок из <em>Центральной Азии</em> — на заводы <em>всего мира.</em></div>
-  <div class="statement-body">
-    <p>Мы работаем в таджикском хлопковом коридоре с первых лет существования Группы. Шоссе Бустон–Зафаробод — наша главная артерия.</p>
-    <p>Казахстан даёт нам вторую стратегическую позицию: хранение и переработка у северной границы.</p>
-    <div class="statement-sig">— Safari Cotton Division<small>Dubai · 2026</small></div>
-  </div>
-</div>
-<div class="section" style="padding-top:0">
-  <div class="section-eyebrow">FAQ</div>
-  <h2 class="section-title">Частые вопросы покупателей</h2>
-  <h3 style="font-size:1.05rem;color:var(--navy);margin:1.25rem 0 .35rem">Откуда ваш хлопок?</h3>
-  <p style="font-size:15px;color:var(--body);line-height:1.8;max-width:720px">Из Таджикистана и Казахстана.</p>
-  <h3 style="font-size:1.05rem;color:var(--navy);margin:1.25rem 0 .35rem">Можете ли вы доставить хлопок?</h3>
-  <p style="font-size:15px;color:var(--body);line-height:1.8;max-width:720px">Да. Мы перевозим хлопок собственными железнодорожными вагонами и грузовиками и можем включить доставку в предложение.</p>
-  <h3 style="font-size:1.05rem;color:var(--navy);margin:1.25rem 0 .35rem">Как узнать цену?</h3>
-  <p style="font-size:15px;color:var(--body);line-height:1.8;max-width:720px">Отправьте запрос с объёмом, сортом и пунктом назначения или напишите нам в WhatsApp: +992 90 700 9008. Цена зависит от происхождения, сорта, объёма и условий поставки.</p>
-  <h3 style="font-size:1.05rem;color:var(--navy);margin:1.25rem 0 .35rem">Где находится Safari Group?</h3>
-  <p style="font-size:15px;color:var(--body);line-height:1.8;max-width:720px">Головной офис находится в Дубае, ОАЭ.</p>
-</div>
-<div class="cta-section">
-  <h2>Готовы закупить <em>центральноазиатский</em> хлопок?</h2>
-  <p>Мы экспортируем хлопок из Таджикистана и Казахстана на текстильные фабрики по всему миру. Пришлите объём — получите предложение в течение 24 часов.</p>
-  <div class="cta-actions">
-    <a class="btn-cta-primary" href="../contact.html">Request a quote</a>
-    <a class="btn-cta-outline" href="../index.html">Back to overview</a>
-  </div>
-</div>
-<footer>
-  <div class="foot">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <div class="foot-logo">
-          <img class="foot-logo-mark" src="../assets/laurel.png" alt=""/>
-          <span class="foot-logo-name">Safari Group</span>
-        </div>
-        <p class="foot-tagline">Международная группа в сфере торговли, логистики и технологий. Основана в 1991 году.</p>
-        <div class="foot-contact-links">
-          <a href="mailto:info@safarigrp.com">info@safarigrp.com</a><a href="tel:+992907009008">+992 90 700 9008</a><a href="https://wa.me/992907009008">WhatsApp</a>
-          <a href="../contact.html">Дубай, ОАЭ</a>
-        </div>
-      </div>
-      <div class="foot-col">
-        <h5>Подразделения</h5>
-        <ul>
-          <li><a href="../railway.html">Железная дорога</a></li>
-          <li><a href="../farms.html">Сельское хозяйство</a></li>
-          <li><a href="../trucking.html">Логистика США</a></li>
-          <li><a href="../cotton.html">Хлопок</a></li>
-          <li><a href="../car-transport.html">Автоперевозки</a></li>
-          <li><a href="../zehn.html">Zehn</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h5>Компания</h5>
-        <ul>
-          <li><a href="../index.html">Обзор</a></li>
-          <li><a href="../contact.html">Контакты</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <div class="foot-copy">© Safari Group · Основана в 1991 · Дубай, ОАЭ</div>
-      <div class="foot-langs">
-        <a href="../cotton.html">🇬🇧 EN</a>
-        <a href="../ru/cotton.html">🇷🇺 RU</a>
-        <a href="../bn/cotton.html">🇧🇩 BN</a>
-        <a href="../fa/cotton.html">🇮🇷 FA</a>
-        <a href="../tg/cotton.html">🇹🇯 TG</a>
-        <a href="../ar/cotton.html">🇦🇪 AR</a>
-        <a href="../kk/cotton.html">🇰🇿 KK</a>
-        <a href="../uz/cotton.html">🇺🇿 UZ</a>
-        <a href="../zh/cotton.html">🇨🇳 ZH</a>
-      </div>
+    <div>
+      <h2>Контакты</h2>
+      <ul>
+        <li><a href="tel:+992907009008"><span dir="ltr">+992 90 700 9008</span></a></li>
+        <li><a href="https://wa.me/992907009008" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:info@safarigrp.com">info@safarigrp.com</a></li>
+        <li>Дубай, ОАЭ</li>
+      </ul>
     </div>
   </div>
+  <div class="wrap foot-base">© 2026 Safari Group</div>
 </footer>
 <script>
-(function(){var burger=document.getElementById('burger');var drawer=document.getElementById('drawer');var close=document.getElementById('drawer-close');if(!burger||!drawer)return;burger.addEventListener('click',function(){var open=drawer.classList.toggle('open');burger.setAttribute('aria-expanded',String(open));drawer.setAttribute('aria-hidden',String(!open));var s=burger.querySelectorAll('span');if(open){s[0].style.transform='rotate(45deg) translate(4.5px,4.5px)';s[1].style.opacity='0';s[2].style.transform='rotate(-45deg) translate(4.5px,-4.5px)';}else{s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';}});if(close)close.addEventListener('click',function(){drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');drawer.setAttribute('aria-hidden','true');var s=burger.querySelectorAll('span');s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';});drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');});});document.addEventListener('click',function(e){if(!e.target.closest('.lang-drop')){var m=document.getElementById('lmenu');if(m)m.classList.remove('open');}});})();
-</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
-<script>
-let _chart=null;
-function fmt(n,d=2){return n!=null?n.toFixed(d):'—';}
-function fmtVol(n){if(!n)return'—';if(n>1e6)return(n/1e6).toFixed(1)+'M';if(n>1e3)return(n/1e3).toFixed(0)+'K';return n;}
-function setCard(pid,cid,price,change,pct){
-  const el=document.getElementById(pid),ch=document.getElementById(cid);
-  if(el)el.innerHTML=price!=null?fmt(price):'—';
-  if(ch&&change!=null){const up=change>=0;ch.innerHTML='<span class="'+(up?'up':'down')+'">'+(up?'▲':'▼')+' '+fmt(Math.abs(change))+' ('+fmt(Math.abs(pct))+'%)</span>';}
-}
-async function fetchQ(sym){
-  const url='https://query1.finance.yahoo.com/v8/finance/chart/'+sym+'?interval=1d&range=30d';
-  const r=await fetch('https://api.allorigins.win/get?url='+encodeURIComponent(url));
-  return JSON.parse((await r.json()).contents);
-}
-function buildChart(labels,data){
-  if(_chart){_chart.destroy();_chart=null;}
-  const ctx=document.getElementById('priceChart');
-  _chart=new Chart(ctx,{type:'line',data:{labels,datasets:[{label:'ICE Cotton (¢/lb)',data,borderColor:'#C9A84C',backgroundColor:'rgba(29,111,216,.07)',borderWidth:2,pointRadius:0,pointHoverRadius:4,fill:true,tension:.35}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.y.toFixed(2)+' ¢/lb'}}},scales:{x:{ticks:{color:'#9CA3AF',font:{size:11},maxTicksLimit:6},grid:{color:'rgba(0,0,0,.05)'}},y:{ticks:{color:'#9CA3AF',font:{size:11},callback:v=>v.toFixed(1)},grid:{color:'rgba(0,0,0,.05)'}}}}});
-}
-function showSpin(on){const s=document.getElementById('pspinner');if(s)s.style.display=on?'block':'none';}
-async function fetchAll(){
-  showSpin(true);
-  try{
-    const[ct,dxy,cl]=await Promise.all([fetchQ('CT=F'),fetchQ('DX-Y.NYB'),fetchQ('CL=F')]);
-    const ctM=ct?.chart?.result?.[0]?.meta,ctI=ct?.chart?.result?.[0]?.indicators?.quote?.[0],ts=ct?.chart?.result?.[0]?.timestamp;
-    if(ctM){
-      const p=ctM.regularMarketPrice,prev=ctM.chartPreviousClose||ctM.previousClose,ch=p-prev,pct=(ch/prev)*100;
-      setCard('ct-price','ct-change',p,ch,pct);
-      document.getElementById('h52').textContent=fmt(ctM.fiftyTwoWeekHigh)+' ¢';
-      document.getElementById('l52').textContent=fmt(ctM.fiftyTwoWeekLow)+' ¢';
-      document.getElementById('open-v').textContent=fmt(ctM.regularMarketOpen||ctM.open)+' ¢';
-      document.getElementById('prev-c').textContent=fmt(prev)+' ¢';
-      document.getElementById('vol-v').textContent=fmtVol(ctM.regularMarketVolume);
-    }
-    if(ts&&ctI?.close)buildChart(ts.map(t=>{const d=new Date(t*1000);return d.toLocaleDateString('en-US',{month:'short',day:'numeric'});}),ctI.close);
-    const dM=dxy?.chart?.result?.[0]?.meta;
-    if(dM){const p=dM.regularMarketPrice,prev=dM.chartPreviousClose||dM.previousClose;setCard('dxy-price','dxy-change',p,p-prev,((p-prev)/prev)*100);}
-    const cM=cl?.chart?.result?.[0]?.meta;
-    if(cM){const p=cM.regularMarketPrice,prev=cM.chartPreviousClose||cM.previousClose;setCard('cl-price','cl-change',p,p-prev,((p-prev)/prev)*100);}
-    document.getElementById('price-ts').textContent=ctM&&ctM.regularMarketTime?'Quote time: '+new Date(ctM.regularMarketTime*1000).toLocaleString():'Quote time unavailable';
-  }catch(e){document.getElementById('price-ts').textContent='Prices could not load just now. See the latest ICE cotton price on Yahoo Finance (link above).';}
-  showSpin(false);
-}
-fetchAll();setInterval(fetchAll,60000);
+(function(){
+  var T=document.getElementById('bench'); if(!T) return;
+  var lang=document.documentElement.lang;
+  function f(n){return (n==null||isNaN(n))?'—':n.toLocaleString(lang,{minimumFractionDigits:2,maximumFractionDigits:2});}
+  var u='https://query1.finance.yahoo.com/v8/finance/chart/CT=F?interval=1d&range=1mo';
+  fetch('https://api.allorigins.win/get?url='+encodeURIComponent(u)).then(function(r){return r.json();}).then(function(j){
+    var m=JSON.parse(j.contents).chart.result[0].meta;
+    var p=m.regularMarketPrice, prev=m.chartPreviousClose||m.previousClose;
+    if(p==null) throw 0;
+    document.getElementById('b-price').textContent=f(p);
+    if(prev){var ch=p-prev,pc=ch/prev*100,el=document.getElementById('b-change');
+      el.textContent=(ch>=0?'▲ ':'▼ ')+f(Math.abs(ch))+' ('+f(Math.abs(pc))+'%)';
+      el.className='bench-change '+(ch>=0?'up':'down');}
+    if(m.regularMarketTime) document.getElementById('b-time').textContent=T.dataset.timeLabel+' '+new Date(m.regularMarketTime*1000).toLocaleString(lang);
+  }).catch(function(){document.getElementById('b-price').textContent='—';document.getElementById('b-time').textContent=T.dataset.fail;});
+})();
 </script>
 </body>
 </html>

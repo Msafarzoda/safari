@@ -1,192 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="bn">
 <head>
 <meta charset="utf-8"/>
-<title>Contact — Safari Group</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"/>
-<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap');
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:#fff;color:#0A1838;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:0 2.5rem;height:60px;border-bottom:1px solid #EAECF0;background:rgba(255,255,255,.97);position:sticky;top:0;z-index:50;gap:1rem}
-.nav-logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
-.nav-mark{width:28px;height:28px;display:block;object-fit:contain}
-.nav-name{font-size:15px;font-weight:600;color:#0A1838;font-family:'Playfair Display',serif;letter-spacing:.06em}
-.nav-links{display:flex;gap:0;flex:1;justify-content:center}
-.nav-links a{padding:0 .8rem;font-size:13px;color:#6B7280;font-weight:500;line-height:60px;border-bottom:2px solid transparent;transition:color .15s;white-space:nowrap}
-.nav-links a:hover{color:#0A1838}
-.nav-links a.active{color:#0A1838;border-bottom-color:#C9A84C}
-.lang-drop{position:relative;flex-shrink:0}
-.lang-btn{background:#fff;border:1px solid #EAECF0;border-radius:8px;padding:6px 12px;cursor:pointer;font-size:13px;font-weight:500;color:#374151;display:flex;align-items:center;gap:5px;font-family:'Hanken Grotesk',sans-serif;transition:border-color .15s;white-space:nowrap}
-.lang-btn:hover{border-color:#0A1838}
-.lang-menu{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid #EAECF0;border-radius:12px;padding:6px;min-width:360px;z-index:200;box-shadow:0 8px 32px rgba(0,0,0,.12);display:none}
-.lang-menu.open{display:grid!important;grid-template-columns:1fr 1fr;gap:2px}
-.lang-menu a{display:flex;align-items:center;gap:6px;padding:7px 10px;border-radius:8px;font-size:13px;color:#374151;white-space:nowrap;font-weight:500}
-.lang-menu a:hover,.lang-menu a.active{background:#FBF7EC;color:#C9A84C}
-.hero{padding:4.5rem 2.5rem 3.5rem;display:grid;grid-template-columns:1fr 360px;gap:4rem;align-items:center;border-bottom:1px solid #EAECF0;background:#FAFBFC}
-.hero-pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #EAECF0;border-radius:100px;padding:5px 14px 5px 6px;margin-bottom:1.6rem}
-.hero-pill-dot{width:20px;height:20px;border-radius:100px;background:#DCFCE7;display:flex;align-items:center;justify-content:center}
-.hero-pill-dot span{width:8px;height:8px;border-radius:50%;background:#16A34A;display:block}
-.hero-pill-text{font-size:12px;font-weight:500;color:#374151}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;color:#0A1838;margin-bottom:1.2rem;font-weight:400}
-.hero h1 em{font-style:italic;color:#C9A84C}
-.hero-p{font-size:15px;color:#6B7280;line-height:1.85;margin-bottom:2rem;font-weight:400;max-width:460px}
-.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
-.btn-primary{background:#0A1838;color:#fff;border:none;border-radius:9px;padding:12px 24px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
-.btn-outline{background:#fff;color:#0A1838;border:1px solid #D1D5DB;border-radius:9px;padding:12px 24px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
-.btn-primary:hover{background:#C9A84C}
-.btn-outline:hover{border-color:#0A1838}
-.hero-card{background:#fff;border:1px solid #EAECF0;border-radius:16px;overflow:hidden}
-.hc-top{padding:1.5rem;border-bottom:1px solid #EAECF0}
-.hc-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#9CA3AF;margin-bottom:.8rem}
-.hc-grade{font-family:'Playfair Display',serif;font-size:2.2rem;color:#0A1838;line-height:1;margin-bottom:4px}
-.hc-sub{font-size:12px;color:#9CA3AF;margin-bottom:.8rem}
-.hc-status{display:inline-flex;align-items:center;gap:6px;background:#DCFCE7;border-radius:100px;padding:4px 12px}
-.hc-status-dot{width:6px;height:6px;border-radius:50%;background:#16A34A}
-.hc-status span{font-size:11px;font-weight:600;color:#15803D}
-.hc-rows{padding:1rem 1.5rem}
-.hc-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #F3F4F6;font-size:13px}
-.hc-row:last-child{border-bottom:none}
-.hc-row-l{color:#9CA3AF}
-.hc-row-r{font-weight:600;color:#0A1838}
-.hc-bot{padding:1rem 1.5rem;border-top:1px solid #F3F4F6;background:#FAFBFC}
-.hc-btn{width:100%;background:#C9A84C;color:#fff;border:none;border-radius:8px;padding:11px;font-size:13px;font-weight:500;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:block;text-align:center}
-.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #EAECF0}
-.stat-item{padding:2rem 2.5rem;border-right:1px solid #EAECF0}
-.stat-item:last-child{border-right:none}
-.stat-num{font-family:'Playfair Display',serif;font-size:2.4rem;color:#0A1838;line-height:1;margin-bottom:4px}
-.stat-lbl{font-size:12px;color:#9CA3AF;font-weight:500}
-.section{padding:3rem 2.5rem}
-.section-eyebrow{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#C9A84C;margin-bottom:.5rem}
-.section-title{font-family:'Playfair Display',serif;font-size:2rem;color:#0A1838;margin-bottom:.4rem;font-weight:400}
-.section-sub{font-size:13px;color:#9CA3AF;margin-bottom:2rem}
-.ops-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#EAECF0;border-radius:14px;overflow:hidden;border:1px solid #EAECF0}
-.ops-card{background:#fff;padding:1.6rem;transition:background .15s}
-.ops-card:hover{background:#FAFBFC}
-.ops-card .tag{font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#C9A84C;margin-bottom:.7rem;display:block}
-.ops-card h3{font-family:'Playfair Display',serif;font-size:1.4rem;color:#0A1838;margin-bottom:.5rem;font-weight:400;line-height:1.2}
-.ops-card h3 em{font-style:italic;color:#C9A84C}
-.ops-card p{font-size:13px;color:#6B7280;line-height:1.7;margin-bottom:.8rem}
-.ops-card ul{list-style:none}
-.ops-card ul li{font-size:12px;color:#9CA3AF;padding:5px 0;border-bottom:1px solid #F3F4F6;display:flex;align-items:center;gap:6px}
-.ops-card ul li::before{content:"·";color:#C9A84C;font-weight:700}
-.ops-card ul li:last-child{border-bottom:none}
-.route-table{border:1px solid #EAECF0;border-radius:12px;overflow:hidden}
-.route-row{display:grid;grid-template-columns:60px 1fr 1.5fr 130px;gap:16px;padding:14px 20px;border-bottom:1px solid #F3F4F6;align-items:center;font-size:13px}
-.route-row:last-child{border-bottom:none}
-.route-row.head{background:#FAFBFC;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF}
-.route-row .r{font-family:'Playfair Display',serif;color:#C9A84C;font-size:1rem}
-.route-row .place{font-family:'Playfair Display',serif;font-size:1rem;color:#0A1838}
-.route-row .desc{color:#6B7280}
-.route-row .mode{color:#9CA3AF;text-align:right;font-size:11px;font-weight:500}
-.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#EAECF0;border-radius:14px;overflow:hidden;border:1px solid #EAECF0}
-.step-card{background:#fff;padding:1.5rem}
-.step-card .r{font-family:'Playfair Display',serif;font-size:.9rem;color:#9CA3AF;margin-bottom:.4rem;display:block}
-.step-card h4{font-family:'Playfair Display',serif;font-size:1.25rem;color:#0A1838;margin-bottom:.5rem;font-weight:400}
-.step-card h4 em{font-style:italic;color:#C9A84C}
-.step-card p{font-size:13px;color:#6B7280;line-height:1.7}
-.ledger{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #EAECF0;border-radius:12px;overflow:hidden}
-.ledger-fig{padding:1.8rem;border-right:1px solid #EAECF0}
-.ledger-fig:last-child{border-right:none}
-.ledger-fig .lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin-bottom:1rem}
-.ledger-fig .num{font-family:'Playfair Display',serif;font-size:3rem;line-height:1;color:#0A1838;margin-bottom:.5rem}
-.ledger-fig .num sup{font-size:1.2rem;color:#C9A84C;vertical-align:super}
-.ledger-fig .desc{font-size:12px;color:#9CA3AF;line-height:1.6}
-.dark-banner{margin:0 2.5rem 3rem;background:#0A1838;border-radius:16px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
-.db-left{padding:3rem;border-right:1px solid rgba(255,255,255,.07)}
-.db-eyebrow{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:1.2rem}
-.db-title{font-family:'Playfair Display',serif;font-size:2.2rem;color:#fff;line-height:1.2;margin-bottom:1rem;font-weight:400}
-.db-title em{font-style:italic;color:#C9A84C}
-.db-p{font-size:13px;color:rgba(255,255,255,.45);line-height:1.85;margin-bottom:1.8rem}
-.db-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0A1838;border:none;border-radius:8px;padding:11px 22px;font-size:13px;font-weight:600;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;text-decoration:none}
-.db-right{padding:3rem;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:center}
-.db-feat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:1.2rem}
-.db-feat-title{font-size:13px;font-weight:600;color:#fff;margin-bottom:3px}
-.db-feat-sub{font-size:11px;color:rgba(255,255,255,.35);line-height:1.55}
-.statement-section{padding:3rem 2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;border-top:1px solid #EAECF0}
-.statement-q{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);line-height:1.15;color:#0A1838;font-weight:400}
-.statement-q em{font-style:italic;color:#C9A84C}
-.statement-body p{font-size:15px;color:#6B7280;line-height:1.8;margin-bottom:1rem}
-.statement-sig{margin-top:1.5rem;font-family:'Playfair Display',serif;font-size:1.1rem;color:#0A1838}
-.statement-sig small{display:block;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#9CA3AF;margin-top:4px;font-family:'Hanken Grotesk',sans-serif}
-.price-section{padding:3rem 2.5rem;border-top:1px solid #EAECF0}
-.price-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
-.price-live-dot{width:8px;height:8px;border-radius:50%;background:#16A34A;animation:pulse 2s infinite;display:inline-block;margin-right:6px}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
-.price-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:1.5rem}
-.price-card{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1rem 1.25rem;position:relative}
-.price-card-lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin-bottom:.5rem}
-.price-card-val{font-family:'Playfair Display',serif;font-size:1.8rem;color:#0A1838;line-height:1;margin-bottom:3px}
-.price-card-unit{font-size:11px;color:#9CA3AF;margin-bottom:.5rem}
-.price-card-chg{font-size:12px;font-weight:500}
-.price-badge{position:absolute;top:12px;right:12px;font-size:10px;padding:2px 7px;border-radius:100px;font-weight:600}
-.badge-live{background:rgba(22,163,74,.12);color:#15803D}
-.badge-est{background:#F3F4F6;color:#6B7280;border:1px solid #E5E7EB}
-.chart-wrap{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1.25rem;margin-bottom:1rem}
-.chart-inner{position:relative;height:200px}
-.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:1rem}
-.info-row{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:#FAFBFC;border:1px solid #EAECF0;border-radius:8px;font-size:12px}
-.info-row-label{color:#9CA3AF}
-.info-row-value{font-weight:600;color:#0A1838}
-.price-footer{display:flex;justify-content:space-between;align-items:center}
-.price-ts{font-size:11px;color:#9CA3AF}
-.price-refresh{background:#fff;border:1px solid #EAECF0;border-radius:6px;padding:5px 12px;font-size:12px;cursor:pointer;color:#6B7280;font-family:'Hanken Grotesk',sans-serif}
-.up{color:#16A34A}.down{color:#DC2626}.neutral{color:#9CA3AF}
-.skeleton{background:#E5E7EB;border-radius:4px;animation:shimmer 1.5s infinite}
-@keyframes shimmer{0%,100%{opacity:.5}50%{opacity:.9}}
-.spinner{width:12px;height:12px;border:2px solid #E5E7EB;border-top-color:#6B7280;border-radius:50%;animation:spin .7s linear infinite;display:none}
-@keyframes spin{to{transform:rotate(360deg)}}
-.cta-section{padding:5rem 2.5rem;text-align:center;background:#FAFBFC;border-top:1px solid #EAECF0}
-.cta-section h2{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.05;color:#0A1838;font-weight:400;margin-bottom:1.2rem}
-.cta-section h2 em{font-style:italic;color:#C9A84C}
-.cta-section p{font-size:15px;color:#6B7280;line-height:1.8;margin-bottom:2rem;max-width:500px;margin-left:auto;margin-right:auto}
-.cta-actions{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center}
-.contact-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:4rem;align-items:start}
-.form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.form .row{display:flex;flex-direction:column;gap:6px}
-.form .row.full{grid-column:1/-1}
-.form label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF}
-.form input,.form select,.form textarea{background:#FAFBFC;border:1px solid #EAECF0;border-radius:8px;font-family:'Hanken Grotesk',sans-serif;font-size:14px;color:#0A1838;padding:10px 14px;outline:none;transition:border-color .15s}
-.form textarea{min-height:120px;resize:vertical;line-height:1.6}
-.form input:focus,.form select:focus,.form textarea:focus{border-color:#C9A84C}
-.form input::placeholder,.form textarea::placeholder{color:#D1D5DB}
-.info-card{background:#FAFBFC;border:1px solid #EAECF0;border-radius:12px;padding:1.5rem;margin-bottom:1rem}
-.info-card h4{font-family:'Playfair Display',serif;font-size:1.1rem;color:#0A1838;margin-bottom:.8rem;font-weight:400}
-.info-card h4 em{font-style:italic;color:#C9A84C}
-.info-card .ic-lbl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin:1rem 0 4px}
-.info-card p,.info-card li{font-size:14px;color:#6B7280;line-height:1.7}
-.info-card ul{list-style:none}
-.info-card ul li{padding:5px 0;border-bottom:1px solid #F3F4F6;display:flex;align-items:center;gap:8px}
-.info-card ul li::before{content:"→";color:#C9A84C;font-size:12px}
-.info-card ul li:last-child{border-bottom:none}
-footer{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 2.5rem;border-top:1px solid #EAECF0;background:#FAFBFC;flex-wrap:wrap;gap:8px}
-.foot-left{font-size:12px;color:#9CA3AF}
-.foot-right{display:flex;gap:1.5rem}
-.foot-right a{font-size:12px;color:#9CA3AF}
-.foot-right a:hover{color:#374151}
-.foot-langs{display:flex;gap:6px;flex-wrap:wrap}
-.foot-langs a{font-size:11px;color:#9CA3AF;padding:3px 8px;border:1px solid #EAECF0;border-radius:4px}
-.foot-langs a:hover{border-color:#0A1838;color:#0A1838}
-@media(max-width:900px){
-  .hero{grid-template-columns:1fr;gap:2rem;padding:3rem 1.5rem}
-  .ops-grid,.steps-grid{grid-template-columns:1fr}
-  .ledger{grid-template-columns:1fr 1fr}
-  .dark-banner{grid-template-columns:1fr;margin:0 1.5rem 2rem}
-  .db-right{grid-template-columns:1fr 1fr}
-  .stats-bar{grid-template-columns:1fr 1fr}
-  .price-cards{grid-template-columns:1fr 1fr}
-  .info-grid{grid-template-columns:1fr 1fr}
-  .contact-grid{grid-template-columns:1fr;gap:2rem}
-  .statement-section{grid-template-columns:1fr}
-  .route-row{grid-template-columns:40px 1fr 1fr}.route-row .mode{display:none}
-  .section,.price-section{padding:2rem 1.5rem}
-  .cta-section{padding:3rem 1.5rem}
-  .nav{padding:0 1.2rem}
-  .nav-links{display:none}
-  .dark-banner .db-right{padding:1.5rem}
-  footer{flex-direction:column;gap:10px;text-align:center}
-}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>যোগাযোগ | Safari Group</title>
+<meta name="description" content="তুলার দাম বা ডেলিভারির খরচ জানতে চান। WhatsApp-এ লিখুন, ফোন করুন বা নিচের ফর্মটি পাঠান।"/>
 <link rel="canonical" href="https://safarigrp.com/bn/contact.html"/>
 <link rel="alternate" hreflang="en" href="https://safarigrp.com/contact.html"/>
 <link rel="alternate" hreflang="ru" href="https://safarigrp.com/ru/contact.html"/>
@@ -198,102 +16,94 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:1.2
 <link rel="alternate" hreflang="uz" href="https://safarigrp.com/uz/contact.html"/>
 <link rel="alternate" hreflang="zh" href="https://safarigrp.com/zh/contact.html"/>
 <link rel="alternate" hreflang="x-default" href="https://safarigrp.com/contact.html"/>
+<meta property="og:title" content="যোগাযোগ | Safari Group"/>
+<meta property="og:description" content="তুলার দাম বা ডেলিভারির খরচ জানতে চান। WhatsApp-এ লিখুন, ফোন করুন বা নিচের ফর্মটি পাঠান।"/>
+<meta property="og:url" content="https://safarigrp.com/bn/contact.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://safarigrp.com/assets/logo.png"/>
+<meta property="og:site_name" content="Safari Group"/>
+<meta name="theme-color" content="#0A1838"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap"/>
+<link rel="stylesheet" href="../site.css"/>
 </head>
 <body>
-<nav class="nav">
-  <a class="nav-logo" href="../index.html">
-    <img class="nav-mark" src="assets/laurel.png" alt=""/>
-    <div class="nav-name">Safari Group</div>
-  </a>
-  <div class="nav-links">
-    <a href="../index.html">সংক্ষিপ্ত বিবরণ</a>
-    <a href="../railway.html">রেলওয়ে</a>
-    <a href="../farms.html">কৃষি</a>
-    <a href="../trucking.html">লজিস্টিক্স</a>
-    <a href="../cotton.html">তুলা</a>
-    <a href="../car-transport.html">অটো পরিবহন</a>
-    <a href="../zehn.html">Zehn</a>
-    <a class="active" href="../contact.html">যোগাযোগ</a>
+<a class="skip" href="#main">হোম ↓</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="../assets/logo.png" width="36" height="36" alt=""/><span>Safari Group</span></a>
+    <nav class="main-nav" aria-label="মেনু"><a href="index.html">হোম</a><a href="cotton.html">তুলা</a><a href="railway.html">পরিবহন</a><a href="farms.html">কৃষি</a><a href="zehn.html">Zehn</a><a href="contact.html" aria-current="page">যোগাযোগ</a></nav>
+    <details class="lang">
+      <summary aria-label="ভাষা"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>বাংলা</span></summary>
+      <div class="lang-list"><a href="../contact.html" hreflang="en" lang="en">English</a><a href="../ru/contact.html" hreflang="ru" lang="ru">Русский</a><a href="../bn/contact.html" hreflang="bn" lang="bn" aria-current="true">বাংলা</a><a href="../fa/contact.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/contact.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/contact.html" hreflang="ar" lang="ar">العربية</a><a href="../kk/contact.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/contact.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/contact.html" hreflang="zh" lang="zh">中文</a></div>
+    </details>
+    <details class="mobile-menu">
+      <summary>মেনু</summary>
+      <nav class="mobile-list" aria-label="মেনু"><a href="index.html">হোম</a><a href="cotton.html">তুলা</a><a href="railway.html">পরিবহন</a><a href="farms.html">কৃষি</a><a href="zehn.html">Zehn</a><a href="contact.html" aria-current="page">যোগাযোগ</a></nav>
+    </details>
   </div>
-  <div class="lang-drop">
-    <button class="lang-btn" onclick="document.getElementById('lmenu').classList.toggle('open')">🇧🇩 BN ▾</button>
-    <div class="lang-menu" id="lmenu"><a href="../contact.html">🇬🇧 English</a><a href="../ru/contact.html">🇷🇺 Русский</a><a href="../bn/contact.html" class="active">🇧🇩 বাংলা</a><a href="../fa/contact.html">🇮🇷 فارسی</a><a href="../tg/contact.html">🇹🇯 Тоҷикӣ</a><a href="../ar/contact.html">🇦🇪 العربية</a><a href="../kk/contact.html">🇰🇿 Қазақша</a><a href="../uz/contact.html">🇺🇿 O'zbek</a><a href="../zh/contact.html">🇨🇳 中文</a></div>
+</header>
+<main id="main">
+<section class="hero"><div class="wrap narrow"><h1>যোগাযোগ করুন</h1><p class="lead">তুলার দাম বা ডেলিভারির খরচ জানতে চান। WhatsApp-এ লিখুন, ফোন করুন বা নিচের ফর্মটি পাঠান।</p></div></section>
+<section class="section"><div class="wrap contact-grid">
+  <div class="contact-info">
+    <div class="info-item"><h2>ফোন ও WhatsApp</h2><p><a href="tel:+992907009008"><span dir="ltr">+992 90 700 9008</span></a></p><p><a class="btn btn-wa" href="https://wa.me/992907009008" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg><span>WhatsApp-এ লিখুন</span></a></p></div>
+    <div class="info-item"><h2>ইমেইল</h2><p><a href="mailto:info@safarigrp.com">info@safarigrp.com</a></p></div>
+    <div class="info-item"><h2>প্রধান কার্যালয়</h2><p>দুবাই, সংযুক্ত আরব আমিরাত</p></div>
   </div>
-</nav>
-<div class="hero" style="grid-template-columns:1fr;max-width:700px;margin:auto">
-  <div>
-    <div class="hero-pill"><div class="hero-pill-dot"><span></span></div><span class="hero-pill-text">Open for enquiries</span></div>
-    <h1>আসুন <em>ব্যবসা</em> নিয়ে কথা বলি।</h1>
-    <p class="hero-p">তুলা সংগ্রহ, মালবাহী বা অংশীদারিত্ব — আমাদের দল একটি কার্যদিবসের মধ্যে সাড়া দেয়।</p>
-  </div>
-</div>
-<div class="section">
-  <div class="contact-grid">
+  <form class="form" id="qform" data-labels="{&quot;f_name&quot;: &quot;পুরো নাম&quot;, &quot;f_company&quot;: &quot;কোম্পানি&quot;, &quot;f_country&quot;: &quot;দেশ&quot;, &quot;f_email&quot;: &quot;ইমেইল&quot;, &quot;f_phone&quot;: &quot;ফোন বা WhatsApp&quot;, &quot;f_interest&quot;: &quot;আপনার কী প্রয়োজন?&quot;, &quot;f_volume&quot;: &quot;পরিমাণ (টন)&quot;, &quot;f_message&quot;: &quot;আপনার বার্তা&quot;}">
+    <h2>অনুসন্ধান পাঠান</h2>
+    <label class="field"><span>পুরো নাম *</span><input type="text" name="name" required autocomplete="name"/></label>
+    <label class="field"><span>কোম্পানি</span><input type="text" name="company" autocomplete="organization"/></label>
+    <label class="field"><span>দেশ</span><input type="text" name="country" autocomplete="country-name"/></label>
+    <label class="field"><span>ইমেইল *</span><input type="email" name="email" required autocomplete="email"/></label>
+    <label class="field"><span>ফোন বা WhatsApp</span><input type="tel" name="phone" autocomplete="tel"/></label>
+    <label class="field"><span>আপনার কী প্রয়োজন?</span><select name="interest"><option>তুলা</option><option>ডেলিভারিসহ তুলা</option><option>শুধু পরিবহন</option><option>কৃষি</option><option>Zehn</option><option>অন্যান্য</option></select></label>
+    <label class="field"><span>পরিমাণ (টন)</span><input type="text" name="volume"/></label>
+    <label class="field"><span>আপনার বার্তা</span><textarea name="message" rows="5"></textarea></label>
+    <button class="btn btn-primary" type="submit">পাঠাতে ইমেইল খুলুন</button>
+    <p class="small">বোতামটি আপনার তথ্যসহ ইমেইল অ্যাপ খুলে দেয়। আপনি WhatsApp-এও লিখতে পারেন।</p>
+  </form>
+</div></section>
+<script>
+document.getElementById('qform').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var f=ev.target, L=JSON.parse(f.dataset.labels);
+  var keys=[['f_name','name'],['f_company','company'],['f_country','country'],['f_email','email'],['f_phone','phone'],['f_interest','interest'],['f_volume','volume'],['f_message','message']];
+  var body=keys.map(function(k){return L[k[0]]+': '+(f.elements[k[1]].value||'');}).join('\n');
+  var subj='Safari Group: '+f.elements.interest.value+(f.elements.company.value?' ('+f.elements.company.value+')':'');
+  window.location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+});
+</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot-grid">
     <div>
-      <div class="section-eyebrow" style="margin-bottom:1.5rem">Full name</div>
-      <form class="form" onsubmit="return sgMail(this)">
-        <div class="row"><label>Full name</label><input type="text" placeholder="Your full name" /></div>
-        <div class="row"><label>Company</label><input type="text" placeholder="Company / organisation" /></div>
-        <div class="row"><label>Email address</label><input type="email" placeholder="you@company.com" /></div>
-        <div class="row"><label>Phone (optional)</label><input type="tel" placeholder="Phone or WhatsApp" /></div>
-        <div class="row full"><label>Delivery</label><select><option>Please include delivery to my destination</option><option>No delivery, I arrange transport</option></select></div>
-        <div class="row full"><label>Division of interest</label><select><option>Cotton Trading</option><option>Rail Freight</option><option>Agriculture</option><option>Logistics USA</option><option>Auto Transport</option><option>Zehn App</option><option>General</option></select></div>
-        <div class="row full"><label>Your message</label><textarea placeholder="Tell us what you need…"></textarea></div>
-        <div class="row full"><button class="btn-primary" type="submit">বার্তা পাঠান</button></div>
-      </form>
+      <div class="brand brand-foot"><img src="../assets/logo.png" width="32" height="32" alt=""/><span>Safari Group</span></div>
+      <p>Safari Group দুবাইভিত্তিক একটি ট্রেডিং কোম্পানি। আমরা তাজিকিস্তান ও কাজাখস্তানের তুলা সরবরাহ করি এবং নিজস্ব রেল ওয়াগন ও ট্রাকে তা পৌঁছে দিই।</p>
     </div>
     <div>
-      <div class="info-card">
-        <h4>Headquarters — <em>Dubai, U.A.E.</em></h4>
-        <div class="ic-lbl">Address</div>
-        <p style="white-space:pre-line">Dubai, United Arab Emirates
-<a href="tel:+992907009008">+992 90 700 9008</a> · <a href="https://wa.me/992907009008">WhatsApp</a>
-info@safarigrp.com</p>
-      </div>
-      <div class="info-card">
-        <h4>Cotton Operations — <em>TJ · KZ</em></h4>
-        <div class="ic-lbl">Operations</div>
-        <p style="white-space:pre-line">Buston–Zafarobod, Tajikistan
-Uchaska-1 Border (TJ side)
-Kazakhstan (border region)
-cotton@safarigrp.com</p>
-      </div>
-      <div class="info-card">
-        <h4>Trade Enquiry — <em>Include in your message</em></h4>
-        <ul><li>Your company & country</li><li>Volume requirements (tonnes)</li><li>Desired cotton grade</li><li>Preferred Incoterms</li><li>Delivery destination, if you want us to transport it (own rail wagons and trucks)</li></ul>
-      </div>
+      <h2>পৃষ্ঠা</h2>
+      <ul><li><a href="index.html">হোম</a></li><li><a href="cotton.html">তুলা</a></li><li><a href="railway.html">পরিবহন</a></li><li><a href="farms.html">কৃষি</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">যোগাযোগ</a></li></ul>
+    </div>
+    <div>
+      <h2>যোগাযোগ</h2>
+      <ul>
+        <li><a href="tel:+992907009008"><span dir="ltr">+992 90 700 9008</span></a></li>
+        <li><a href="https://wa.me/992907009008" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:info@safarigrp.com">info@safarigrp.com</a></li>
+        <li>দুবাই, সংযুক্ত আরব আমিরাত</li>
+      </ul>
     </div>
   </div>
-</div>
-<div class="cta-section">
-  <h2>আমরা <em>একটি কার্যদিবসের</em> মধ্যে উত্তর দিই।</h2>
-  <p>প্রতিটি অনুরোধ একজন মানুষ পড়েন। বাণিজ্যিক অনুরোধে আমরা স্বয়ংক্রিয় উত্তর ব্যবহার করি না।</p>
-  <div class="cta-actions">
-    <a class="btn-primary" href="mailto:info@safarigrp.com">Email us directly</a>
-    <a class="btn-outline" href="https://wa.me/992907009008">WhatsApp us</a>
-    <a class="btn-outline" href="../index.html">Back to overview</a>
-  </div>
-</div>
-<footer>
-  <div class="foot-left">© Safari Group · 1991–2026</div>
-  <div class="foot-langs"><a href="../ru/contact.html">🇷🇺 RU</a><a href="../bn/contact.html">🇧🇩 BN</a><a href="../fa/contact.html">🇮🇷 FA</a><a href="../tg/contact.html">🇹🇯 TG</a><a href="../ar/contact.html">🇦🇪 AR</a><a href="../kk/contact.html">🇰🇿 KK</a><a href="../uz/contact.html">🇺🇿 UZ</a><a href="../zh/contact.html">🇨🇳 ZH</a><a href="../contact.html">🇬🇧 EN</a></div>
-  <div class="foot-right">
-    <a href="../contact.html">যোগাযোগ</a>
-    <a href="../index.html">সংক্ষিপ্ত বিবরণ</a>
-  </div>
+  <div class="wrap foot-base">© 2026 Safari Group</div>
 </footer>
-<script>
-document.addEventListener('click',function(e){if(!e.target.closest('.lang-drop')){const m=document.getElementById('lmenu');if(m)m.classList.remove('open')}});
-</script>
-<script>
-function sgMail(f){
-  var lines=[].map.call(f.querySelectorAll('input,select,textarea'),function(e){
-    var r=e.closest('.row'),l=r&&r.querySelector('label');
-    return (l?l.textContent:'')+': '+e.value;
-  });
-  location.href='mailto:info@safarigrp.com?subject='+encodeURIComponent('Website enquiry')+'&body='+encodeURIComponent(lines.join('\n'));
-  return false;
-}
-</script>
+
 </body>
 </html>

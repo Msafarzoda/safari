@@ -1,124 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="utf-8"/>
-<title>Сельское хозяйство — Safari Group</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"/>
-<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap');
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--navy:#0A1838;--navy-2:#0D1F4E;--gold:#C9A84C;--gold-soft:#B89540;--cream:#FFFDF8;--cream-2:#F5F3EE;--border:#E8E4D8;--border-light:#F0EDE6;--muted:#9CA3AF;--body:#4B5563;--max-w:1160px;--px:clamp(1.25rem,5vw,2.5rem)}
-html,body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:#fff;color:var(--navy);-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
-a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border);padding:0 var(--px);height:68px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.nav::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,transparent,var(--gold) 25%,var(--gold) 75%,transparent);opacity:.4;pointer-events:none}
-.nav-logo{display:flex;align-items:center;gap:11px;flex-shrink:0}
-.nav-mark{width:30px;height:30px;display:block;object-fit:contain}
-.nav-name{font-family:'Playfair Display',serif;font-size:16px;font-weight:600;color:var(--navy);letter-spacing:.07em}
-.nav-links{display:flex;flex:1;justify-content:center}
-.nav-links a{padding:0 .85rem;font-size:13px;color:var(--muted);font-weight:500;line-height:68px;border-bottom:2px solid transparent;transition:color .15s;white-space:nowrap}
-.nav-links a:hover{color:var(--navy)}
-.nav-links a.active{color:var(--navy);border-bottom-color:var(--gold)}
-.nav-right{display:flex;align-items:center;gap:.7rem;flex-shrink:0}
-.lang-drop{position:relative}
-.lang-btn{background:#fff;border:1px solid var(--border);border-radius:7px;padding:7px 12px;cursor:pointer;font-size:12.5px;font-weight:500;color:#374151;display:flex;align-items:center;gap:5px;font-family:'Hanken Grotesk',sans-serif;transition:border-color .15s;white-space:nowrap}
-.lang-btn:hover{border-color:var(--navy)}
-.lang-menu{display:none;position:absolute;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--border);border-radius:12px;padding:6px;min-width:340px;z-index:200;box-shadow:0 12px 40px rgba(0,0,0,.12)}
-.lang-menu.open{display:grid!important;grid-template-columns:1fr 1fr;gap:2px}
-.lang-menu a{display:flex;align-items:center;gap:7px;padding:8px 11px;border-radius:7px;font-size:13px;color:#374151;white-space:nowrap;font-weight:500}
-.lang-menu a:hover,.lang-menu a.active{background:#FBF7EC;color:var(--gold-soft)}
-.nav-burger{display:none;width:40px;height:40px;border:1px solid var(--border);border-radius:8px;background:transparent;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0}
-.nav-burger span{display:block;width:18px;height:1.5px;background:var(--navy);transition:.25s ease}
-.nav-drawer{display:none;position:fixed;top:68px;left:0;right:0;bottom:0;background:#fff;z-index:99;padding:1.25rem var(--px) 2rem;border-top:1px solid var(--border);overflow-y:auto;flex-direction:column}
-.nav-drawer.open{display:flex;gap:2px}
-.nav-drawer a{font-size:16px;font-weight:500;color:var(--navy);padding:14px 0;border-bottom:1px solid var(--border-light)}
-.nav-drawer a.active{color:var(--gold)}
-.drawer-langs{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:7px}
-.drawer-langs a{font-size:12.5px;padding:6px 12px;border:1px solid var(--border);border-radius:20px;color:#374151;font-weight:500}
-.btn-primary{background:var(--navy);color:#fff;border:none;border-radius:8px;padding:13px 26px;font-size:13.5px;font-weight:600;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:7px;text-decoration:none;letter-spacing:.02em;transition:background .2s}
-.btn-primary:hover{background:var(--gold)}
-.btn-outline{background:#fff;color:var(--navy);border:1.5px solid var(--border);border-radius:8px;padding:12px 26px;font-size:13.5px;font-weight:600;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:inline-flex;align-items:center;gap:7px;text-decoration:none;letter-spacing:.02em;transition:border-color .2s}
-.btn-outline:hover{border-color:var(--navy)}
-.hero{background:linear-gradient(155deg,var(--cream) 55%,#F0EAD8 100%);border-bottom:1px solid var(--border);padding:5.5rem max(var(--px),calc((100vw - var(--max-w)) / 2)) 4.5rem;display:grid;grid-template-columns:1fr 340px;gap:4rem;align-items:center}
-.hero-pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--border);border-radius:100px;padding:5px 14px 5px 7px;margin-bottom:1.8rem}
-.hero-pill-dot{width:18px;height:18px;border-radius:50%;background:#DCFCE7;display:flex;align-items:center;justify-content:center}
-.hero-pill-dot span{width:7px;height:7px;border-radius:50%;background:#16A34A;display:block}
-.hero-pill-text{font-size:12px;font-weight:600;color:#374151;letter-spacing:.03em}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.6rem,5.5vw,4rem);line-height:1.08;color:var(--navy);margin-bottom:1.3rem;font-weight:400}
-.hero h1 em{font-style:italic;color:var(--gold)}
-.hero-p{font-size:15.5px;color:var(--body);line-height:1.9;margin-bottom:2.2rem;max-width:440px}
-.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
-.hero-card{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 6px 32px rgba(10,24,56,.08)}
-.hc-top{padding:1.5rem;border-bottom:1px solid var(--border-light);position:relative}
-.hc-top::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--navy) 0%,var(--gold) 100%)}
-.hc-label{font-size:10.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:.9rem}
-.hc-grade{font-family:'Playfair Display',serif;font-size:2.2rem;color:var(--navy);line-height:1;margin-bottom:5px}
-.hc-sub{font-size:12px;color:var(--muted);margin-bottom:.9rem}
-.hc-status{display:inline-flex;align-items:center;gap:6px;background:#DCFCE7;border-radius:100px;padding:4px 12px}
-.hc-status-dot{width:6px;height:6px;border-radius:50%;background:#16A34A}
-.hc-status span{font-size:11px;font-weight:600;color:#15803D}
-.hc-rows{padding:1rem 1.5rem}
-.hc-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border-light);font-size:13px}
-.hc-row:last-child{border-bottom:none}
-.hc-row-l{color:var(--muted)}
-.hc-row-r{font-weight:600;color:var(--navy)}
-.hc-bot{padding:1rem 1.5rem;border-top:1px solid var(--border-light);background:var(--cream)}
-.hc-btn{width:100%;background:var(--navy);color:#fff;border:none;border-radius:8px;padding:12px;font-size:13px;font-weight:600;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;display:block;text-align:center;text-decoration:none;transition:background .2s}
-.hc-btn:hover{background:var(--gold)}
-.stats-bar{border-bottom:1px solid var(--border);padding:0 max(var(--px),calc((100vw - var(--max-w)) / 2));display:grid;grid-template-columns:repeat(4,1fr)}
-.stat-item{padding:2.2rem 2rem 2.2rem 0;border-right:1px solid var(--border)}
-.stat-item:first-child{padding-left:0}
-.stat-item:last-child{border-right:none;padding-right:0}
-.stat-num{font-family:'Playfair Display',serif;font-size:2.5rem;color:var(--navy);line-height:1;margin-bottom:5px}
-.stat-lbl{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:.03em}
-.section{padding:4rem max(var(--px),calc((100vw - var(--max-w)) / 2))}
-.section-eyebrow{display:flex;align-items:center;gap:10px;font-size:10.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem}
-.section-eyebrow::before{content:"";display:block;width:26px;height:1px;background:var(--gold)}
-.section-title{font-family:'Playfair Display',serif;font-size:2rem;color:var(--navy);font-weight:400;margin-bottom:.35rem}
-.section-sub{font-size:13px;color:var(--muted)}
-.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border-radius:16px;overflow:hidden;border:1px solid var(--border)}
-.step-card{background:#fff;padding:2rem;transition:background .15s}
-.step-card:hover{background:var(--cream)}
-.step-card .r{font-family:'Playfair Display',serif;font-size:.9rem;color:var(--muted);margin-bottom:.5rem;display:block}
-.step-card h4{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--navy);margin-bottom:.5rem;font-weight:400}
-.step-card h4 em{font-style:italic;color:var(--gold)}
-.step-card p{font-size:13.5px;color:var(--body);line-height:1.75}
-.cta-section{padding:5.5rem max(var(--px),calc((100vw - var(--max-w)) / 2));text-align:center;background:var(--cream);border-top:1px solid var(--border)}
-.cta-section h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;color:var(--navy);font-weight:400;margin-bottom:1.2rem}
-.cta-section h2 em{font-style:italic;color:var(--gold)}
-.cta-section p{font-size:15px;color:var(--body);line-height:1.85;margin-bottom:2.2rem;max-width:500px;margin-left:auto;margin-right:auto}
-.cta-actions{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center}
-footer{background:var(--navy);color:#fff;padding:4rem var(--px) 2rem}
-.foot{max-width:var(--max-w);margin:0 auto}
-.foot-top{display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:4rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.08)}
-.foot-logo{display:flex;align-items:center;gap:10px;margin-bottom:1rem}
-.foot-logo-mark{width:28px;height:28px;object-fit:contain;opacity:.85}
-.foot-logo-name{font-family:'Playfair Display',serif;font-size:16px;font-weight:600;color:#fff;letter-spacing:.07em}
-.foot-tagline{font-size:13px;color:rgba(255,255,255,.45);line-height:1.75;margin-bottom:1.2rem;max-width:280px}
-.foot-contact-links{display:flex;flex-direction:column;gap:5px}
-.foot-contact-links a{font-size:12.5px;color:rgba(255,255,255,.4);transition:color .15s}
-.foot-contact-links a:hover{color:var(--gold)}
-.foot-col h5{font-size:10.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:1.1rem}
-.foot-col ul{list-style:none}
-.foot-col ul li{margin-bottom:.5rem}
-.foot-col ul li a{font-size:13.5px;color:rgba(255,255,255,.55);transition:color .15s}
-.foot-col ul li a:hover{color:#fff}
-.foot-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:1.8rem;flex-wrap:wrap;gap:10px}
-.foot-copy{font-size:12px;color:rgba(255,255,255,.25)}
-.foot-langs{display:flex;gap:6px;flex-wrap:wrap}
-.foot-langs a{font-size:11px;color:rgba(255,255,255,.3);padding:4px 10px;border:1px solid rgba(255,255,255,.1);border-radius:20px;transition:all .15s}
-.foot-langs a:hover{color:#fff;border-color:rgba(255,255,255,.3)}
-@media(max-width:768px){
-  .nav-links{display:none}
-  .nav-burger{display:flex}
-  .hero{grid-template-columns:1fr;padding:3.5rem var(--px) 3rem}
-  .hero-card{display:none}
-  .stats-bar{grid-template-columns:1fr 1fr}
-  .stat-item{padding:1.5rem 1rem}
-  .steps-grid{grid-template-columns:1fr}
-  .cta-section{padding:3.5rem var(--px)}
-  .foot-top{grid-template-columns:1fr;gap:2.5rem}
-  .foot-bottom{flex-direction:column;align-items:flex-start}
-}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Сельское хозяйство | Safari Group</title>
+<meta name="description" content="Сельскохозяйственное направление Safari Group ведёт птицефермы в ОАЭ и снабжает отели, мясные лавки и семьи в странах Залива. Свяжитесь с нами для подробностей."/>
 <link rel="canonical" href="https://safarigrp.com/ru/farms.html"/>
 <link rel="alternate" hreflang="en" href="https://safarigrp.com/farms.html"/>
 <link rel="alternate" hreflang="ru" href="https://safarigrp.com/ru/farms.html"/>
@@ -130,176 +16,67 @@ footer{background:var(--navy);color:#fff;padding:4rem var(--px) 2rem}
 <link rel="alternate" hreflang="uz" href="https://safarigrp.com/uz/farms.html"/>
 <link rel="alternate" hreflang="zh" href="https://safarigrp.com/zh/farms.html"/>
 <link rel="alternate" hreflang="x-default" href="https://safarigrp.com/farms.html"/>
+<meta property="og:title" content="Сельское хозяйство | Safari Group"/>
+<meta property="og:description" content="Сельскохозяйственное направление Safari Group ведёт птицефермы в ОАЭ и снабжает отели, мясные лавки и семьи в странах Залива. Свяжитесь с нами для подробностей."/>
+<meta property="og:url" content="https://safarigrp.com/ru/farms.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://safarigrp.com/assets/logo.png"/>
+<meta property="og:site_name" content="Safari Group"/>
+<meta name="theme-color" content="#0A1838"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap"/>
+<link rel="stylesheet" href="../site.css"/>
 </head>
 <body>
-<nav class="nav">
-  <a class="nav-logo" href="../index.html">
-    <img class="nav-mark" src="../assets/laurel.png" alt="Safari Group"/>
-    <div class="nav-name">Safari Group</div>
-  </a>
-  <div class="nav-links">
-    <a href="../index.html">Обзор</a>
-    <a href="../railway.html">Железная дорога</a>
-    <a class="active" href="../farms.html">Сельское хозяйство</a>
-    <a href="../trucking.html">Логистика</a>
-    <a href="../cotton.html">Хлопок</a>
-    <a href="../car-transport.html">Автоперевозки</a>
-    <a href="../zehn.html">Zehn</a>
-    <a href="../contact.html">Контакты</a>
+<a class="skip" href="#main">Главная ↓</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="../assets/logo.png" width="36" height="36" alt=""/><span>Safari Group</span></a>
+    <nav class="main-nav" aria-label="Меню"><a href="index.html">Главная</a><a href="cotton.html">Хлопок</a><a href="railway.html">Перевозка</a><a href="farms.html" aria-current="page">Сельское хозяйство</a><a href="zehn.html">Zehn</a><a href="contact.html">Контакты</a></nav>
+    <details class="lang">
+      <summary aria-label="Язык"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Русский</span></summary>
+      <div class="lang-list"><a href="../farms.html" hreflang="en" lang="en">English</a><a href="../ru/farms.html" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="../bn/farms.html" hreflang="bn" lang="bn">বাংলা</a><a href="../fa/farms.html" hreflang="fa" lang="fa">فارسی</a><a href="../tg/farms.html" hreflang="tg" lang="tg">Тоҷикӣ</a><a href="../ar/farms.html" hreflang="ar" lang="ar">العربية</a><a href="../kk/farms.html" hreflang="kk" lang="kk">Қазақша</a><a href="../uz/farms.html" hreflang="uz" lang="uz">Oʻzbekcha</a><a href="../zh/farms.html" hreflang="zh" lang="zh">中文</a></div>
+    </details>
+    <details class="mobile-menu">
+      <summary>Меню</summary>
+      <nav class="mobile-list" aria-label="Меню"><a href="index.html">Главная</a><a href="cotton.html">Хлопок</a><a href="railway.html">Перевозка</a><a href="farms.html" aria-current="page">Сельское хозяйство</a><a href="zehn.html">Zehn</a><a href="contact.html">Контакты</a></nav>
+    </details>
   </div>
-  <div class="nav-right">
-    <div class="lang-drop">
-      <button class="lang-btn" onclick="document.getElementById('lmenu').classList.toggle('open')">🇷🇺 RU ▾</button>
-      <div class="lang-menu" id="lmenu">
-        <a href="../farms.html">🇬🇧 English</a>
-        <a href="../ru/farms.html" class="active">🇷🇺 Русский</a>
-        <a href="../bn/farms.html">🇧🇩 বাংলা</a>
-        <a href="../fa/farms.html">🇮🇷 فارسی</a>
-        <a href="../tg/farms.html">🇹🇯 Тоҷикӣ</a>
-        <a href="../ar/farms.html">🇦🇪 العربية</a>
-        <a href="../kk/farms.html">🇰🇿 Қазақша</a>
-        <a href="../uz/farms.html">🇺🇿 O'zbek</a>
-        <a href="../zh/farms.html">🇨🇳 中文</a>
-      </div>
+</header>
+<main id="main">
+<section class="hero"><div class="wrap narrow"><h1>Сельское хозяйство</h1><p class="lead">Сельскохозяйственное направление Safari Group ведёт птицефермы в ОАЭ и снабжает отели, мясные лавки и семьи в странах Залива. Свяжитесь с нами для подробностей.</p></div></section>
+<section class="section"><div class="wrap narrow">
+  <div class="actions"><a class="btn btn-wa" href="https://wa.me/992907009008" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z"/></svg><span>Написать в WhatsApp</span></a><a class="btn btn-primary" href="contact.html">Контакты</a></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="brand brand-foot"><img src="../assets/logo.png" width="32" height="32" alt=""/><span>Safari Group</span></div>
+      <p>Safari Group — торговая компания из Дубая. Мы поставляем хлопок из Таджикистана и Казахстана и доставляем его собственными вагонами и грузовиками.</p>
     </div>
-    <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-<div class="nav-drawer" id="drawer" aria-hidden="true">
-  <a href="../index.html">Обзор</a>
-  <a href="../railway.html">Железная дорога</a>
-  <a class="active" href="../farms.html">Сельское хозяйство</a>
-  <a href="../trucking.html">Логистика</a>
-  <a href="../cotton.html">Хлопок</a>
-  <a href="../car-transport.html">Автоперевозки</a>
-  <a href="../zehn.html">Zehn</a>
-  <a href="../contact.html">Контакты</a>
-  <div class="drawer-langs">
-    <a href="../farms.html">🇬🇧 EN</a>
-    <a href="../ru/farms.html">🇷🇺 RU</a>
-    <a href="../bn/farms.html">🇧🇩 BN</a>
-    <a href="../fa/farms.html">🇮🇷 FA</a>
-    <a href="../tg/farms.html">🇹🇯 TG</a>
-    <a href="../ar/farms.html">🇦🇪 AR</a>
-    <a href="../kk/farms.html">🇰🇿 KK</a>
-    <a href="../uz/farms.html">🇺🇿 UZ</a>
-    <a href="../zh/farms.html">🇨🇳 ZH</a>
-  </div>
-</div>
-<div class="hero">
-  <div>
-    <div class="hero-pill"><div class="hero-pill-dot"><span></span></div><span class="hero-pill-text">Division 02 · Agriculture · Since 2003</span></div>
-    <h1>От <em>фермы</em> до стола. Без компромиссов.</h1>
-    <p class="hero-p">Две пастбищные птицефермы в глубинке ОАЭ. Птица выращивается медленно, кормится чисто, сортируется вручную. Поставляем отелям, мясникам и требовательным домохозяйствам по Персидскому заливу.</p>
-    <div class="hero-actions">
-      <a class="btn-primary" href="../contact.html">Коммерческий запрос</a>
+    <div>
+      <h2>Страницы</h2>
+      <ul><li><a href="index.html">Главная</a></li><li><a href="cotton.html">Хлопок</a></li><li><a href="railway.html">Перевозка</a></li><li><a href="farms.html">Сельское хозяйство</a></li><li><a href="zehn.html">Zehn</a></li><li><a href="contact.html">Контакты</a></li></ul>
+    </div>
+    <div>
+      <h2>Контакты</h2>
+      <ul>
+        <li><a href="tel:+992907009008"><span dir="ltr">+992 90 700 9008</span></a></li>
+        <li><a href="https://wa.me/992907009008" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:info@safarigrp.com">info@safarigrp.com</a></li>
+        <li>Дубай, ОАЭ</li>
+      </ul>
     </div>
   </div>
-  <div class="hero-card">
-    <div class="hc-top">
-      <div class="hc-label">Safari Farms & Poultry</div>
-      <div class="hc-grade">2.4<sup style="font-size:1rem">m</sup></div>
-      <div class="hc-sub">Birds raised annually</div>
-      <div class="hc-status"><div class="hc-status-dot"></div><span>Pastured · Antibiotic-free</span></div>
-    </div>
-    <div class="hc-rows">
-      <div class="hc-row"><span class="hc-row-l">Days to maturity</span><span class="hc-row-r">70 days min.</span></div>
-      <div class="hc-row"><span class="hc-row-l">Farms in operation</span><span class="hc-row-r">2 (Al Ain & Liwa)</span></div>
-      <div class="hc-row"><span class="hc-row-l">Off-grade rate</span><span class="hc-row-r">3% (absorbed)</span></div>
-      <div class="hc-row"><span class="hc-row-l">Third parties used</span><span class="hc-row-r">None</span></div>
-    </div>
-    <div class="hc-bot"><a class="hc-btn" href="../contact.html">Коммерческий запрос</a></div>
-  </div>
-</div>
-<div class="stats-bar">
-  <div class="stat-item"><div class="stat-num">2.4<sup style="font-size:1.2rem;color:var(--gold)">m</sup></div><div class="stat-lbl">Birds annually</div></div>
-  <div class="stat-item"><div class="stat-num">70</div><div class="stat-lbl">Days to maturity</div></div>
-  <div class="stat-item"><div class="stat-num">2</div><div class="stat-lbl">Farms in operation</div></div>
-  <div class="stat-item"><div class="stat-num">3<sup style="font-size:1.2rem;color:var(--gold)">%</sup></div><div class="stat-lbl">Off-grade (absorbed)</div></div>
-</div>
-<div class="section">
-  <div class="section-eyebrow">Division 02</div>
-  <div class="section-title">Agriculture, at a glance.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">Хорошая курица требует десяти недель, а не шести. Корм — ячмень и дроблёная кукуруза, выгул на сухом песке каждое утро, забой вручную на ферме, где птица выросла.</div>
-  <p style="font-size:15px;color:var(--body);line-height:1.8;max-width:720px">Группа вошла в этот сектор в 2003 году. Сегодня это две фермы, три инкубатория и упаковочный цех в Ливве. Птица не получает антибиотиков и стимуляторов роста.</p>
-</div>
-<div class="section" style="padding-top:0">
-  <div class="section-eyebrow">Standards</div>
-  <div class="section-title">Three standards we keep.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">Audited annually by an independent vet.</div>
-  <div class="steps-grid">
-    <div class="step-card"><span class="r">01.</span><h4>Чистейший птичник.</h4><p>Курятники с песчаным полом, проветриваемые, пустуют между партиями птицы полных две недели. Вода фильтруется. Корм мелется на месте.</p></div>
-    <div class="step-card"><span class="r">02.</span><h4>Медленная птица.</h4><p>Пастбищная курица на десятой неделе имеет вкус. Мы выбрали свою сторону этого спора и не изменим ей.</p></div>
-    <div class="step-card"><span class="r">03.</span><h4>Короткая цепочка.</h4><p>От яйца до ящика птица проходит через три пары рук Группы и ничьих других. Каждая коробка выходит с маркой Safari.</p></div>
-  </div>
-</div>
-<div class="section" style="padding-top:0">
-  <div class="section-eyebrow">Process</div>
-  <div class="section-title">How a bird becomes a box.</div>
-  <div class="section-sub" style="margin-bottom:1.5rem">Sequential. No skipped steps.</div>
-  <div class="steps-grid">
-    <div class="step-card"><span class="r">01.</span><h4><em>Инкубаторий</em></h4><p>Яйца заложены, просвечены и выведены в нашем инкубатории в Аль-Айне. Сторонние цыплята в систему не поступают.</p></div>
-    <div class="step-card"><span class="r">02.</span><h4><em>Пастбище и корм</em></h4><p>Птица выгуливается на песке каждое утро, получает молотый ячмень и кукурузу. Вода фильтрована. Никаких стимуляторов.</p></div>
-    <div class="step-card"><span class="r">03.</span><h4><em>Ручная сортировка</em></h4><p>На десятой неделе каждую птицу взвешивают, осматривают и сортируют вручную. Нестандартная птица с фермы не уходит.</p></div>
-    <div class="step-card"><span class="r">04.</span><h4><em>Холодная доставка</em></h4><p>Упаковка в Ливве, охлаждение и доставка в течение 24 часов после сортировки.</p></div>
-  </div>
-</div>
-<div class="cta-section">
-  <h2>Постоянный заказ, <em>каждую</em> неделю на рассвете.</h2>
-  <p>Отели, мясники и требовательные домохозяйства. Укажите адрес и желаемый сорт — доставка по вторникам и пятницам до открытия кухни.</p>
-  <div class="cta-actions">
-    <a class="btn-primary" href="../contact.html">Коммерческий запрос</a>
-    <a class="btn-outline" href="../index.html">Обзор</a>
-  </div>
-</div>
-<footer>
-  <div class="foot">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <div class="foot-logo"><img class="foot-logo-mark" src="../assets/laurel.png" alt=""/><span class="foot-logo-name">Safari Group</span></div>
-        <p class="foot-tagline">Частная торговая и логистическая группа, работающая по шести направлениям с 1991 года.</p>
-        <div class="foot-contact-links">
-          <a href="mailto:contact@safarigrp.com">contact@safarigrp.com</a><a href="tel:+992907009008">+992 90 700 9008</a><a href="https://wa.me/992907009008">WhatsApp</a>
-          <a href="../contact.html">Dubai, UAE · Established 1991</a>
-        </div>
-      </div>
-      <div class="foot-col">
-        <h5>Divisions</h5>
-        <ul>
-          <li><a href="../railway.html">Железная дорога</a></li>
-          <li><a href="../farms.html">Сельское хозяйство</a></li>
-          <li><a href="../trucking.html">Логистика</a></li>
-          <li><a href="../cotton.html">Хлопок</a></li>
-          <li><a href="../car-transport.html">Автоперевозки</a></li>
-          <li><a href="../zehn.html">Zehn</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <h5>Company</h5>
-        <ul>
-          <li><a href="../index.html">Обзор</a></li>
-          <li><a href="../contact.html">Контакты</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <div class="foot-copy">&copy; Safari Group &middot; Established 1991 &middot; Dubai, UAE</div>
-      <div class="foot-langs">
-        <a href="../farms.html">🇬🇧 EN</a>
-        <a href="../ru/farms.html">🇷🇺 RU</a>
-        <a href="../bn/farms.html">🇧🇩 BN</a>
-        <a href="../fa/farms.html">🇮🇷 FA</a>
-        <a href="../tg/farms.html">🇹🇯 TG</a>
-        <a href="../ar/farms.html">🇦🇪 AR</a>
-        <a href="../kk/farms.html">🇰🇿 KK</a>
-        <a href="../uz/farms.html">🇺🇿 UZ</a>
-        <a href="../zh/farms.html">🇨🇳 ZH</a>
-      </div>
-    </div>
-  </div>
+  <div class="wrap foot-base">© 2026 Safari Group</div>
 </footer>
-<script>(function(){var burger=document.getElementById('burger');var drawer=document.getElementById('drawer');if(!burger||!drawer)return;burger.addEventListener('click',function(){var open=drawer.classList.toggle('open');burger.setAttribute('aria-expanded',String(open));var s=burger.querySelectorAll('span');if(open){s[0].style.transform='rotate(45deg) translate(4.5px,4.5px)';s[1].style.opacity='0';s[2].style.transform='rotate(-45deg) translate(4.5px,-4.5px)';}else{s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';}});drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){drawer.classList.remove('open');burger.setAttribute('aria-expanded','false');var s=burger.querySelectorAll('span');s[0].style.transform='';s[1].style.opacity='';s[2].style.transform='';});});document.addEventListener('click',function(e){if(!e.target.closest('.lang-drop')){var m=document.getElementById('lmenu');if(m)m.classList.remove('open');}});})();</script>
+
 </body>
 </html>
